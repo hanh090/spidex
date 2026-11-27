@@ -1,10 +1,10 @@
 {
   "bucket": "spidex-packs",
-  "generated": "2026-11-27T09:44:41Z",
+  "generated": "2026-11-27T09:54:02Z",
   "generator": "scripts/check_pack_media.py --write-manifest",
   "immutable": "Object bytes are immutable; changed media must use a new object key.",
   "mediaRoute": "/packs/<pack>/<path>",
-  "objectCount": 4261,
+  "objectCount": 4391,
   "objects": [
     {
       "bytes": 57576,
@@ -621,6 +621,190 @@
       "pack": "bird-th",
       "path": "img/inat-poliolimnas_cinereus-83dfe960dec3.webp",
       "sha256": "83dfe960dec30a5bcabf92b258d8fb3f80b5a6ade034e33627fa93ce2a530768"
+    },
+    {
+      "bytes": 79446,
+      "contentType": "image/webp",
+      "key": "bundled/bird-th/img/inat-polyplectron_malacense-36faee45018c.webp",
+      "pack": "bird-th",
+      "path": "img/inat-polyplectron_malacense-36faee45018c.webp",
+      "sha256": "36faee45018cb676485c8504d5c4d0e84ac0562f583f94f445f2b477ac131a4f"
+    },
+    {
+      "bytes": 41774,
+      "contentType": "image/webp",
+      "key": "bundled/bird-th/img/inat-pseudibis_gigantea-6553873945d7.webp",
+      "pack": "bird-th",
+      "path": "img/inat-pseudibis_gigantea-6553873945d7.webp",
+      "sha256": "6553873945d78c7f03c1c1c2bb48ec2fb135f6cd7b0d245caf4efefeebb90540"
+    },
+    {
+      "bytes": 38508,
+      "contentType": "image/webp",
+      "key": "bundled/bird-th/img/inat-pterorhinus_sannio-528e5af1399a.webp",
+      "pack": "bird-th",
+      "path": "img/inat-pterorhinus_sannio-528e5af1399a.webp",
+      "sha256": "528e5af1399a09bb6bfe53cc397d45a4cf661ed626852ac104160d22bf7505a2"
+    },
+    {
+      "bytes": 30318,
+      "contentType": "image/webp",
+      "key": "bundled/bird-th/img/inat-ramphiculus_jambu-1e3a6da70d08.webp",
+      "pack": "bird-th",
+      "path": "img/inat-ramphiculus_jambu-1e3a6da70d08.webp",
+      "sha256": "1e3a6da70d08d0826e665df6629342314f91a03eb6bf85c86a318b8d8dae53c0"
+    },
+    {
+      "bytes": 64828,
+      "contentType": "image/webp",
+      "key": "bundled/bird-th/img/inat-rhyticeros_plicatus-5a17c9e9cb86.webp",
+      "pack": "bird-th",
+      "path": "img/inat-rhyticeros_plicatus-5a17c9e9cb86.webp",
+      "sha256": "5a17c9e9cb8685e48ece0f3e1e3bc0b9bcc9b9b3ecf4b2bc45bd5211e067bc0b"
+    },
+    {
+      "bytes": 30828,
+      "contentType": "image/webp",
+      "key": "bundled/bird-th/img/inat-rubigula_cyaniventris-4933e9baab0d.webp",
+      "pack": "bird-th",
+      "path": "img/inat-rubigula_cyaniventris-4933e9baab0d.webp",
+      "sha256": "4933e9baab0d2263e5032477d68b55f759a3c8606346fc3884db8a412011f562"
+    },
+    {
+      "bytes": 66650,
+      "contentType": "image/webp",
+      "key": "bundled/bird-th/img/inat-rubigula_erythropthalmos-ac1fb9ccf994.webp",
+      "pack": "bird-th",
+      "path": "img/inat-rubigula_erythropthalmos-ac1fb9ccf994.webp",
+      "sha256": "ac1fb9ccf994251bf3eddea7ad8bb70309babab6aeaf91140b81233c022dd743"
+    },
+    {
+      "bytes": 58186,
+      "contentType": "image/webp",
+      "key": "bundled/bird-th/img/inat-rubigula_squamata-3d38c99ad383.webp",
+      "pack": "bird-th",
+      "path": "img/inat-rubigula_squamata-3d38c99ad383.webp",
+      "sha256": "3d38c99ad3832ee26d8304622c88b00066a664ecbf6dcda542221c338a88dd4c"
+    },
+    {
+      "bytes": 12706,
+      "contentType": "image/webp",
+      "key": "bundled/bird-th/img/inat-spelaeornis_reptatus-f330177547c4.webp",
+      "pack": "bird-th",
+      "path": "img/inat-spelaeornis_reptatus-f330177547c4.webp",
+      "sha256": "f330177547c4b9449c42734e9619d2864880c6fa5b7ff8f0e076be90d35d9799"
+    },
+    {
+      "bytes": 72522,
+      "contentType": "image/webp",
+      "key": "bundled/bird-th/img/inat-spodiopsar_cineraceus-8ad1f68b8343.webp",
+      "pack": "bird-th",
+      "path": "img/inat-spodiopsar_cineraceus-8ad1f68b8343.webp",
+      "sha256": "8ad1f68b8343b7a8b48020a35ee3c329364d485df4d645ebe8b25c2246cb2a8d"
+    },
+    {
+      "bytes": 20170,
+      "contentType": "image/webp",
+      "key": "bundled/bird-th/img/inat-staphida_torqueola-7bc95736fe4f.webp",
+      "pack": "bird-th",
+      "path": "img/inat-staphida_torqueola-7bc95736fe4f.webp",
+      "sha256": "7bc95736fe4f8fc35419da03daa49968404f77b2a0f5eeb03c39a6599646578b"
+    },
+    {
+      "bytes": 94134,
+      "contentType": "image/webp",
+      "key": "bundled/bird-th/img/inat-streptopelia_decaocto-0d3aa0e76a8c.webp",
+      "pack": "bird-th",
+      "path": "img/inat-streptopelia_decaocto-0d3aa0e76a8c.webp",
+      "sha256": "0d3aa0e76a8c39a3f3b2cc728628ced4588547cdc18bc0602a05ce09dfd96013"
+    },
+    {
+      "bytes": 76712,
+      "contentType": "image/webp",
+      "key": "bundled/bird-th/img/inat-syrmaticus_humiae-90ab4ec160af.webp",
+      "pack": "bird-th",
+      "path": "img/inat-syrmaticus_humiae-90ab4ec160af.webp",
+      "sha256": "90ab4ec160af1449b00e8e7d2e15c0f394ef6cffb82c0ade8e300f0a86ddfd8e"
+    },
+    {
+      "bytes": 52070,
+      "contentType": "image/webp",
+      "key": "bundled/bird-th/img/inat-tachyspiza_badia-3234bd689b6e.webp",
+      "pack": "bird-th",
+      "path": "img/inat-tachyspiza_badia-3234bd689b6e.webp",
+      "sha256": "3234bd689b6e4185e01328031b431c317be2aec30f089449bfcc76c1e85b8ff1"
+    },
+    {
+      "bytes": 5008,
+      "contentType": "image/webp",
+      "key": "bundled/bird-th/img/inat-tachyspiza_gularis-06a1e989a3ba.webp",
+      "pack": "bird-th",
+      "path": "img/inat-tachyspiza_gularis-06a1e989a3ba.webp",
+      "sha256": "06a1e989a3bab19010bc7b8716d5900a3041d2354227aa5a8762ef3254f939d5"
+    },
+    {
+      "bytes": 1688,
+      "contentType": "image/webp",
+      "key": "bundled/bird-th/img/inat-tachyspiza_soloensis-07fe1dd4ea66.webp",
+      "pack": "bird-th",
+      "path": "img/inat-tachyspiza_soloensis-07fe1dd4ea66.webp",
+      "sha256": "07fe1dd4ea66afd35d3fe053fe1557f4991bce03895a5cae8ba9966b3e5fe2bd"
+    },
+    {
+      "bytes": 3344,
+      "contentType": "image/webp",
+      "key": "bundled/bird-th/img/inat-tachyspiza_virgata-bc134c243a0a.webp",
+      "pack": "bird-th",
+      "path": "img/inat-tachyspiza_virgata-bc134c243a0a.webp",
+      "sha256": "bc134c243a0a6718485900873646c3c31eb84bf11b549b954cf2fc2db8715168"
+    },
+    {
+      "bytes": 67042,
+      "contentType": "image/webp",
+      "key": "bundled/bird-th/img/inat-taenioptynx_brodiei-17364c21811e.webp",
+      "pack": "bird-th",
+      "path": "img/inat-taenioptynx_brodiei-17364c21811e.webp",
+      "sha256": "17364c21811ea9dc6fc95278df9c556ecf0426cf36d61a3b58ec7ee2dc5e23f1"
+    },
+    {
+      "bytes": 34526,
+      "contentType": "image/webp",
+      "key": "bundled/bird-th/img/inat-tephrodornis_virgatus-98c0e8139dc9.webp",
+      "pack": "bird-th",
+      "path": "img/inat-tephrodornis_virgatus-98c0e8139dc9.webp",
+      "sha256": "98c0e8139dc929252d54c499c048f34e56b4966e938ad86f36e29557a9d4e497"
+    },
+    {
+      "bytes": 23962,
+      "contentType": "image/webp",
+      "key": "bundled/bird-th/img/inat-thinornis_dubius-0605481580db.webp",
+      "pack": "bird-th",
+      "path": "img/inat-thinornis_dubius-0605481580db.webp",
+      "sha256": "0605481580db39af783edd51a0db0fbd0f33ade7d14d4b4af069ea56085065a1"
+    },
+    {
+      "bytes": 8760,
+      "contentType": "image/webp",
+      "key": "bundled/bird-th/img/inat-thinornis_placidus-9f0945bdaeac.webp",
+      "pack": "bird-th",
+      "path": "img/inat-thinornis_placidus-9f0945bdaeac.webp",
+      "sha256": "9f0945bdaeaca3a18b112aa747ff899b1bb6986b1b04c670f18fdda9045313b7"
+    },
+    {
+      "bytes": 38168,
+      "contentType": "image/webp",
+      "key": "bundled/bird-th/img/inat-threskiornis_melanocephalus-e0a9536a2003.webp",
+      "pack": "bird-th",
+      "path": "img/inat-threskiornis_melanocephalus-e0a9536a2003.webp",
+      "sha256": "e0a9536a200323c6412690bdd7f438a96136ceb94cd6aecc4a1b498cb075ab2e"
+    },
+    {
+      "bytes": 31116,
+      "contentType": "image/webp",
+      "key": "bundled/bird-th/img/inat-yungipicus_nanus-5dc0c9a22d88.webp",
+      "pack": "bird-th",
+      "path": "img/inat-yungipicus_nanus-5dc0c9a22d88.webp",
+      "sha256": "5dc0c9a22d8847dbc2f9be65bdb43e0bebfafa0e9b1d4efc9d17e22ebfd642e4"
     },
     {
       "bytes": 42880,
@@ -11039,6 +11223,94 @@
       "sha256": "83dfe960dec30a5bcabf92b258d8fb3f80b5a6ade034e33627fa93ce2a530768"
     },
     {
+      "bytes": 41774,
+      "contentType": "image/webp",
+      "key": "bundled/bird-vn/img/inat-pseudibis_gigantea-6553873945d7.webp",
+      "pack": "bird-vn",
+      "path": "img/inat-pseudibis_gigantea-6553873945d7.webp",
+      "sha256": "6553873945d78c7f03c1c1c2bb48ec2fb135f6cd7b0d245caf4efefeebb90540"
+    },
+    {
+      "bytes": 21324,
+      "contentType": "image/webp",
+      "key": "bundled/bird-vn/img/inat-psilopogon_annamensis-9ef886366c67.webp",
+      "pack": "bird-vn",
+      "path": "img/inat-psilopogon_annamensis-9ef886366c67.webp",
+      "sha256": "9ef886366c672fb74d0c82421faf189b573b9c44aa4951a3b3003e619eee9a62"
+    },
+    {
+      "bytes": 52288,
+      "contentType": "image/webp",
+      "key": "bundled/bird-vn/img/inat-psilopogon_auricularis-7b66099e1a3f.webp",
+      "pack": "bird-vn",
+      "path": "img/inat-psilopogon_auricularis-7b66099e1a3f.webp",
+      "sha256": "7b66099e1a3fdfd4b3382152a987c93616542e73b1a61f52320318c3bcef4202"
+    },
+    {
+      "bytes": 38508,
+      "contentType": "image/webp",
+      "key": "bundled/bird-vn/img/inat-pterorhinus_sannio-528e5af1399a.webp",
+      "pack": "bird-vn",
+      "path": "img/inat-pterorhinus_sannio-528e5af1399a.webp",
+      "sha256": "528e5af1399a09bb6bfe53cc397d45a4cf661ed626852ac104160d22bf7505a2"
+    },
+    {
+      "bytes": 25502,
+      "contentType": "image/webp",
+      "key": "bundled/bird-vn/img/inat-schoeniparus_klossi-52019ef6bbcf.webp",
+      "pack": "bird-vn",
+      "path": "img/inat-schoeniparus_klossi-52019ef6bbcf.webp",
+      "sha256": "52019ef6bbcf1693a3aa813c89d012af4bc6b33d836da5abd5f7c87ec898227a"
+    },
+    {
+      "bytes": 72522,
+      "contentType": "image/webp",
+      "key": "bundled/bird-vn/img/inat-spodiopsar_cineraceus-8ad1f68b8343.webp",
+      "pack": "bird-vn",
+      "path": "img/inat-spodiopsar_cineraceus-8ad1f68b8343.webp",
+      "sha256": "8ad1f68b8343b7a8b48020a35ee3c329364d485df4d645ebe8b25c2246cb2a8d"
+    },
+    {
+      "bytes": 30394,
+      "contentType": "image/webp",
+      "key": "bundled/bird-vn/img/inat-stachyris_herberti-7ae013985d65.webp",
+      "pack": "bird-vn",
+      "path": "img/inat-stachyris_herberti-7ae013985d65.webp",
+      "sha256": "7ae013985d654b93f8a285e4fd20cb7e6dadaa82f443d9afb0b3514c8cc9e0b9"
+    },
+    {
+      "bytes": 20170,
+      "contentType": "image/webp",
+      "key": "bundled/bird-vn/img/inat-staphida_torqueola-7bc95736fe4f.webp",
+      "pack": "bird-vn",
+      "path": "img/inat-staphida_torqueola-7bc95736fe4f.webp",
+      "sha256": "7bc95736fe4f8fc35419da03daa49968404f77b2a0f5eeb03c39a6599646578b"
+    },
+    {
+      "bytes": 67042,
+      "contentType": "image/webp",
+      "key": "bundled/bird-vn/img/inat-taenioptynx_brodiei-17364c21811e.webp",
+      "pack": "bird-vn",
+      "path": "img/inat-taenioptynx_brodiei-17364c21811e.webp",
+      "sha256": "17364c21811ea9dc6fc95278df9c556ecf0426cf36d61a3b58ec7ee2dc5e23f1"
+    },
+    {
+      "bytes": 38168,
+      "contentType": "image/webp",
+      "key": "bundled/bird-vn/img/inat-threskiornis_melanocephalus-e0a9536a2003.webp",
+      "pack": "bird-vn",
+      "path": "img/inat-threskiornis_melanocephalus-e0a9536a2003.webp",
+      "sha256": "e0a9536a200323c6412690bdd7f438a96136ceb94cd6aecc4a1b498cb075ab2e"
+    },
+    {
+      "bytes": 17594,
+      "contentType": "image/webp",
+      "key": "bundled/bird-vn/img/inat-zoothera_griseiceps-716d9e7c2c88.webp",
+      "pack": "bird-vn",
+      "path": "img/inat-zoothera_griseiceps-716d9e7c2c88.webp",
+      "sha256": "716d9e7c2c88a75878718ace857b99c668ccce82f1618c8eb2c5fd94ab758f0e"
+    },
+    {
       "bytes": 42880,
       "contentType": "image/webp",
       "key": "bundled/bird-vn/img/wmc-abroscopus_albogularis-123e49bb973e.webp",
@@ -18687,6 +18959,414 @@
       "sha256": "7e94f6c21e24da95d95525ca23466f2e87dc744d8aa5fe52c10485853399d706"
     },
     {
+      "bytes": 21284,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-polytremis_discreta-b6531fce45cb.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-polytremis_discreta-b6531fce45cb.webp",
+      "sha256": "b6531fce45cbbc8c31350f9f81e6d4f3156bfc419f92fd45bbaf9b2ecb979468"
+    },
+    {
+      "bytes": 54970,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-polyura_paulettae-65234b23ea0e.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-polyura_paulettae-65234b23ea0e.webp",
+      "sha256": "65234b23ea0e652e74ddf45e971d9c0757abe14f074a87411ade0b4a69507b8c"
+    },
+    {
+      "bytes": 23548,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-potanthus_juno-b4147f89622d.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-potanthus_juno-b4147f89622d.webp",
+      "sha256": "b4147f89622da3028f35829f0996da3b62ee8f9b3289d8f6cd9e917b3ffe471f"
+    },
+    {
+      "bytes": 27042,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-potanthus_mingo-b46a9ad6129c.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-potanthus_mingo-b46a9ad6129c.webp",
+      "sha256": "b46a9ad6129c6e227aad70bc422091ed6f09704c884d71e370c6fc4371987dbe"
+    },
+    {
+      "bytes": 15718,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-potanthus_rectifasciata-925d6d6e6ec1.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-potanthus_rectifasciata-925d6d6e6ec1.webp",
+      "sha256": "925d6d6e6ec1e529a7ddac79bcd27944dac9090fc89ad5eef55e11ee07d3da1a"
+    },
+    {
+      "bytes": 76690,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-pseudocoladenia_eacus-1251df631fe9.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-pseudocoladenia_eacus-1251df631fe9.webp",
+      "sha256": "1251df631fe94cae5b6806e655677a8402553600c1622004a4f8073098d6f1b0"
+    },
+    {
+      "bytes": 38270,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-quedara_monteithi-43ecedd5c76c.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-quedara_monteithi-43ecedd5c76c.webp",
+      "sha256": "43ecedd5c76c5042988f512327e16b434483a04df488e858b091a2920462390c"
+    },
+    {
+      "bytes": 13830,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-ragadia_critias-b22b03597079.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-ragadia_critias-b22b03597079.webp",
+      "sha256": "b22b035970796020a00d13d0cc27114fbc913734cba835751d187753b5152de9"
+    },
+    {
+      "bytes": 44868,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-ragadia_critolaus-76ee805988e1.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-ragadia_critolaus-76ee805988e1.webp",
+      "sha256": "76ee805988e18d90d14050f0e8dff54914088f9244c51c90fd7c8803c30ada75"
+    },
+    {
+      "bytes": 69804,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-rhinopalpa_polynice-fc65d625e23e.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-rhinopalpa_polynice-fc65d625e23e.webp",
+      "sha256": "fc65d625e23e8e088d555fa56fd3e82d678fcfc0907416b22ee0708740f5b486"
+    },
+    {
+      "bytes": 46288,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-rohana_nakula-a01c70cb3fd8.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-rohana_nakula-a01c70cb3fd8.webp",
+      "sha256": "a01c70cb3fd8ac3abbbfddfcb103660913c88e8b8b82ba37eebbf00f935da881"
+    },
+    {
+      "bytes": 26264,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-scobura_woolletti-74cad0134d66.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-scobura_woolletti-74cad0134d66.webp",
+      "sha256": "74cad0134d66ee1d1500cf6a2993a491b88e2257f23baf356a89e7b2412c9c8c"
+    },
+    {
+      "bytes": 88336,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-sebastonyma_pudens-cd457c40a4ac.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-sebastonyma_pudens-cd457c40a4ac.webp",
+      "sha256": "cd457c40a4ac357aef4df32c71bd66ca253e74ece6a63d6fe460fbdb7efbe46b"
+    },
+    {
+      "bytes": 56472,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-seseria_strigata-8d90dbd57843.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-seseria_strigata-8d90dbd57843.webp",
+      "sha256": "8d90dbd57843fd307a8ca9a055bf532fcaa75eea760789a8946ca4530b4b75d7"
+    },
+    {
+      "bytes": 51864,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-spitosa_fylla-ce49b6e4020e.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-spitosa_fylla-ce49b6e4020e.webp",
+      "sha256": "ce49b6e4020ef6b7e7b1399696da144ea0f24f3dc414edbcd65865079990ade3"
+    },
+    {
+      "bytes": 24612,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-stiboges_elodinia-89f6aad416f0.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-stiboges_elodinia-89f6aad416f0.webp",
+      "sha256": "89f6aad416f03e2bc59a48bfd581df8223ffdd2a57b3ecd9cfffd8c1c8132ce6"
+    },
+    {
+      "bytes": 9876,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-suastus_everyx-c00389f3b55b.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-suastus_everyx-c00389f3b55b.webp",
+      "sha256": "c00389f3b55b807061a859cd21c979eba471d1e145f23e3b7cc66e12679e077d"
+    },
+    {
+      "bytes": 12318,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-suastus_minutus-2fc96000c341.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-suastus_minutus-2fc96000c341.webp",
+      "sha256": "2fc96000c3418ca87bb56c7973c4a6db8e74bf2065480ef51b0e5f4f8eec7192"
+    },
+    {
+      "bytes": 42766,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-symbrenthia_hippoclus-1e00f321e4fd.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-symbrenthia_hippoclus-1e00f321e4fd.webp",
+      "sha256": "1e00f321e4fd13d7949789fd567c2c137d12e48c294f80b0ca5a957a0b162bf6"
+    },
+    {
+      "bytes": 51032,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-symbrenthia_lilaea-4bf5ae793c02.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-symbrenthia_lilaea-4bf5ae793c02.webp",
+      "sha256": "4bf5ae793c02607205e3237910d59c6abcc6efae04c1790e177e67bea821c72c"
+    },
+    {
+      "bytes": 131906,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-tacola_larymna-4c843a46b3c7.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-tacola_larymna-4c843a46b3c7.webp",
+      "sha256": "4c843a46b3c7ea888fe567aa221f4329606bc0109af361d13988f29293cade2c"
+    },
+    {
+      "bytes": 52344,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-tagiades_calligana-9d3c84718615.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-tagiades_calligana-9d3c84718615.webp",
+      "sha256": "9d3c847186155d062ee737dce887364399ab380695be1c253ab2a3fb24b18270"
+    },
+    {
+      "bytes": 36892,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-tagiades_toba-6d533e7589a1.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-tagiades_toba-6d533e7589a1.webp",
+      "sha256": "6d533e7589a10d1ea4ddbf1a1288dcc93e50bf6beb5c6c2128ac156a3b3fd8e1"
+    },
+    {
+      "bytes": 29682,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-tagiades_ultra-1a8890c1910f.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-tagiades_ultra-1a8890c1910f.webp",
+      "sha256": "1a8890c1910f081a8c0c9cc8eefc667bef4ba82ec1015ec49767e528ab94bed0"
+    },
+    {
+      "bytes": 34470,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-tanaecia_julii-3163bf981e66.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-tanaecia_julii-3163bf981e66.webp",
+      "sha256": "3163bf981e6660fbdcbfd5eae0ba840fbc5cef1a02f228577748fac687d1b396"
+    },
+    {
+      "bytes": 62332,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-tanaecia_munda-ef51bdccdf5d.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-tanaecia_munda-ef51bdccdf5d.webp",
+      "sha256": "ef51bdccdf5d3eff6193690f10c481b94db7b6b673a99e4aac58b811ba79a9df"
+    },
+    {
+      "bytes": 15440,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-taraka_mahanetra-33b1c3405132.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-taraka_mahanetra-33b1c3405132.webp",
+      "sha256": "33b1c3405132253bcf6eda20e1faffff3efd093941c70e9e3ac6e0cc75c3958b"
+    },
+    {
+      "bytes": 75628,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-tarucus_waterstradti-cba0b1a53f57.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-tarucus_waterstradti-cba0b1a53f57.webp",
+      "sha256": "cba0b1a53f575f06e7d79acb917f0e871d33cd13fb4f14761e1d9c1c54979f5d"
+    },
+    {
+      "bytes": 73382,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-telchinia_issoria-aa98d899bec6.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-telchinia_issoria-aa98d899bec6.webp",
+      "sha256": "aa98d899bec65b419844cfc9e854b252b64a4b49f5e9cbf82337705a7a96c587"
+    },
+    {
+      "bytes": 50178,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-telicota_bambusae-739bf70a02ec.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-telicota_bambusae-739bf70a02ec.webp",
+      "sha256": "739bf70a02ec4ea8bd8e772d7a86d1fb7ab48e667e813bcec706a7757bba1c2b"
+    },
+    {
+      "bytes": 28814,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-telicota_besta-54554b7e336e.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-telicota_besta-54554b7e336e.webp",
+      "sha256": "54554b7e336e6460fc294944172480008b12f21c4b380eda806fb13faef9f4fa"
+    },
+    {
+      "bytes": 56536,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-telinga_janardana-57c34e81830f.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-telinga_janardana-57c34e81830f.webp",
+      "sha256": "57c34e81830f5a6fc5d071c195ae7570494cdb2a232c936da2e3024394aabe30"
+    },
+    {
+      "bytes": 50666,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-telinga_malsara-e919ac7ef689.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-telinga_malsara-e919ac7ef689.webp",
+      "sha256": "e919ac7ef6890c5c29be06db798427f7584b16c7c955f81b8bb79d4d89e518d0"
+    },
+    {
+      "bytes": 47038,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-telinga_nicotia-373a42b47740.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-telinga_nicotia-373a42b47740.webp",
+      "sha256": "373a42b4774009fd1cbc7d5dc124c6e7893cc13b5a4a31456e72ce5a71ba8078"
+    },
+    {
+      "bytes": 48624,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-telinga_sangaica-1a4a205bc10c.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-telinga_sangaica-1a4a205bc10c.webp",
+      "sha256": "1a4a205bc10ca420fb0689e8b7973c48e7b169136982d5822669cb4617794850"
+    },
+    {
+      "bytes": 28928,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-tongeia_ion-03034f7f957a.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-tongeia_ion-03034f7f957a.webp",
+      "sha256": "03034f7f957a51025c806494aafe65b4e770370d91990d9cd85f64142f7ae544"
+    },
+    {
+      "bytes": 49816,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-tongeia_potanini-4572227bd3a6.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-tongeia_potanini-4572227bd3a6.webp",
+      "sha256": "4572227bd3a643a932861269d5b7db30dc0f3747a074cc719f0e675559799269"
+    },
+    {
+      "bytes": 75418,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-udara_dilectus-51f534448d42.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-udara_dilectus-51f534448d42.webp",
+      "sha256": "51f534448d429dbcd668c9e2596508af635ac1203b1a8a569b49a13050e08831"
+    },
+    {
+      "bytes": 21676,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-unkana_mytheca-4a8a91545e3e.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-unkana_mytheca-4a8a91545e3e.webp",
+      "sha256": "4a8a91545e3eedb862f173a8e316409a83190400e55782004a209860781177e9"
+    },
+    {
+      "bytes": 26430,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-virachola_kessuma-0f86b3f38b6c.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-virachola_kessuma-0f86b3f38b6c.webp",
+      "sha256": "0f86b3f38b6c9ae376f50bf8747b1bd0ec0553d4d5366eac793942fe4a23283d"
+    },
+    {
+      "bytes": 32684,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-virachola_subguttata-12be8de5d031.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-virachola_subguttata-12be8de5d031.webp",
+      "sha256": "12be8de5d0312f8ec612e2aec0932de8bcf017cf7644c71e3f64a9a39eb27fa0"
+    },
+    {
+      "bytes": 15034,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-xanthoneura_corissa-963f8b2fff0c.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-xanthoneura_corissa-963f8b2fff0c.webp",
+      "sha256": "963f8b2fff0cd6ca8d2ab45f97e896ddb7603bc908c84c6e18c13c5a02a2ad1a"
+    },
+    {
+      "bytes": 42858,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-yasoda_pita-b33b73ebc7b9.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-yasoda_pita-b33b73ebc7b9.webp",
+      "sha256": "b33b73ebc7b954b4dc363290aaef03a87d921f60af9646f56ac3464dc26b2105"
+    },
+    {
+      "bytes": 14172,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-ypthima_arctous-c8fb46420888.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-ypthima_arctous-c8fb46420888.webp",
+      "sha256": "c8fb46420888a94e7f76261dc1dd135c5efbb16b0520277b3759e2a20a81e6bf"
+    },
+    {
+      "bytes": 32454,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-ypthima_dohertyi-99784e16cffa.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-ypthima_dohertyi-99784e16cffa.webp",
+      "sha256": "99784e16cffa9b42686f92044895a2a502956520543d268a083fe220a7ce063c"
+    },
+    {
+      "bytes": 51678,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-ypthima_fasciata-cd24fb2842a1.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-ypthima_fasciata-cd24fb2842a1.webp",
+      "sha256": "cd24fb2842a1171b549a8c1f594686be709d4460ceb35d519d6bce52210e1577"
+    },
+    {
+      "bytes": 31350,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-ypthima_nebulosa-29f9bf8a6be1.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-ypthima_nebulosa-29f9bf8a6be1.webp",
+      "sha256": "29f9bf8a6be13c146a3da0edce25504bc92263a53f9a675205c803064a547b02"
+    },
+    {
+      "bytes": 58340,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-ypthima_norma-de8b8758f09e.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-ypthima_norma-de8b8758f09e.webp",
+      "sha256": "de8b8758f09e665874836aff975a9184df07ad4143cc053a0cda553e45674a8d"
+    },
+    {
+      "bytes": 60938,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-ypthima_philomela-d9996935b186.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-ypthima_philomela-d9996935b186.webp",
+      "sha256": "d9996935b186423d11d52fe1bb5e50d716c092b8c3433883d7cd88840b76681c"
+    },
+    {
+      "bytes": 33346,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-zela_zeus-b782ff9cc35c.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-zela_zeus-b782ff9cc35c.webp",
+      "sha256": "b782ff9cc35c12775e22572bb05a732cc20485705ffb80afca2979abd1e50bb7"
+    },
+    {
+      "bytes": 48778,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/inat-zemeros_flegyas-a65375bb3067.webp",
+      "pack": "butterfly-th",
+      "path": "img/inat-zemeros_flegyas-a65375bb3067.webp",
+      "sha256": "a65375bb30675c22bc2049eec457e369c403a03efb020f0efc53a97fe82b1942"
+    },
+    {
       "bytes": 34028,
       "contentType": "image/webp",
       "key": "bundled/butterfly-th/img/wmc-abisara_abnormis-b6e36d2631da.webp",
@@ -26063,6 +26743,14 @@
       "sha256": "861f92cd91e61492f3183d9197bfc776f3217a343ba137bfd35e3a8ccd0670e3"
     },
     {
+      "bytes": 27208,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-euchloe_penia-eafe3dc6b361.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-euchloe_penia-eafe3dc6b361.webp",
+      "sha256": "eafe3dc6b3610affa1529a5280fdea71dc61b0452e0489cbff8c6dfcd885ed37"
+    },
+    {
       "bytes": 30492,
       "contentType": "image/webp",
       "key": "bundled/butterfly-vn/img/inat-euploea_corinna-f2914e89d6cb.webp",
@@ -26469,6 +27157,358 @@
       "pack": "butterfly-vn",
       "path": "img/inat-polyommatus_aedon-f00654c074d4.webp",
       "sha256": "f00654c074d471c775598e76251635f9665120793ebc4bf37dd8f455159165d2"
+    },
+    {
+      "bytes": 15352,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-polyommatus_demavendi-d217d8a73a0a.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-polyommatus_demavendi-d217d8a73a0a.webp",
+      "sha256": "d217d8a73a0a56041d0d7975145b491150e4943e4b531efc1e248b5a404974ed"
+    },
+    {
+      "bytes": 9984,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-polytremis_annama-93de7fcc2491.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-polytremis_annama-93de7fcc2491.webp",
+      "sha256": "93de7fcc2491ef7a6bbb5ebf74ba5d68a14ce955b529a69def5aa62cef19201e"
+    },
+    {
+      "bytes": 17546,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-pontia_callidice-913c988294a2.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-pontia_callidice-913c988294a2.webp",
+      "sha256": "913c988294a2fe147c0102ccab936d90b5a9b2ddfa2acf853422778481e998a9"
+    },
+    {
+      "bytes": 29320,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-potanthus_pallida-19c1c3dbd2ce.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-potanthus_pallida-19c1c3dbd2ce.webp",
+      "sha256": "19c1c3dbd2ceae00dbdf54dc7d9afadd9e54ec0b5dc4cbdd373590d09515db93"
+    },
+    {
+      "bytes": 15718,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-potanthus_rectifasciata-925d6d6e6ec1.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-potanthus_rectifasciata-925d6d6e6ec1.webp",
+      "sha256": "925d6d6e6ec1e529a7ddac79bcd27944dac9090fc89ad5eef55e11ee07d3da1a"
+    },
+    {
+      "bytes": 32340,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-pseudochazara_anthelea-beade46eb469.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-pseudochazara_anthelea-beade46eb469.webp",
+      "sha256": "beade46eb469b9c3944e7d2dd7fa6bb4ed31c92b307596bb2b552d2dd73be55c"
+    },
+    {
+      "bytes": 119276,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-pseudochazara_thelephassa-d16ea73d4c9f.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-pseudochazara_thelephassa-d16ea73d4c9f.webp",
+      "sha256": "d16ea73d4c9f65670df1ccbd107e7661b74faf30f2f43981be29da1947fe7eb5"
+    },
+    {
+      "bytes": 13798,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-pseudokerana_fulgur-54550ae6cd27.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-pseudokerana_fulgur-54550ae6cd27.webp",
+      "sha256": "54550ae6cd27e80d70c53311ba881469a1ebda9170cbe7b297a7d97b811115c6"
+    },
+    {
+      "bytes": 29308,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-pyroneura_klanga-4b6a1874e863.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-pyroneura_klanga-4b6a1874e863.webp",
+      "sha256": "4b6a1874e8639ab6930ee9756744eda245a2fba321e55d47440bd4a790235d66"
+    },
+    {
+      "bytes": 13830,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-ragadia_critias-b22b03597079.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-ragadia_critias-b22b03597079.webp",
+      "sha256": "b22b035970796020a00d13d0cc27114fbc913734cba835751d187753b5152de9"
+    },
+    {
+      "bytes": 15150,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-ravenna_nivea-48275ffedf9c.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-ravenna_nivea-48275ffedf9c.webp",
+      "sha256": "48275ffedf9c35cc00a460e59e2966a65a36aa93930d1a87fed8dc5f7962fde9"
+    },
+    {
+      "bytes": 69804,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-rhinopalpa_polynice-fc65d625e23e.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-rhinopalpa_polynice-fc65d625e23e.webp",
+      "sha256": "fc65d625e23e8e088d555fa56fd3e82d678fcfc0907416b22ee0708740f5b486"
+    },
+    {
+      "bytes": 46288,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-rohana_nakula-a01c70cb3fd8.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-rohana_nakula-a01c70cb3fd8.webp",
+      "sha256": "a01c70cb3fd8ac3abbbfddfcb103660913c88e8b8b82ba37eebbf00f935da881"
+    },
+    {
+      "bytes": 83482,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-salanoemia_tavoyana-4276a4c2dc9a.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-salanoemia_tavoyana-4276a4c2dc9a.webp",
+      "sha256": "4276a4c2dc9a958ecafba17cd0aefa2e909c57a6d58cb79dd1e160cd7152258c"
+    },
+    {
+      "bytes": 83086,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-sasakia_funebris-a7e1e0c83c25.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-sasakia_funebris-a7e1e0c83c25.webp",
+      "sha256": "a7e1e0c83c2566082cc52b8b88e908fb2d68c1881b883f1ee396cc8e4cd8d25a"
+    },
+    {
+      "bytes": 42404,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-satyrium_zabni-5fd0b152bf45.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-satyrium_zabni-5fd0b152bf45.webp",
+      "sha256": "5fd0b152bf457d64986a89483ec3dd9779dc4f80de1bd150770c32dbc11fd008"
+    },
+    {
+      "bytes": 35422,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-satyrus_amasina-f5329f5e69ba.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-satyrus_amasina-f5329f5e69ba.webp",
+      "sha256": "f5329f5e69ba07dae9769a3c7a3fedac024fcc20770dcb60b7b59268eed0e280"
+    },
+    {
+      "bytes": 88336,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-sebastonyma_pudens-cd457c40a4ac.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-sebastonyma_pudens-cd457c40a4ac.webp",
+      "sha256": "cd457c40a4ac357aef4df32c71bd66ca253e74ece6a63d6fe460fbdb7efbe46b"
+    },
+    {
+      "bytes": 56472,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-seseria_strigata-8d90dbd57843.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-seseria_strigata-8d90dbd57843.webp",
+      "sha256": "8d90dbd57843fd307a8ca9a055bf532fcaa75eea760789a8946ca4530b4b75d7"
+    },
+    {
+      "bytes": 42766,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-symbrenthia_hippoclus-1e00f321e4fd.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-symbrenthia_hippoclus-1e00f321e4fd.webp",
+      "sha256": "1e00f321e4fd13d7949789fd567c2c137d12e48c294f80b0ca5a957a0b162bf6"
+    },
+    {
+      "bytes": 131906,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-tacola_larymna-4c843a46b3c7.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-tacola_larymna-4c843a46b3c7.webp",
+      "sha256": "4c843a46b3c7ea888fe567aa221f4329606bc0109af361d13988f29293cade2c"
+    },
+    {
+      "bytes": 52344,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-tagiades_calligana-9d3c84718615.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-tagiades_calligana-9d3c84718615.webp",
+      "sha256": "9d3c847186155d062ee737dce887364399ab380695be1c253ab2a3fb24b18270"
+    },
+    {
+      "bytes": 29682,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-tagiades_ultra-1a8890c1910f.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-tagiades_ultra-1a8890c1910f.webp",
+      "sha256": "1a8890c1910f081a8c0c9cc8eefc667bef4ba82ec1015ec49767e528ab94bed0"
+    },
+    {
+      "bytes": 15730,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-tajuria_sunia-1a4d1a6aaacd.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-tajuria_sunia-1a4d1a6aaacd.webp",
+      "sha256": "1a4d1a6aaacd2dc2aa312746f77058afb1433b927715747062b0f7e32eb552e3"
+    },
+    {
+      "bytes": 34470,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-tanaecia_julii-3163bf981e66.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-tanaecia_julii-3163bf981e66.webp",
+      "sha256": "3163bf981e6660fbdcbfd5eae0ba840fbc5cef1a02f228577748fac687d1b396"
+    },
+    {
+      "bytes": 15440,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-taraka_mahanetra-33b1c3405132.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-taraka_mahanetra-33b1c3405132.webp",
+      "sha256": "33b1c3405132253bcf6eda20e1faffff3efd093941c70e9e3ac6e0cc75c3958b"
+    },
+    {
+      "bytes": 73382,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-telchinia_issoria-aa98d899bec6.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-telchinia_issoria-aa98d899bec6.webp",
+      "sha256": "aa98d899bec65b419844cfc9e854b252b64a4b49f5e9cbf82337705a7a96c587"
+    },
+    {
+      "bytes": 50178,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-telicota_bambusae-739bf70a02ec.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-telicota_bambusae-739bf70a02ec.webp",
+      "sha256": "739bf70a02ec4ea8bd8e772d7a86d1fb7ab48e667e813bcec706a7757bba1c2b"
+    },
+    {
+      "bytes": 36606,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-telinga_inopia-0c6192d70880.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-telinga_inopia-0c6192d70880.webp",
+      "sha256": "0c6192d7088098921d5142a5ec247a57aabefbcf68fc8a7be25e0805ea6307ab"
+    },
+    {
+      "bytes": 50666,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-telinga_malsara-e919ac7ef689.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-telinga_malsara-e919ac7ef689.webp",
+      "sha256": "e919ac7ef6890c5c29be06db798427f7584b16c7c955f81b8bb79d4d89e518d0"
+    },
+    {
+      "bytes": 70738,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-telinga_misenus-3aae9d0ec038.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-telinga_misenus-3aae9d0ec038.webp",
+      "sha256": "3aae9d0ec0384404743ccf2797ea9d824294c0945291a18b32c7fc78ecd0476b"
+    },
+    {
+      "bytes": 87604,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-tongeia_amplifascia-d59050a41f19.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-tongeia_amplifascia-d59050a41f19.webp",
+      "sha256": "d59050a41f193b73e2abe8efff7b3844bc4f1a2794d77f0d7c44232a7e86b2e1"
+    },
+    {
+      "bytes": 28928,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-tongeia_ion-03034f7f957a.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-tongeia_ion-03034f7f957a.webp",
+      "sha256": "03034f7f957a51025c806494aafe65b4e770370d91990d9cd85f64142f7ae544"
+    },
+    {
+      "bytes": 49816,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-tongeia_potanini-4572227bd3a6.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-tongeia_potanini-4572227bd3a6.webp",
+      "sha256": "4572227bd3a643a932861269d5b7db30dc0f3747a074cc719f0e675559799269"
+    },
+    {
+      "bytes": 101582,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-turanana_panagaea-3df847d36d0c.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-turanana_panagaea-3df847d36d0c.webp",
+      "sha256": "3df847d36d0c638ab5bf9043a540128cffcff782f2ed8f8316215ec23e031e73"
+    },
+    {
+      "bytes": 28478,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-ypthima_atra-e6e408929758.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-ypthima_atra-e6e408929758.webp",
+      "sha256": "e6e408929758b62561982b7bdefad229e4e2e95306008ffab3ff0e484c8c22b7"
+    },
+    {
+      "bytes": 32454,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-ypthima_dohertyi-99784e16cffa.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-ypthima_dohertyi-99784e16cffa.webp",
+      "sha256": "99784e16cffa9b42686f92044895a2a502956520543d268a083fe220a7ce063c"
+    },
+    {
+      "bytes": 38726,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-ypthima_iarba-8191a62efe17.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-ypthima_iarba-8191a62efe17.webp",
+      "sha256": "8191a62efe17778a4ad7a5d54b08dfda1964dbff0396d360ef27cb3ee3554012"
+    },
+    {
+      "bytes": 31350,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-ypthima_nebulosa-29f9bf8a6be1.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-ypthima_nebulosa-29f9bf8a6be1.webp",
+      "sha256": "29f9bf8a6be13c146a3da0edce25504bc92263a53f9a675205c803064a547b02"
+    },
+    {
+      "bytes": 58340,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-ypthima_norma-de8b8758f09e.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-ypthima_norma-de8b8758f09e.webp",
+      "sha256": "de8b8758f09e665874836aff975a9184df07ad4143cc053a0cda553e45674a8d"
+    },
+    {
+      "bytes": 48778,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-zemeros_flegyas-a65375bb3067.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-zemeros_flegyas-a65375bb3067.webp",
+      "sha256": "a65375bb30675c22bc2049eec457e369c403a03efb020f0efc53a97fe82b1942"
+    },
+    {
+      "bytes": 76540,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-zerynthia_deyrollei-f7012f39da0c.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-zerynthia_deyrollei-f7012f39da0c.webp",
+      "sha256": "f7012f39da0ca99e0d29da9ebef9a57dacbbb4fdf87112482ec83dde599dad81"
+    },
+    {
+      "bytes": 20064,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-zerynthia_polyxena-ba259e163421.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-zerynthia_polyxena-ba259e163421.webp",
+      "sha256": "ba259e163421cd787b34062e7a41386ae31900da2d8c116e7479345ca43713e5"
+    },
+    {
+      "bytes": 23804,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/inat-zipaetis_unipupillata-526693488fae.webp",
+      "pack": "butterfly-vn",
+      "path": "img/inat-zipaetis_unipupillata-526693488fae.webp",
+      "sha256": "526693488fae481004b43edb0876a25269f2315a2a7300dbe236fe82b96830ac"
     },
     {
       "bytes": 34028,
@@ -34108,6 +35148,6 @@
     "upload": "npm run upload:media",
     "verify": "python3 scripts/check_pack_media.py --probe-base https://spidex-app.pages.dev --new-since <base-sha>; use --probe-hash for final validation"
   },
-  "totalBytes": 180858210,
+  "totalBytes": 186524142,
   "version": 1
 }

@@ -1,0 +1,110 @@
+{
+  "definitions": {
+    "candidate": "pack row displays a non-archetype image whose exact-source rights evidence passes this gate",
+    "live": "staged object is available on the production /packs media route; not asserted by this local report",
+    "staged": "candidate derivative is hash-documented in data/media/pack-media-release.json; see media gate"
+  },
+  "gateErrors": [],
+  "generated": "2026-11-27",
+  "packs": {
+    "bird-th": {
+      "coveragePercent": 91.6,
+      "legacyOpenReference": 0,
+      "placeholderReasons": {
+        "ambiguous-shared-image; inat:no-exact-open-photo": 19,
+        "ambiguous-shared-image; inat:no-research-grade-results": 5,
+        "attribution-rejected; inat:no-exact-open-photo": 2,
+        "license-rejected; inat:no-exact-open-photo": 1,
+        "no-wikidata-image; inat:no-exact-open-photo": 54,
+        "no-wikidata-image; inat:no-research-grade-results": 7,
+        "no-wikidata-item; inat:no-exact-open-photo": 24,
+        "no-wikidata-item; inat:no-research-grade-results": 13
+      },
+      "placeholdersOrArchetypes": 125,
+      "referenceLicenses": {
+        "cc-by": 383,
+        "cc-by-sa": 819,
+        "cc0": 68,
+        "pd": 98
+      },
+      "species": 1493,
+      "speciesSpecificCandidates": 1368,
+      "verifiedSourceImages": 1368
+    },
+    "bird-vn": {
+      "coveragePercent": 95.3,
+      "legacyOpenReference": 0,
+      "placeholderReasons": {
+        "ambiguous-shared-image; inat:no-exact-open-photo": 6,
+        "ambiguous-shared-image; inat:no-research-grade-results": 1,
+        "attribution-rejected; inat:no-exact-open-photo": 1,
+        "license-rejected; inat:no-exact-open-photo": 1,
+        "no-wikidata-image; inat:no-exact-open-photo": 14,
+        "no-wikidata-image; inat:no-research-grade-results": 1,
+        "no-wikidata-item; inat:no-exact-open-photo": 17,
+        "no-wikidata-item; inat:no-research-grade-results": 4
+      },
+      "placeholdersOrArchetypes": 45,
+      "referenceLicenses": {
+        "cc-by": 260,
+        "cc-by-sa": 569,
+        "cc0": 40,
+        "pd": 48
+      },
+      "species": 962,
+      "speciesSpecificCandidates": 917,
+      "verifiedSourceImages": 917
+    },
+    "butterfly-th": {
+      "coveragePercent": 91.5,
+      "legacyOpenReference": 0,
+      "placeholderReasons": {
+        "ambiguous-shared-image; inat:no-research-grade-results": 2,
+        "no-wikidata-image; inat:no-exact-open-photo": 13,
+        "no-wikidata-image; inat:no-research-grade-results": 62,
+        "no-wikidata-item; inat:no-exact-open-photo": 2,
+        "no-wikidata-item; inat:no-research-grade-results": 16
+      },
+      "placeholdersOrArchetypes": 95,
+      "referenceLicenses": {
+        "cc-by": 326,
+        "cc-by-sa": 442,
+        "cc0": 20,
+        "pd": 236
+      },
+      "species": 1119,
+      "speciesSpecificCandidates": 1024,
+      "verifiedSourceImages": 1024
+    },
+    "butterfly-vn": {
+      "coveragePercent": 75.7,
+      "legacyOpenReference": 0,
+      "placeholderReasons": {
+        "ambiguous-shared-image; inat:no-exact-open-photo": 2,
+        "ambiguous-shared-image; inat:no-research-grade-results": 6,
+        "attribution-rejected; inat:no-exact-open-photo": 1,
+        "no-wikidata-image; inat:no-exact-open-photo": 19,
+        "no-wikidata-image; inat:no-research-grade-results": 247,
+        "no-wikidata-item; inat:no-exact-open-photo": 9,
+        "no-wikidata-item; inat:no-research-grade-results": 62,
+        "quality-rejected; inat:no-research-grade-results": 1
+      },
+      "placeholdersOrArchetypes": 347,
+      "referenceLicenses": {
+        "cc-by": 301,
+        "cc-by-sa": 549,
+        "cc0": 20,
+        "pd": 212
+      },
+      "species": 1429,
+      "speciesSpecificCandidates": 1082,
+      "verifiedSourceImages": 1082
+    }
+  },
+  "totals": {
+    "candidatePercent": 87.8,
+    "candidateRows": 4391,
+    "gateErrorCount": 0,
+    "species": 5003
+  }
+}

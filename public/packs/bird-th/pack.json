@@ -6,11 +6,11 @@
   },
   "taxonGroup": "aves",
   "region": "Thailand",
-  "version": 11,
+  "version": 9,
   "license": "Mixed; see item-level licences and provenance",
   "releaseStatus": "preview",
   "releaseNotes": {
-    "en": "Preview checklist: 1345/1493 species have species-specific images with machine-recorded open licences and source pages. Wikimedia Commons images were matched by exact scientific name through Wikidata P225/P18; iNaturalist images use exact-name research-grade observations. Remaining species use archetypes pending verified rights-cleared images. Species accounts have not had expert field-guide review."
+    "en": "Preview checklist: 1368/1493 species have species-specific images with machine-recorded open licences and source pages. Wikimedia Commons images were matched by exact scientific name through Wikidata P225/P18; iNaturalist images use exact-name research-grade observations. Remaining species use archetypes pending verified rights-cleared images. Species accounts have not had expert field-guide review."
   },
   "sources": [
     "GBIF occurrence species facets and Backbone taxonomy (api.gbif.org)",
@@ -22,8 +22,8 @@
   ],
   "speciesCount": 1493,
   "sizeBytes": {
-    "thumb": 57523086,
-    "full": 57523086
+    "thumb": 58471977,
+    "full": 58471977
   },
   "idRemap": [],
   "traitSchema": {
