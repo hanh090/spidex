@@ -234,10 +234,6 @@ export function Packs() {
         {/* The screen's own heading. NavBar carries a title but it is chrome,
             not an outline entry, so heading navigation had nothing to land on. */}
         <h1 className="t-title" style={{ margin: '0 0 var(--space-2)' }}>{t('packs.title')}</h1>
-        <p className="t-body" style={{ color: 'var(--ink-muted)', margin: '0 0 var(--space-6)', textWrap: 'pretty' }}>
-          {t('packs.lede')}
-        </p>
-
         {listed.length > 0 && (
           <div className="pack-filters" role="group" aria-label={t('packs.filterLabel')}>
             <label>
