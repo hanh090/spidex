@@ -19,22 +19,24 @@ Reasons:
 
 ## Current staged tranche (2026-11-27)
 
-- Staged candidate coverage: 4,261/5,003 rows (85.2%): `bird-vn` 906/962, `butterfly-vn` 1,037/1,429, `bird-th` 1,345/1,493, `butterfly-th` 973/1,119.
-- Staged hosted objects: 4,261 immutable WebP derivatives, 180,858,210 bytes (172.5 MiB), all sha256-documented in `data/media/pack-media-release.json`.
+- Staged candidate coverage: 4,618/5,003 rows (92.3%): `bird-vn` 956/962 (99.4%), `butterfly-vn` 1,140/1,429 (79.8%), `bird-th` 1,460/1,493 (97.8%), `butterfly-th` 1,062/1,119 (94.9%).
+- Staged hosted objects: 4,618 immutable WebP derivatives, 195,459,154 bytes (186.4 MiB), all sha256-documented in `data/media/pack-media-release.json`.
 - Delivered/live coverage before the approved upload: 0 of those staged objects are expected to resolve; exact probe output must be recorded with the release report. This is why the pack-data change remains unmergeable until the upload/probe step.
-- Unresolved rows: 742 archetype placeholders. Unique unresolved scientific names: 636 of 3,566; 277 of those still need the slow iNaturalist metadata assessment resumed.
+- Unresolved rows: 385 archetype placeholders / 352 unique scientific names, quantified with machine-readable per-row reasons in `data/media/unresolved-species-images-2026-11-27.json`. Most have no exact open research-grade photo, no exact Commons category/file, no usable exact GBIF taxonomy or no occurrence media with an image-level open licence.
 
 ## Pipeline artifact contract
 
 1. `data/media/commons-species-images-2026-11-27.jsonl` records Wikidata/Commons exact-name identity, source page, author, licence, source hash, retrieval date, and rejection reasons.
-2. `data/media/inat-species-images-2026-11-27.jsonl` records the same evidence for exact-name research-grade iNaturalist photos.
-3. `scripts/acquire_commons_species_images.py --apply --write` uses ImageMagick (`magick`) to create compressed immutable 640px WebP derivatives under ignored `public/packs/*/img/` paths and rewrites only rows whose evidence passes.
-4. `python3 scripts/check_species_images.py --verify-local-media` fails on missing/incorrect rights evidence, missing local derivative files, or derivative hash mismatches.
-5. `python3 scripts/check_pack_media.py --write-manifest` hashes every untracked referenced media file and rewrites `data/media/pack-media-release.json`. That manifest is committed and is the durable staging artifact.
-6. `python3 scripts/check_pack_media.py` is structural: every media reference must either be git-tracked or documented in the hosted-media manifest. CI runs it.
-7. CI additionally probes production `/packs/...` for newly referenced hosted objects. Until the R2 upload is approved and completed, that probe is expected to fail; the PR must not merge in that state.
-8. `node scripts/upload-pack-media.mjs --dry-run` validates local bytes against the manifest without network or credentials.
-9. `python3 scripts/check_fresh_checkout_media.py` reproduces the committed-file boundary in a fresh local clone, builds it, and probes one staged production object per pack. `--require-live` must pass before release; before the approved upload it is expected to report staged-but-not-live media.
+2. `data/media/commons-category-species-images-2026-11-27.jsonl` records exact scientific-name Commons category evidence. Multi-taxon plates/files, conflicting Latin file titles, sonograms, maps, unclear attribution, NC/ND, tiny and blurred media are rejected.
+3. `data/media/inat-species-images-2026-11-27.jsonl` records exact-name research-grade iNaturalist evidence. `data/media/inat-synonym-species-images-2026-11-27.jsonl` records only same-rank orthographic or same-epithet synonym mappings, with GBIF dataset evidence and mandatory manual-review flags.
+4. `data/media/gbif-species-images-2026-11-27.jsonl` records exact GBIF species-concept occurrence media; the media object itself must carry an open licence plus creator/rights-holder metadata, and occurrences are filtered against the exact target species key/rank.
+5. `scripts/acquire_commons_species_images.py --apply --write` uses ImageMagick (`magick`) to create compressed immutable 640px WebP derivatives under ignored `public/packs/*/img/` paths and rewrites only rows whose evidence passes.
+6. `python3 scripts/check_species_images.py --verify-local-media` fails on missing/incorrect rights evidence, missing local derivative files, or derivative hash mismatches.
+7. `python3 scripts/check_pack_media.py --write-manifest` hashes every untracked referenced media file and rewrites `data/media/pack-media-release.json`. That manifest is committed and is the durable staging artifact.
+8. `python3 scripts/check_pack_media.py` is structural: every media reference must either be git-tracked or documented in the hosted-media manifest. CI runs it.
+9. CI additionally probes production `/packs/...` for newly referenced hosted objects. Until the R2 upload is approved and completed, that probe is expected to fail; the PR must not merge in that state.
+10. `node scripts/upload-pack-media.mjs --dry-run` validates local bytes against the manifest without network or credentials.
+11. `python3 scripts/check_fresh_checkout_media.py` reproduces the committed-file boundary in a fresh local clone, builds it, and probes one staged production object per pack. `--require-live` must pass before release; before the approved upload it is expected to report staged-but-not-live media.
 
 ## Atomic rollout procedure after owner/coordinator approval
 

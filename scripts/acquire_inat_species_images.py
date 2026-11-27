@@ -154,7 +154,7 @@ def metadata(names, workers_pause=1.05, preferred_places=None, workers=1):
 
 def download_photo(url):
     try:
-        blob, ctype = common.http_bytes(url, timeout=90)
+        blob, ctype = common.http_bytes(url, timeout=30)
         ext = common.extension_for(ctype, url)
         if not ext or len(blob) < 3000:
             return {"status": "download-failed", "reason": f"unsupported or tiny response {ctype}"}

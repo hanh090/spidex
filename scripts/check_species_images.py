@@ -18,6 +18,16 @@ PACKS = ("bird-vn", "butterfly-vn", "bird-th", "butterfly-th")
 OPEN_REFERENCE_LICENSES = {"cc0", "pd", "cc-by", "cc-by-sa"}
 COMMONS_MODEL = "wikimedia-commons-image"
 INAT_MODEL = "inaturalist-photo"
+COMMONS_CATEGORY_MODEL = "wikimedia-commons-category-image"
+GBIF_MODEL = "gbif-occurrence-media"
+INAT_SYNONYM_MATCH = "synonym-mediated exact scientific name; research-grade iNaturalist observation"
+GBIF_SYNONYM_MATCH = "synonym-mediated exact GBIF species concept; occurrence-level open media licence"
+SOURCE_MODEL_MATCHES = {
+    COMMONS_MODEL: "exact scientific name via Wikidata P225; curated P18 image",
+    INAT_MODEL: "exact scientific name; research-grade iNaturalist observation",
+    COMMONS_CATEGORY_MODEL: "exact scientific-name Wikimedia Commons category; direct category member",
+    GBIF_MODEL: "exact GBIF species concept; occurrence-level open media licence",
+}
 
 
 def rows_for(pack: str) -> list[dict]:
@@ -54,18 +64,29 @@ def audit(verify_local_media: bool = False) -> tuple[dict, list[str]]:
                     errors.append(f"{pack}/{name}: displayed image licence is NC/ND")
                 if not im.get("credit") or not im.get("license"):
                     errors.append(f"{pack}/{name}: displayed image lacks credit/licence")
-                if verify_local_media and model in {COMMONS_MODEL, INAT_MODEL}:
+                if verify_local_media and model in SOURCE_MODEL_MATCHES:
                     media_path = ROOT / "public/packs" / pack / im.get("thumbUrl", "")
                     if not media_path.exists():
                         errors.append(f"{pack}/{name}: verified image file missing locally")
                     elif plate.get("imageSha256") and hashlib.sha256(media_path.read_bytes()).hexdigest() != plate.get("imageSha256"):
                         errors.append(f"{pack}/{name}: verified image file hash does not match provenance")
-            if model in {COMMONS_MODEL, INAT_MODEL}:
+            if model in SOURCE_MODEL_MATCHES:
                 stats["verified_source_image"] += 1
+                stats[f"model:{model}"] += 1
                 commons_by_species[(pack, name)] = plate.get("imageSha256")
-                expected = "exact scientific name; research-grade iNaturalist observation" if model == INAT_MODEL else "exact scientific name via Wikidata P225; curated P18 image"
-                if plate.get("match") != expected:
+                expected = SOURCE_MODEL_MATCHES[model]
+                valid_matches = {expected}
+                if model == INAT_MODEL:
+                    valid_matches.add(INAT_SYNONYM_MATCH)
+                if model == GBIF_MODEL:
+                    valid_matches.add(GBIF_SYNONYM_MATCH)
+                if plate.get("match") not in valid_matches:
                     errors.append(f"{pack}/{name}: source image lacks exact-name identity evidence")
+                if plate.get("match") in {INAT_SYNONYM_MATCH, GBIF_SYNONYM_MATCH}:
+                    review = plate.get("taxonomyReview") or {}
+                    if review.get("originalName") != name or not review.get("queryName") or not review.get("acceptedUsageKey") or review.get("manualReviewRequired") is not True:
+                        errors.append(f"{pack}/{name}: synonym-mediated image lacks complete source-taxonomy review evidence")
+                    stats["synonym_review_candidate"] += 1
                 if not plate.get("referencePhotoUrl") or not plate.get("referenceAuthor"):
                     errors.append(f"{pack}/{name}: source image lacks source page or author")
                 if not plate.get("imageSha256"):
@@ -90,9 +111,11 @@ def audit(verify_local_media: bool = False) -> tuple[dict, list[str]]:
             "speciesSpecificCandidates": stats["species_specific_candidate"],
             "verifiedSourceImages": stats["verified_source_image"],
             "legacyOpenReference": stats["legacy_open_reference"],
+            "synonymReviewCandidates": stats["synonym_review_candidate"],
             "placeholdersOrArchetypes": stats["placeholder_or_archetype"],
             "coveragePercent": round(100 * stats["species_specific_candidate"] / len(rows), 1),
             "referenceLicenses": dict(licenses),
+            "sourceModels": {key.removeprefix("model:"): value for key, value in sorted(stats.items()) if key.startswith("model:")},
             "placeholderReasons": dict(reasons.most_common(12)),
         }
     shared = {digest: sorted(names) for digest, names in image_species.items() if len(names) > 1}

@@ -6,11 +6,11 @@
   },
   "taxonGroup": "lepidoptera",
   "region": "Thailand",
-  "version": 6,
+  "version": 7,
   "license": "Mixed; see item-level licences and provenance",
   "releaseStatus": "preview",
   "releaseNotes": {
-    "en": "Preview checklist: 1024/1119 species have species-specific images with machine-recorded open licences and source pages. Wikimedia Commons images were matched by exact scientific name through Wikidata P225/P18; iNaturalist images use exact-name research-grade observations. Remaining species use archetypes pending verified rights-cleared images. Species accounts have not had expert field-guide review."
+    "en": "Preview checklist: 1062/1119 species have species-specific images with machine-recorded open licences and source pages. Wikimedia Commons images were matched by exact scientific name through Wikidata P225/P18 or exact scientific-name Commons categories; iNaturalist and GBIF occurrence media use exact taxon concepts, with synonym-mediated rows explicitly flagged for taxonomic review. Remaining species use archetypes pending verified rights-cleared images. Species accounts have not had expert field-guide review."
   },
   "sources": [
     "GBIF occurrence species facets and Backbone taxonomy (api.gbif.org)",
@@ -19,12 +19,14 @@
     "LepTraits 1.0 species trait data (Shirey et al. 2022; CC0)",
     "HOSTS Lepidopteran hostplants archive (Natural History Museum 2023; CC0)",
     "Wikimedia Commons images matched through exact Wikidata scientific names (per-file CC0/PD/CC BY/CC BY-SA; data/media/commons-species-images-2026-11-27.jsonl)",
-    "iNaturalist exact-name research-grade observation photos (per-photo CC0/CC BY/CC BY-SA; data/media/inat-species-images-2026-11-27.jsonl)"
+    "iNaturalist exact-name research-grade observation photos (per-photo CC0/CC BY/CC BY-SA; data/media/inat-species-images-2026-11-27.jsonl)",
+    "Wikimedia Commons direct exact scientific-name category images (per-file CC0/PD/CC BY/CC BY-SA; data/media/commons-category-species-images-2026-11-27.jsonl)",
+    "GBIF occurrence media with image-level CC0/PD/CC BY/CC BY-SA metadata and exact GBIF species-concept validation (data/media/gbif-species-images-2026-11-27.jsonl)"
   ],
   "speciesCount": 1119,
   "sizeBytes": {
-    "thumb": 42800004,
-    "full": 42800004
+    "thumb": 44234074,
+    "full": 44234074
   },
   "idRemap": [],
   "traitSchema": {

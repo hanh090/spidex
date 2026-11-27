@@ -444,43 +444,152 @@ def update_pack_manifest(pack: str, rows: list[dict], stats: Counter, write: boo
     if missing:
         raise RuntimeError(f"{pack}: cannot measure {len(missing)} legacy media files: {missing[:4]}")
     total = len(rows)
-    covered = stats["commons_image"] + stats["inat_image"] + stats["preexisting_open"]
+    covered = total - stats["placeholder"]
     manifest["version"] = int(manifest["version"]) + 1
     manifest["sizeBytes"] = {"thumb": thumb, "full": full}
     manifest["speciesCount"] = total
     note = (
         f"Preview checklist: {covered}/{total} species have species-specific images with machine-recorded open licences and source pages. "
-        "Wikimedia Commons images were matched by exact scientific name through Wikidata P225/P18; iNaturalist images use exact-name research-grade observations. Remaining species use archetypes pending verified rights-cleared images. "
+        "Wikimedia Commons images were matched by exact scientific name through Wikidata P225/P18 or exact scientific-name Commons categories; iNaturalist and GBIF occurrence media use exact taxon concepts, with synonym-mediated rows explicitly flagged for taxonomic review. Remaining species use archetypes pending verified rights-cleared images. "
         "Species accounts have not had expert field-guide review."
     )
     manifest.setdefault("releaseNotes", {})["en"] = note
+    manifest.setdefault("sources", [])
     source = "Wikimedia Commons images matched through exact Wikidata scientific names (per-file CC0/PD/CC BY/CC BY-SA; data/media/commons-species-images-2026-11-27.jsonl)"
-    if source not in manifest.setdefault("sources", []):
+    if stats["commons_image"] and source not in manifest["sources"]:
         manifest["sources"].append(source)
+    category_source = "Wikimedia Commons direct exact scientific-name category images (per-file CC0/PD/CC BY/CC BY-SA; data/media/commons-category-species-images-2026-11-27.jsonl)"
+    if stats["commons_category_image"] and category_source not in manifest["sources"]:
+        manifest["sources"].append(category_source)
     inat_source = "iNaturalist exact-name research-grade observation photos (per-photo CC0/CC BY/CC BY-SA; data/media/inat-species-images-2026-11-27.jsonl)"
-    if inat_source not in manifest["sources"]:
+    if stats["inat_image"] and inat_source not in manifest["sources"]:
         manifest["sources"].append(inat_source)
+    inat_synonym_source = "iNaturalist research-grade observation photos through GBIF-recorded exact synonym mappings, manually review-flagged (per-photo CC0/CC BY/CC BY-SA; data/media/inat-synonym-species-images-2026-11-27.jsonl)"
+    if stats["inat_synonym_image"] and inat_synonym_source not in manifest["sources"]:
+        manifest["sources"].append(inat_synonym_source)
+    gbif_source = "GBIF occurrence media with image-level CC0/PD/CC BY/CC BY-SA metadata and exact GBIF species-concept validation (data/media/gbif-species-images-2026-11-27.jsonl)"
+    if (stats["gbif_image"] or stats["gbif_synonym_image"]) and gbif_source not in manifest["sources"]:
+        manifest["sources"].append(gbif_source)
     if write:
         path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
 
 
-def apply_to_packs(write: bool = False) -> dict[str, Counter]:
+def read_records_jsonl(path: Path) -> dict[str, dict]:
+    if not path.exists():
+        return {}
+    return {json.loads(line)["sciName"]: json.loads(line) for line in path.read_text().splitlines() if line.strip()}
+
+
+def acquisition_record_sets() -> tuple[dict[str, dict], dict[str, dict], dict[str, dict], dict[str, dict], dict[str, dict]]:
     records = read_manifest()
-    inat_path = MEDIA_DIR / f"inat-species-images-{DATE}.jsonl"
-    inat_records = {}
-    if inat_path.exists():
-        inat_records = {json.loads(line)["sciName"]: json.loads(line) for line in inat_path.read_text().splitlines() if line.strip()}
+    inat_records = read_records_jsonl(MEDIA_DIR / f"inat-species-images-{DATE}.jsonl")
+    category_records = read_records_jsonl(MEDIA_DIR / f"commons-category-species-images-{DATE}.jsonl")
+    inat_synonym_records = read_records_jsonl(MEDIA_DIR / f"inat-synonym-species-images-{DATE}.jsonl")
+    gbif_records = read_records_jsonl(MEDIA_DIR / f"gbif-species-images-{DATE}.jsonl")
+    return records, inat_records, category_records, inat_synonym_records, gbif_records
+
+
+def source_profile(rec: dict) -> dict:
+    source_system = rec.get("sourceSystem", "commons")
+    if source_system == "inaturalist":
+        return {
+            "prefix": "inatsyn" if rec.get("taxonomyReview") else "inat",
+            "counter": "inat_synonym_image" if rec.get("taxonomyReview") else "inat_image",
+            "model": "inaturalist-photo",
+            "match": "exact scientific name; research-grade iNaturalist observation",
+            "identitySource": "iNaturalist",
+            "identityUrl": rec.get("filePageUrl"),
+            "referenceSource": "iNaturalist",
+        }
+    if source_system == "gbif":
+        return {
+            "prefix": "gbifsyn" if rec.get("taxonomyReview") else "gbif",
+            "counter": "gbif_synonym_image" if rec.get("taxonomyReview") else "gbif_image",
+            "model": "gbif-occurrence-media",
+            "match": "exact GBIF species concept; occurrence-level open media licence",
+            "identitySource": "GBIF",
+            "identityUrl": "https://www.gbif.org/species/" + str(rec.get("gbifSpeciesKey") or ""),
+            "referenceSource": "GBIF occurrence media",
+        }
+    if source_system == "commons-category":
+        return {
+            "prefix": "wmcat",
+            "counter": "commons_category_image",
+            "model": "wikimedia-commons-category-image",
+            "match": "exact scientific-name Wikimedia Commons category; direct category member",
+            "identitySource": "Wikimedia Commons category",
+            "identityUrl": rec.get("categoryUrl"),
+            "referenceSource": "Wikimedia Commons",
+        }
+    return {
+        "prefix": "wmc",
+        "counter": "commons_image",
+        "model": "wikimedia-commons-image",
+        "match": "exact scientific name via Wikidata P225; curated P18 image",
+        "identitySource": "Wikidata",
+        "identityUrl": rec.get("wikidataItem"),
+        "referenceSource": "Wikimedia Commons",
+    }
+
+
+def failure_reason(commons_rec: dict, inat_rec: dict, category_rec: dict, inat_synonym_rec: dict, gbif_rec: dict) -> str:
+    reason = commons_rec.get("status", "no-rights-cleared-image")
+    if category_rec.get("status"):
+        reason += "; commons-category:" + category_rec["status"]
+    if inat_rec.get("status"):
+        reason += "; inat:" + inat_rec["status"]
+    if inat_synonym_rec.get("status"):
+        reason += "; inat-synonym:" + inat_synonym_rec["status"]
+    if gbif_rec.get("status"):
+        reason += "; gbif:" + gbif_rec["status"]
+    return reason
+
+
+def trusted_existing_image(row: dict) -> str | None:
+    plate = (row.get("provenance") or {}).get("plate") or {}
+    images = row.get("images") or []
+    non_archetype = [im for im in images if "archetype" not in im.get("thumbUrl", "") and "placeholder" not in im.get("thumbUrl", "")]
+    trusted_models = {
+        "wikimedia-commons-image": "commons_image",
+        "inaturalist-photo": "inat_image",
+        "wikimedia-commons-category-image": "commons_category_image",
+        "gbif-occurrence-media": "gbif_image",
+    }
+    reference = (plate.get("referenceLicense") or "").lower()
+    if non_archetype and not plate.get("placeholder") and reference in {"cc0", "pd", "cc-by", "cc-by-sa"}:
+        if plate.get("model") == "inaturalist-photo" and plate.get("taxonomyReview"):
+            return "inat_synonym_image"
+        return trusted_models.get(plate.get("model"))
+    return None
+
+
+def apply_to_packs(write: bool = False) -> dict[str, Counter]:
+    records, inat_records, category_records, inat_synonym_records, gbif_records = acquisition_record_sets()
     species = load_pack_species()
     stats: dict[str, Counter] = {}
     for pack, rows in species.items():
         counter: Counter = Counter()
         for row in rows:
+            ambiguous_new_source = any(
+                source_records.get(row["sciName"], {}).get("status") == "ambiguous-shared-image"
+                for source_records in (records, category_records, inat_records, gbif_records, inat_synonym_records)
+            )
+            existing_key = None if ambiguous_new_source else trusted_existing_image(row)
+            if existing_key:
+                # Do not overwrite established provenance with a lower-priority new source.
+                counter[existing_key] += 1
+                continue
             commons_rec = records.get(row["sciName"], {})
             inat_rec = inat_records.get(row["sciName"], {})
-            rec = commons_rec if commons_rec.get("status") == "downloaded" else inat_rec
-            if rec.get("status") != "downloaded":
-                rec = commons_rec
-            if rec.get("status") == "downloaded" and rec.get("sha256"):
+            category_rec = category_records.get(row["sciName"], {})
+            inat_synonym_rec = inat_synonym_records.get(row["sciName"], {})
+            gbif_rec = gbif_records.get(row["sciName"], {})
+            rec = {}
+            for candidate in (commons_rec, category_rec, inat_rec, gbif_rec, inat_synonym_rec):
+                if candidate.get("status") == "downloaded" and candidate.get("sha256"):
+                    rec = candidate
+                    break
+            if rec:
                 derivative = derivative_for(rec["cacheFile"])
                 if derivative:
                     derivative_path, derivative_hash, _derivative_bytes = derivative
@@ -491,16 +600,15 @@ def apply_to_packs(write: bool = False) -> dict[str, Counter]:
                     ext = rec["extension"]
                     media_hash = rec["sha256"]
                     source_path = CACHE_DIR / rec["cacheFile"]
-                source_system = rec.get("sourceSystem", "commons")
-                prefix = "inat" if source_system == "inaturalist" else "wmc"
-                filename = f"img/{prefix}-{slugify(row['sciName'])}-{media_hash[:12]}.{ext}"
+                profile = source_profile(rec)
+                filename = f"img/{profile['prefix']}-{slugify(row['sciName'])}-{media_hash[:12]}.{ext}"
                 dest = ROOT / "public/packs" / pack / filename
                 if write:
                     dest.parent.mkdir(parents=True, exist_ok=True)
                     if not dest.exists():
                         shutil.copyfile(source_path, dest)
                 image = {
-                    "id": f"{row['id']}-{prefix}",
+                    "id": f"{row['id']}-{profile['prefix']}",
                     "aspect": aspect_for(pack),
                     "credit": rec["credit"],
                     "license": rec["license"],
@@ -514,14 +622,13 @@ def apply_to_packs(write: bool = False) -> dict[str, Counter]:
                 row["images"] = [image]
                 plate = row.setdefault("provenance", {}).setdefault("plate", {})
                 plate.clear()
-                is_inat = source_system == "inaturalist"
                 plate.update({
-                    "model": "inaturalist-photo" if is_inat else "wikimedia-commons-image",
+                    "model": profile["model"],
                     "placeholder": False,
-                    "match": "exact scientific name; research-grade iNaturalist observation" if is_inat else "exact scientific name via Wikidata P225; curated P18 image",
-                    "identitySource": "iNaturalist" if is_inat else "Wikidata",
-                    "identityUrl": rec.get("filePageUrl") if is_inat else rec.get("wikidataItem"),
-                    "referenceSource": "iNaturalist" if is_inat else "Wikimedia Commons",
+                    "match": rec.get("match") or profile["match"],
+                    "identitySource": profile["identitySource"],
+                    "identityUrl": profile["identityUrl"],
+                    "referenceSource": profile["referenceSource"],
                     "referencePhotoUrl": rec.get("filePageUrl"),
                     "referenceAuthor": rec.get("creator"),
                     "referenceLicense": rec.get("licenseFamily"),
@@ -533,16 +640,16 @@ def apply_to_packs(write: bool = False) -> dict[str, Counter]:
                     "derivative": "640px max WebP q82" if derivative else "source thumbnail",
                     "width": rec.get("width"),
                     "height": rec.get("height"),
+                    "sharpness": rec.get("sharpness"),
                     "retrieved": DATE,
                 })
-                counter["inat_image" if is_inat else "commons_image"] += 1
+                if rec.get("taxonomyReview"):
+                    plate["taxonomyReview"] = rec["taxonomyReview"]
+                counter[profile["counter"]] += 1
             else:
                 plate = (row.get("provenance") or {}).get("plate") or {}
-                ref = (plate.get("referenceLicense") or "").lower()
-                already_open = False  # legacy redrawn plates are withheld until their reference identity is rechecked
-                if already_open:
-                    counter["preexisting_open"] += 1
-                    continue
+                prior_ref = plate.get("referenceLicense")
+                prior_source = plate.get("referenceSource")
                 # Do not present legacy/generated art with unrecorded or restricted
                 # reference rights as a species portrait. The archetype is honest.
                 arch = archetype_for(pack, row)
@@ -555,12 +662,10 @@ def apply_to_packs(write: bool = False) -> dict[str, Counter]:
                     "fullUrl": arch,
                 }]
                 row.setdefault("provenance", {}).setdefault("plate", {})
-                prior_ref = plate.get("referenceLicense")
-                prior_source = plate.get("referenceSource")
                 row["provenance"]["plate"].update({
                     "model": "archetype-fallback",
                     "placeholder": True,
-                    "withheldReason": prior_ref or (rec.get("status", "no-rights-cleared-image") + (("; inat:" + inat_rec.get("status")) if inat_rec.get("status") else "")),
+                    "withheldReason": prior_ref or failure_reason(commons_rec, inat_rec, category_rec, inat_synonym_rec, gbif_rec),
                     "priorReferenceLicense": prior_ref,
                     "priorReferenceSource": prior_source,
                 })

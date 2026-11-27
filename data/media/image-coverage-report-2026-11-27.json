@@ -8,102 +8,140 @@
   "generated": "2026-11-27",
   "packs": {
     "bird-th": {
-      "coveragePercent": 91.6,
+      "coveragePercent": 97.8,
       "legacyOpenReference": 0,
       "placeholderReasons": {
-        "ambiguous-shared-image; inat:no-exact-open-photo": 19,
-        "ambiguous-shared-image; inat:no-research-grade-results": 5,
-        "attribution-rejected; inat:no-exact-open-photo": 2,
-        "license-rejected; inat:no-exact-open-photo": 1,
-        "no-wikidata-image; inat:no-exact-open-photo": 54,
-        "no-wikidata-image; inat:no-research-grade-results": 7,
-        "no-wikidata-item; inat:no-exact-open-photo": 24,
-        "no-wikidata-item; inat:no-research-grade-results": 13
+        "ambiguous-shared-image; commons-category:empty-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media": 1,
+        "ambiguous-shared-image; commons-category:no-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:download-failed": 2,
+        "cc-by": 1,
+        "no-wikidata-image; commons-category:empty-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media": 2,
+        "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media": 7,
+        "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media": 2,
+        "no-wikidata-item; commons-category:no-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media": 6,
+        "no-wikidata-item; commons-category:no-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:no-usable-gbif-taxonomy": 1,
+        "no-wikidata-item; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media": 4,
+        "no-wikidata-item; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-usable-gbif-taxonomy": 6,
+        "no-wikidata-item; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:quality-rejected": 1
       },
-      "placeholdersOrArchetypes": 125,
+      "placeholdersOrArchetypes": 33,
       "referenceLicenses": {
-        "cc-by": 383,
-        "cc-by-sa": 819,
-        "cc0": 68,
+        "cc-by": 424,
+        "cc-by-sa": 829,
+        "cc0": 109,
         "pd": 98
       },
+      "sourceModels": {
+        "gbif-occurrence-media": 76,
+        "inaturalist-photo": 100,
+        "wikimedia-commons-category-image": 16,
+        "wikimedia-commons-image": 1268
+      },
       "species": 1493,
-      "speciesSpecificCandidates": 1368,
-      "verifiedSourceImages": 1368
+      "speciesSpecificCandidates": 1460,
+      "synonymReviewCandidates": 2,
+      "verifiedSourceImages": 1460
     },
     "bird-vn": {
-      "coveragePercent": 95.3,
+      "coveragePercent": 99.4,
       "legacyOpenReference": 0,
       "placeholderReasons": {
-        "ambiguous-shared-image; inat:no-exact-open-photo": 6,
-        "ambiguous-shared-image; inat:no-research-grade-results": 1,
-        "attribution-rejected; inat:no-exact-open-photo": 1,
-        "license-rejected; inat:no-exact-open-photo": 1,
-        "no-wikidata-image; inat:no-exact-open-photo": 14,
-        "no-wikidata-image; inat:no-research-grade-results": 1,
-        "no-wikidata-item; inat:no-exact-open-photo": 17,
-        "no-wikidata-item; inat:no-research-grade-results": 4
+        "cc-by": 1,
+        "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-usable-gbif-taxonomy": 1,
+        "no-wikidata-item; commons-category:no-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:no-usable-gbif-taxonomy": 1,
+        "no-wikidata-item; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-usable-gbif-taxonomy": 3
       },
-      "placeholdersOrArchetypes": 45,
+      "placeholdersOrArchetypes": 6,
       "referenceLicenses": {
-        "cc-by": 260,
-        "cc-by-sa": 569,
-        "cc0": 40,
+        "cc-by": 284,
+        "cc-by-sa": 573,
+        "cc0": 51,
         "pd": 48
       },
+      "sourceModels": {
+        "gbif-occurrence-media": 20,
+        "inaturalist-photo": 54,
+        "wikimedia-commons-category-image": 10,
+        "wikimedia-commons-image": 872
+      },
       "species": 962,
-      "speciesSpecificCandidates": 917,
-      "verifiedSourceImages": 917
+      "speciesSpecificCandidates": 956,
+      "synonymReviewCandidates": 17,
+      "verifiedSourceImages": 956
     },
     "butterfly-th": {
-      "coveragePercent": 91.5,
+      "coveragePercent": 94.9,
       "legacyOpenReference": 0,
       "placeholderReasons": {
-        "ambiguous-shared-image; inat:no-research-grade-results": 2,
-        "no-wikidata-image; inat:no-exact-open-photo": 13,
-        "no-wikidata-image; inat:no-research-grade-results": 62,
-        "no-wikidata-item; inat:no-exact-open-photo": 2,
-        "no-wikidata-item; inat:no-research-grade-results": 16
+        "ambiguous-shared-image; commons-category:no-rights-cleared-category-file; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media": 1,
+        "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media": 2,
+        "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:no-usable-gbif-taxonomy": 1,
+        "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:download-failed": 3,
+        "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media": 16,
+        "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-usable-gbif-taxonomy": 6,
+        "no-wikidata-image; commons-category:no-rights-cleared-category-file; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media": 7,
+        "no-wikidata-image; commons-category:no-rights-cleared-category-file; inat:no-research-grade-results; inat-synonym:rank-changing-synonym-rejected; gbif:rank-changing-synonym-rejected": 2,
+        "no-wikidata-item; commons-category:empty-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media": 2,
+        "no-wikidata-item; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-research-grade-results; gbif:no-rights-cleared-gbif-media": 1,
+        "no-wikidata-item; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media": 3,
+        "no-wikidata-item; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-usable-gbif-taxonomy": 5
       },
-      "placeholdersOrArchetypes": 95,
+      "placeholdersOrArchetypes": 57,
       "referenceLicenses": {
-        "cc-by": 326,
-        "cc-by-sa": 442,
-        "cc0": 20,
+        "cc-by": 340,
+        "cc-by-sa": 445,
+        "cc0": 41,
         "pd": 236
       },
+      "sourceModels": {
+        "gbif-occurrence-media": 33,
+        "inaturalist-photo": 135,
+        "wikimedia-commons-category-image": 5,
+        "wikimedia-commons-image": 889
+      },
       "species": 1119,
-      "speciesSpecificCandidates": 1024,
-      "verifiedSourceImages": 1024
+      "speciesSpecificCandidates": 1062,
+      "synonymReviewCandidates": 0,
+      "verifiedSourceImages": 1062
     },
     "butterfly-vn": {
-      "coveragePercent": 75.7,
+      "coveragePercent": 79.8,
       "legacyOpenReference": 0,
       "placeholderReasons": {
-        "ambiguous-shared-image; inat:no-exact-open-photo": 2,
-        "ambiguous-shared-image; inat:no-research-grade-results": 6,
-        "attribution-rejected; inat:no-exact-open-photo": 1,
-        "no-wikidata-image; inat:no-exact-open-photo": 19,
-        "no-wikidata-image; inat:no-research-grade-results": 247,
-        "no-wikidata-item; inat:no-exact-open-photo": 9,
-        "no-wikidata-item; inat:no-research-grade-results": 62,
-        "quality-rejected; inat:no-research-grade-results": 1
+        "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media": 3,
+        "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:no-usable-gbif-taxonomy": 3,
+        "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:download-failed": 5,
+        "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media": 70,
+        "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-usable-gbif-taxonomy": 91,
+        "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:rank-changing-synonym-rejected; gbif:rank-changing-synonym-rejected": 9,
+        "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:uncertain-different-epithet-synonym-rejected; gbif:uncertain-different-epithet-synonym-rejected": 7,
+        "no-wikidata-image; commons-category:no-rights-cleared-category-file; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media": 13,
+        "no-wikidata-image; commons-category:no-rights-cleared-category-file; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-usable-gbif-taxonomy": 4,
+        "no-wikidata-image; commons-category:no-rights-cleared-category-file; inat:no-research-grade-results; inat-synonym:rank-changing-synonym-rejected; gbif:rank-changing-synonym-rejected": 4,
+        "no-wikidata-item; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media": 8,
+        "no-wikidata-item; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-usable-gbif-taxonomy": 41
       },
-      "placeholdersOrArchetypes": 347,
+      "placeholdersOrArchetypes": 289,
       "referenceLicenses": {
-        "cc-by": 301,
-        "cc-by-sa": 549,
-        "cc0": 20,
-        "pd": 212
+        "cc-by": 314,
+        "cc-by-sa": 560,
+        "cc0": 52,
+        "pd": 214
+      },
+      "sourceModels": {
+        "gbif-occurrence-media": 41,
+        "inaturalist-photo": 129,
+        "wikimedia-commons-category-image": 17,
+        "wikimedia-commons-image": 953
       },
       "species": 1429,
-      "speciesSpecificCandidates": 1082,
-      "verifiedSourceImages": 1082
+      "speciesSpecificCandidates": 1140,
+      "synonymReviewCandidates": 1,
+      "verifiedSourceImages": 1140
     }
   },
   "totals": {
-    "candidatePercent": 87.8,
-    "candidateRows": 4391,
+    "candidatePercent": 92.3,
+    "candidateRows": 4618,
     "gateErrorCount": 0,
     "species": 5003
   }
