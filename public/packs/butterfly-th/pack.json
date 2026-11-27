@@ -6,11 +6,11 @@
   },
   "taxonGroup": "lepidoptera",
   "region": "Thailand",
-  "version": 7,
+  "version": 8,
   "license": "Mixed; see item-level licences and provenance",
   "releaseStatus": "preview",
   "releaseNotes": {
-    "en": "Preview checklist: 1062/1119 species have species-specific images with machine-recorded open licences and source pages. Wikimedia Commons images were matched by exact scientific name through Wikidata P225/P18 or exact scientific-name Commons categories; iNaturalist and GBIF occurrence media use exact taxon concepts, with synonym-mediated rows explicitly flagged for taxonomic review. Remaining species use archetypes pending verified rights-cleared images. Species accounts have not had expert field-guide review."
+    "en": "Preview checklist: 1062/1119 species have species-specific image candidates with machine-recorded open licences and source pages: 1062 exact-name verified and 0 provisional synonym-mediated rows pending expert taxonomic review. Wikimedia Commons images were matched by exact scientific name through Wikidata P225/P18 or exact scientific-name Commons categories; iNaturalist and GBIF occurrence media use exact taxon concepts. Remaining species use archetypes pending verified rights-cleared images. Species accounts have not had expert field-guide review."
   },
   "sources": [
     "GBIF occurrence species facets and Backbone taxonomy (api.gbif.org)",
@@ -25,8 +25,8 @@
   ],
   "speciesCount": 1119,
   "sizeBytes": {
-    "thumb": 44234074,
-    "full": 44234074
+    "thumb": 44164578,
+    "full": 44164578
   },
   "idRemap": [],
   "traitSchema": {

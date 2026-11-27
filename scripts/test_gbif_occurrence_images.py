@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 import unittest
 
-from acquire_gbif_occurrence_images import candidate_from_occurrence, media_license, occurrence_matches
+from acquire_gbif_occurrence_images import NON_ORGANISM_MEDIA_IDENTIFIERS, candidate_from_occurrence, gbif_image_cache_url, media_license, occurrence_matches
 
 
 def occurrence(media):
@@ -41,6 +41,39 @@ class GbifOccurrenceImageTests(unittest.TestCase):
         rec, status = candidate_from_occurrence(occurrence([media(license="https://creativecommons.org/licenses/by-nc/4.0/")]), "Alpha example", "Alpha example", 10)
         self.assertIsNone(rec)
         self.assertEqual(status, "no-open-media-license")
+
+    def test_gbif_cache_url_is_md5_of_publisher_media_identifier(self):
+        rec = {"gbifOccurrenceKey": 2005380410, "mediaUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/31610070/original.jpg"}
+        self.assertEqual(
+            gbif_image_cache_url(rec),
+            "https://api.gbif.org/v1/image/cache/occurrence/2005380410/media/568639b65b65ddb9090d3d6ef1abce14",
+        )
+
+    def test_catalogue_register_and_tag_media_are_not_species_portraits(self):
+        for title in ("Catalog vol.107_535476-535500", "Bird Group Collector's Register: Aves", "USNM 123 Example TAG1"):
+            item = media()
+            item["title"] = title
+            rec, status = candidate_from_occurrence(occurrence([item]), "Alpha example", "Alpha example", 10)
+            self.assertIsNone(rec)
+            self.assertEqual(status, "non-organism-title-rejected")
+        item = media()
+        item["title"] = "USNM 123 Alpha example VEN"
+        rec, status = candidate_from_occurrence(occurrence([item]), "Alpha example", "Alpha example", 10)
+        self.assertEqual(status, "accepted")
+
+    def test_manually_reviewed_non_organism_media_is_rejected(self):
+        item = media()
+        item["identifier"] = sorted(NON_ORGANISM_MEDIA_IDENTIFIERS)[0]
+        rec, status = candidate_from_occurrence(occurrence([item]), "Alpha example", "Alpha example", 10)
+        self.assertIsNone(rec)
+        self.assertEqual(status, "non-organism-rejected")
+
+    def test_naturalis_label_scan_identifier_is_rejected(self):
+        item = media()
+        item["identifier"] = "https://medialib.naturalis.nl/file/id/RMNH.INS.351800_0001/format/large"
+        rec, status = candidate_from_occurrence(occurrence([item]), "Alpha example", "Alpha example", 10)
+        self.assertIsNone(rec)
+        self.assertEqual(status, "non-organism-rejected")
 
 
 if __name__ == "__main__":

@@ -76,6 +76,14 @@ def issues_for_pack(pack_id: str, manifest: dict, species: list[dict]) -> list[s
         issues.append("preview requires an English release note explaining its limitations")
     if status == "preview" and pack_id in SOURCE_AUDITED and not str(manifest.get("license", "")).startswith("Mixed;"):
         issues.append("audited preview must not claim a single licence for mixed or unresolved media")
+    provisional = [
+        row for row in species
+        if (((row.get("provenance") or {}).get("plate") or {}).get("taxonomyReview") or {}).get("manualReviewRequired") is True
+    ]
+    if status == "preview" and provisional:
+        note = " ".join(str(value) for value in (manifest.get("releaseNotes") or {}).values()).lower()
+        if "provisional" not in note or "synonym" not in note:
+            issues.append("preview with synonym-mediated images must describe them as provisional pending taxonomic review")
     if status != "complete":
         return issues
     review = manifest.get("contentReview") or {}
@@ -107,6 +115,9 @@ def issues_for_pack(pack_id: str, manifest: dict, species: list[dict]) -> list[s
                "BY-NC" in str(image.get("license", "")).upper()
                for image in row.get("images", [])):
             issues.append(f"{name}: NonCommercial image needs policy and permissions review")
+        plate = (row.get("provenance") or {}).get("plate") or {}
+        if (plate.get("taxonomyReview") or {}).get("manualReviewRequired") is True:
+            issues.append(f"{name}: synonym-mediated image is provisional pending expert taxonomic review")
     return issues
 
 

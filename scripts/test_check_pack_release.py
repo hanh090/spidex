@@ -63,6 +63,17 @@ class ReleaseGateTests(unittest.TestCase):
         self.assertTrue(any("restricted media licence" in issue for issue in issues))
         self.assertTrue(any("ShareAlike" in issue for issue in issues))
 
+    def test_synonym_review_images_are_provisional_in_preview_and_blocked_in_complete(self):
+        row = {"sciName": "X y", "family": "Testidae", "images": [],
+               "provenance": {"plate": {"taxonomyReview": {"manualReviewRequired": True}}}}
+        preview = {"releaseStatus": "preview", "speciesCount": 1, "releaseNotes": {"en": "Open images staged"}}
+        self.assertTrue(any("provisional pending taxonomic review" in issue for issue in issues_for_pack("bird-test", preview, [row])))
+        preview["releaseNotes"]["en"] = "Includes provisional synonym-mediated images pending expert taxonomic review"
+        self.assertFalse(any("provisional pending taxonomic review" in issue for issue in issues_for_pack("bird-test", preview, [row])))
+        complete = {"releaseStatus": "complete", "speciesCount": 1,
+                    "contentReview": {"reviewer": "Reviewer", "date": "2026-11-27"}}
+        self.assertTrue(any("provisional pending expert taxonomic review" in issue for issue in issues_for_pack("bird-test", complete, [row])))
+
 
 if __name__ == "__main__":
     unittest.main()

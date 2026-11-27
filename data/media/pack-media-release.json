@@ -1,10 +1,10 @@
 {
   "bucket": "spidex-packs",
-  "generated": "2026-11-27T11:12:26Z",
+  "generated": "2026-11-27T11:51:38Z",
   "generator": "scripts/check_pack_media.py --write-manifest",
   "immutable": "Object bytes are immutable; changed media must use a new object key.",
   "mediaRoute": "/packs/<pack>/<path>",
-  "objectCount": 4618,
+  "objectCount": 4608,
   "objects": [
     {
       "bytes": 110812,
@@ -127,28 +127,20 @@
       "sha256": "2b96c745d0dc21d166623231901567b75274e964f0cb9aaf577e2a869c321ec6"
     },
     {
-      "bytes": 42592,
+      "bytes": 22176,
       "contentType": "image/webp",
-      "key": "bundled/bird-th/img/gbif-dicaeum_melanozanthum-758fc0c6815f.webp",
+      "key": "bundled/bird-th/img/gbif-dicrurus_annectans-2b7285474d56.webp",
       "pack": "bird-th",
-      "path": "img/gbif-dicaeum_melanozanthum-758fc0c6815f.webp",
-      "sha256": "758fc0c6815fce01ff18325d03efbcceb86defb4cacf30d07a7aa7661c2b33a9"
+      "path": "img/gbif-dicrurus_annectans-2b7285474d56.webp",
+      "sha256": "2b7285474d56d51684c9ac9ebb7999134a6aab5032551a39540f153309d98d35"
     },
     {
-      "bytes": 44922,
+      "bytes": 30514,
       "contentType": "image/webp",
-      "key": "bundled/bird-th/img/gbif-dicrurus_annectans-c501d997c8bd.webp",
+      "key": "bundled/bird-th/img/gbif-dupetor_flavicollis-d35ffe1cb033.webp",
       "pack": "bird-th",
-      "path": "img/gbif-dicrurus_annectans-c501d997c8bd.webp",
-      "sha256": "c501d997c8bd8508464b67f3368e6b0a3958708019e32f2a77554411ff02dd3c"
-    },
-    {
-      "bytes": 35328,
-      "contentType": "image/webp",
-      "key": "bundled/bird-th/img/gbif-dupetor_flavicollis-6770d6e3970a.webp",
-      "pack": "bird-th",
-      "path": "img/gbif-dupetor_flavicollis-6770d6e3970a.webp",
-      "sha256": "6770d6e3970a45d151b1d6b7e6436f38a4d87ff7aa883f5ff8faa37adf28423a"
+      "path": "img/gbif-dupetor_flavicollis-d35ffe1cb033.webp",
+      "sha256": "d35ffe1cb033d48f99ca6c349529bd472cd05669eb89e951831106ba0c5f1563"
     },
     {
       "bytes": 112570,
@@ -159,12 +151,12 @@
       "sha256": "2e15e09589419523ba06dc2598de986145e5a742d77801a6e3464dcd56dd3cb0"
     },
     {
-      "bytes": 39878,
+      "bytes": 32062,
       "contentType": "image/webp",
-      "key": "bundled/bird-th/img/gbif-ficedula_hodgsonii-feebf9c4ee65.webp",
+      "key": "bundled/bird-th/img/gbif-ficedula_hodgsonii-96b6782c1feb.webp",
       "pack": "bird-th",
-      "path": "img/gbif-ficedula_hodgsonii-feebf9c4ee65.webp",
-      "sha256": "feebf9c4ee6551eda2ee051d28243f1cf3cb9068ae8472d994f23dcb98ac1ca1"
+      "path": "img/gbif-ficedula_hodgsonii-96b6782c1feb.webp",
+      "sha256": "96b6782c1feb3ccd7bb422f67555678dcea06510bd18b0784ec5a9d82325577e"
     },
     {
       "bytes": 68566,
@@ -173,14 +165,6 @@
       "pack": "bird-th",
       "path": "img/gbif-garrulax_chinensis-d243f094ca58.webp",
       "sha256": "d243f094ca58de2fd677f068850cbffe28e2e5f85500cb6e7f6da6f28f5326c7"
-    },
-    {
-      "bytes": 28726,
-      "contentType": "image/webp",
-      "key": "bundled/bird-th/img/gbif-garrulax_sannio-cf5b72b05a56.webp",
-      "pack": "bird-th",
-      "path": "img/gbif-garrulax_sannio-cf5b72b05a56.webp",
-      "sha256": "cf5b72b05a568a451ef3aeece83eee7c938a313e422dfc88146c795ec68c1f04"
     },
     {
       "bytes": 28974,
@@ -255,14 +239,6 @@
       "sha256": "19e1dbec42a94a1c2b987bf0c00ac4a17bdec919abb7f8ed9e91d8d9d48a716d"
     },
     {
-      "bytes": 26528,
-      "contentType": "image/webp",
-      "key": "bundled/bird-th/img/gbif-luscinia_sibilans-bcbee624c73c.webp",
-      "pack": "bird-th",
-      "path": "img/gbif-luscinia_sibilans-bcbee624c73c.webp",
-      "sha256": "bcbee624c73ce30150c2ef442af091e387cb0859398c7d2ae63925c4db88036f"
-    },
-    {
       "bytes": 81394,
       "contentType": "image/webp",
       "key": "bundled/bird-th/img/gbif-macronus_gularis-11bad385508b.webp",
@@ -319,12 +295,12 @@
       "sha256": "8e8e0f2d96bb290e5f04047155b2c0232562c685f72ee1d90bf10842af0e1911"
     },
     {
-      "bytes": 37594,
+      "bytes": 22710,
       "contentType": "image/webp",
-      "key": "bundled/bird-th/img/gbif-phylloscopus_davisoni-d8c3ca30f986.webp",
+      "key": "bundled/bird-th/img/gbif-phylloscopus_davisoni-b5b4e7b6dcdd.webp",
       "pack": "bird-th",
-      "path": "img/gbif-phylloscopus_davisoni-d8c3ca30f986.webp",
-      "sha256": "d8c3ca30f9868043815683517fcae86a3850868c1aa8b99bba24a171872e345d"
+      "path": "img/gbif-phylloscopus_davisoni-b5b4e7b6dcdd.webp",
+      "sha256": "b5b4e7b6dcdd74bd9e98dfd4b4a5538da79bcf0c64525c95cf0ad382f68da864"
     },
     {
       "bytes": 20230,
@@ -535,14 +511,6 @@
       "sha256": "b5620ca798170ef0b6c152da5f95748d070da8325dd7ceb5465b938e9a3939cd"
     },
     {
-      "bytes": 49424,
-      "contentType": "image/webp",
-      "key": "bundled/bird-th/img/gbif-stachyridopsis_ambigua-b62a27052ee6.webp",
-      "pack": "bird-th",
-      "path": "img/gbif-stachyridopsis_ambigua-b62a27052ee6.webp",
-      "sha256": "b62a27052ee6b91c50e262118f030184c4553088a289120cbcdb1aac16a54285"
-    },
-    {
       "bytes": 14086,
       "contentType": "image/webp",
       "key": "bundled/bird-th/img/gbif-stachyridopsis_chrysaea-6a5d15a712b4.webp",
@@ -551,12 +519,12 @@
       "sha256": "6a5d15a712b43d596bfa5c7866b96bfa88e724ae9714e1e745c5f2a7e8476799"
     },
     {
-      "bytes": 34506,
+      "bytes": 28132,
       "contentType": "image/webp",
-      "key": "bundled/bird-th/img/gbif-stachyridopsis_rodolphei-44094807f9e9.webp",
+      "key": "bundled/bird-th/img/gbif-stachyridopsis_rodolphei-75857f424f1a.webp",
       "pack": "bird-th",
-      "path": "img/gbif-stachyridopsis_rodolphei-44094807f9e9.webp",
-      "sha256": "44094807f9e95a00d8ba263e9f5dec104df9162cad7790c637535dc5ebce0fa8"
+      "path": "img/gbif-stachyridopsis_rodolphei-75857f424f1a.webp",
+      "sha256": "75857f424f1a68522010fe5d6d90d586da508bb3c2d006e8a1a688a1beffe18b"
     },
     {
       "bytes": 59438,
@@ -599,12 +567,12 @@
       "sha256": "9fde04c672efc07595cd68708ff8e11e1e40c9dfbc909c4fbad986b7f5a1c2d4"
     },
     {
-      "bytes": 42842,
+      "bytes": 22566,
       "contentType": "image/webp",
-      "key": "bundled/bird-th/img/gbifsyn-oroanassa_magnifica-eb4f3cda8404.webp",
+      "key": "bundled/bird-th/img/gbifsyn-oroanassa_magnifica-27da2a2f60c8.webp",
       "pack": "bird-th",
-      "path": "img/gbifsyn-oroanassa_magnifica-eb4f3cda8404.webp",
-      "sha256": "eb4f3cda8404aca71c4bc7233f2206419d3e307982d22f38c194520a3d91597f"
+      "path": "img/gbifsyn-oroanassa_magnifica-27da2a2f60c8.webp",
+      "sha256": "27da2a2f60c8d619c03d67c86a7432d5ddea547b85b22c590a9e1cd59d854a94"
     },
     {
       "bytes": 59934,
@@ -11719,14 +11687,6 @@
       "sha256": "2b96c745d0dc21d166623231901567b75274e964f0cb9aaf577e2a869c321ec6"
     },
     {
-      "bytes": 42592,
-      "contentType": "image/webp",
-      "key": "bundled/bird-vn/img/gbif-dicaeum_melanozanthum-758fc0c6815f.webp",
-      "pack": "bird-vn",
-      "path": "img/gbif-dicaeum_melanozanthum-758fc0c6815f.webp",
-      "sha256": "758fc0c6815fce01ff18325d03efbcceb86defb4cacf30d07a7aa7661c2b33a9"
-    },
-    {
       "bytes": 28394,
       "contentType": "image/webp",
       "key": "bundled/bird-vn/img/gbif-neosuthora_davidiana-8e8e0f2d96bb.webp",
@@ -19359,14 +19319,6 @@
       "sha256": "d8bdd4f44278d4918a000656aa646642f78102ecebc34e169e7cc33bcd4c8cf5"
     },
     {
-      "bytes": 42596,
-      "contentType": "image/webp",
-      "key": "bundled/butterfly-th/img/gbif-cirrochroa_fasciata-aeef5cbb2c33.webp",
-      "pack": "butterfly-th",
-      "path": "img/gbif-cirrochroa_fasciata-aeef5cbb2c33.webp",
-      "sha256": "aeef5cbb2c333ac451675370cbc4e403921223f5ff8cd4e5b322835ccb4b31a6"
-    },
-    {
       "bytes": 16030,
       "contentType": "image/webp",
       "key": "bundled/butterfly-th/img/gbif-elymnias_congruens-368ae13c5903.webp",
@@ -19391,14 +19343,6 @@
       "sha256": "eb5e6fbd5936cb900ed33d62adb73b4892901c6868c579912337d0415c8e9f79"
     },
     {
-      "bytes": 40390,
-      "contentType": "image/webp",
-      "key": "bundled/butterfly-th/img/gbif-euthalia_cyanipardus-8cd7c0f02f57.webp",
-      "pack": "butterfly-th",
-      "path": "img/gbif-euthalia_cyanipardus-8cd7c0f02f57.webp",
-      "sha256": "8cd7c0f02f57dad937ffe6414d6e1f75c7b0adea4f36507e0b07e1b524e63977"
-    },
-    {
       "bytes": 19616,
       "contentType": "image/webp",
       "key": "bundled/butterfly-th/img/gbif-halpe_hauxwelli-3789507c4e64.webp",
@@ -19413,6 +19357,14 @@
       "pack": "butterfly-th",
       "path": "img/gbif-kallima_sylvia-ee6f272d651c.webp",
       "sha256": "ee6f272d651c0990348d541fa77d8b7eaca7b773133f245c2d3872dc392baa30"
+    },
+    {
+      "bytes": 14810,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/gbif-onryza_siamica-18bebf0e5db4.webp",
+      "pack": "butterfly-th",
+      "path": "img/gbif-onryza_siamica-18bebf0e5db4.webp",
+      "sha256": "18bebf0e5db4b125c1fed388fcbf4879c0d6d37091f3fb88614e5dc44b9316b4"
     },
     {
       "bytes": 61516,
@@ -19527,12 +19479,20 @@
       "sha256": "75cf2fd969196657580ce1b3609086bd68608b2a1ef12f4b57a92c84a90e38b0"
     },
     {
-      "bytes": 15552,
+      "bytes": 24712,
       "contentType": "image/webp",
-      "key": "bundled/butterfly-th/img/gbif-pyroneura_derna-c85911985e5e.webp",
+      "key": "bundled/butterfly-th/img/gbif-pyroneura_derna-388e768b0b20.webp",
       "pack": "butterfly-th",
-      "path": "img/gbif-pyroneura_derna-c85911985e5e.webp",
-      "sha256": "c85911985e5e917c7634c160d72367e3d1018ffa95a272c9f739458562f86eaa"
+      "path": "img/gbif-pyroneura_derna-388e768b0b20.webp",
+      "sha256": "388e768b0b205b93fee4d0f0dde22278aa0374d10830e644ea7aa0a2ed45e80d"
+    },
+    {
+      "bytes": 25512,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-th/img/gbif-pyroneura_niasana-2fe10e006754.webp",
+      "pack": "butterfly-th",
+      "path": "img/gbif-pyroneura_niasana-2fe10e006754.webp",
+      "sha256": "2fe10e006754d8bd82c63f3ec682b48aadbb0bd3bb14a45e94baffda52bc5a68"
     },
     {
       "bytes": 22740,
@@ -19543,28 +19503,28 @@
       "sha256": "abd266f765a502bce2e6bd0e62cef4ac05982b751ed331bd155d2c3f7a2014bf"
     },
     {
-      "bytes": 40076,
+      "bytes": 22138,
       "contentType": "image/webp",
-      "key": "bundled/butterfly-th/img/gbif-tanaecia_japis-28793ff318ee.webp",
+      "key": "bundled/butterfly-th/img/gbif-ypthima_methora-5b8e092c7c76.webp",
       "pack": "butterfly-th",
-      "path": "img/gbif-tanaecia_japis-28793ff318ee.webp",
-      "sha256": "28793ff318eed4725d4a328041b7a45b0f241562b4494743548ad147d047d426"
+      "path": "img/gbif-ypthima_methora-5b8e092c7c76.webp",
+      "sha256": "5b8e092c7c768ab40bd858df88a05d30db192af5c31cc7d20721b3ae82d03f14"
     },
     {
-      "bytes": 34292,
+      "bytes": 27066,
       "contentType": "image/webp",
-      "key": "bundled/butterfly-th/img/gbif-ypthima_methora-6b27279e0708.webp",
+      "key": "bundled/butterfly-th/img/gbif-ypthima_similis-5d217cd53d1b.webp",
       "pack": "butterfly-th",
-      "path": "img/gbif-ypthima_methora-6b27279e0708.webp",
-      "sha256": "6b27279e0708e94c6d3fdd463b51b0685bd21f466b98d04ef8d11ed54f1afee6"
+      "path": "img/gbif-ypthima_similis-5d217cd53d1b.webp",
+      "sha256": "5d217cd53d1bc59561b7f7f48238e0090b43ec1f23b77972981c42650dc30fa2"
     },
     {
-      "bytes": 34608,
+      "bytes": 23780,
       "contentType": "image/webp",
-      "key": "bundled/butterfly-th/img/gbif-ypthima_sobrina-afcca69fae82.webp",
+      "key": "bundled/butterfly-th/img/gbif-ypthima_sobrina-30fe852c20b3.webp",
       "pack": "butterfly-th",
-      "path": "img/gbif-ypthima_sobrina-afcca69fae82.webp",
-      "sha256": "afcca69fae82ab38e78e9dfe42a040ff98050e9dc84b0069ef426bfbce781224"
+      "path": "img/gbif-ypthima_sobrina-30fe852c20b3.webp",
+      "sha256": "30fe852c20b343cba9ba10e3ab69b5af0906da7b67b92acb47f8b11077be06f4"
     },
     {
       "bytes": 39318,
@@ -27839,12 +27799,12 @@
       "sha256": "d8bdd4f44278d4918a000656aa646642f78102ecebc34e169e7cc33bcd4c8cf5"
     },
     {
-      "bytes": 19714,
+      "bytes": 24628,
       "contentType": "image/webp",
-      "key": "bundled/butterfly-vn/img/gbif-baoris_penicillata-118491a0cc0a.webp",
+      "key": "bundled/butterfly-vn/img/gbif-baoris_penicillata-a3ecda5b6616.webp",
       "pack": "butterfly-vn",
-      "path": "img/gbif-baoris_penicillata-118491a0cc0a.webp",
-      "sha256": "118491a0cc0a39508f6bea5d49e390b813902a68e5f84e78dec2fb011cf23b4a"
+      "path": "img/gbif-baoris_penicillata-a3ecda5b6616.webp",
+      "sha256": "a3ecda5b6616bd28aec05d96f58a20e03a4f92405efe10e07d0e174df85bd983"
     },
     {
       "bytes": 24480,
@@ -27855,20 +27815,20 @@
       "sha256": "21b13c0d0d06917f09335cb88ceba400e6594f53df247201674e14b4fac152f6"
     },
     {
+      "bytes": 32544,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/gbif-callarge_sagitta-87c35a6fb89b.webp",
+      "pack": "butterfly-vn",
+      "path": "img/gbif-callarge_sagitta-87c35a6fb89b.webp",
+      "sha256": "87c35a6fb89b7e95440a3df9c8787a2af88cecc81b85bdbb2498e48c721dd7e7"
+    },
+    {
       "bytes": 18950,
       "contentType": "image/webp",
       "key": "bundled/butterfly-vn/img/gbif-caltoris_confusa-e86c86d051bc.webp",
       "pack": "butterfly-vn",
       "path": "img/gbif-caltoris_confusa-e86c86d051bc.webp",
       "sha256": "e86c86d051bc9e0408d647e0861c52d5dd1d82886d07d0d5b0f74ae21f22295c"
-    },
-    {
-      "bytes": 30928,
-      "contentType": "image/webp",
-      "key": "bundled/butterfly-vn/img/gbif-elymnias_nigrescens-3ae4021cdb3a.webp",
-      "pack": "butterfly-vn",
-      "path": "img/gbif-elymnias_nigrescens-3ae4021cdb3a.webp",
-      "sha256": "3ae4021cdb3af0809a864276cc0c2c8d07987a9c81d02689b4b32e21b0ffb2b9"
     },
     {
       "bytes": 68874,
@@ -27887,14 +27847,6 @@
       "sha256": "eb5e6fbd5936cb900ed33d62adb73b4892901c6868c579912337d0415c8e9f79"
     },
     {
-      "bytes": 40390,
-      "contentType": "image/webp",
-      "key": "bundled/butterfly-vn/img/gbif-euthalia_cyanipardus-8cd7c0f02f57.webp",
-      "pack": "butterfly-vn",
-      "path": "img/gbif-euthalia_cyanipardus-8cd7c0f02f57.webp",
-      "sha256": "8cd7c0f02f57dad937ffe6414d6e1f75c7b0adea4f36507e0b07e1b524e63977"
-    },
-    {
       "bytes": 20908,
       "contentType": "image/webp",
       "key": "bundled/butterfly-vn/img/gbif-halpe_arcuata-d266f259f35e.webp",
@@ -27909,6 +27861,14 @@
       "pack": "butterfly-vn",
       "path": "img/gbif-halpe_hauxwelli-3789507c4e64.webp",
       "sha256": "3789507c4e64ba694b36368fc465b6bd29afa8ddcb6fb338b2e5baac56125ddf"
+    },
+    {
+      "bytes": 21332,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/gbif-halpe_toxopea-ee70a586ef47.webp",
+      "pack": "butterfly-vn",
+      "path": "img/gbif-halpe_toxopea-ee70a586ef47.webp",
+      "sha256": "ee70a586ef4709bb4dcee4953fac9c6406c8bd1f870d65c85bdd48222cdc7496"
     },
     {
       "bytes": 13254,
@@ -27927,36 +27887,12 @@
       "sha256": "ee6f272d651c0990348d541fa77d8b7eaca7b773133f245c2d3872dc392baa30"
     },
     {
-      "bytes": 39658,
+      "bytes": 14810,
       "contentType": "image/webp",
-      "key": "bundled/butterfly-vn/img/gbif-neope_dejeani-10e09ae04752.webp",
+      "key": "bundled/butterfly-vn/img/gbif-onryza_siamica-18bebf0e5db4.webp",
       "pack": "butterfly-vn",
-      "path": "img/gbif-neope_dejeani-10e09ae04752.webp",
-      "sha256": "10e09ae0475224395e83b5db620d45e449ec06b95aeec012e24b7c93181c4118"
-    },
-    {
-      "bytes": 38078,
-      "contentType": "image/webp",
-      "key": "bundled/butterfly-vn/img/gbif-neope_oberthueri-183eedea0b6b.webp",
-      "pack": "butterfly-vn",
-      "path": "img/gbif-neope_oberthueri-183eedea0b6b.webp",
-      "sha256": "183eedea0b6b9b0a06626c951983747199d2e155155b6d12c485ef0fc84dc781"
-    },
-    {
-      "bytes": 38866,
-      "contentType": "image/webp",
-      "key": "bundled/butterfly-vn/img/gbif-neptis_nandina-494abe3d35a7.webp",
-      "pack": "butterfly-vn",
-      "path": "img/gbif-neptis_nandina-494abe3d35a7.webp",
-      "sha256": "494abe3d35a7cf79b0a78d76657b79f3eb218543feed0a853946829320d22e40"
-    },
-    {
-      "bytes": 33424,
-      "contentType": "image/webp",
-      "key": "bundled/butterfly-vn/img/gbif-notocrypta_pria-eb22426f4339.webp",
-      "pack": "butterfly-vn",
-      "path": "img/gbif-notocrypta_pria-eb22426f4339.webp",
-      "sha256": "eb22426f43393433fabf273fcf861b013cf854a9e76af588db1fa4a79e25164f"
+      "path": "img/gbif-onryza_siamica-18bebf0e5db4.webp",
+      "sha256": "18bebf0e5db4b125c1fed388fcbf4879c0d6d37091f3fb88614e5dc44b9316b4"
     },
     {
       "bytes": 61516,
@@ -27965,22 +27901,6 @@
       "pack": "butterfly-vn",
       "path": "img/gbif-pantoporia_cama-e42192fe4294.webp",
       "sha256": "e42192fe42942b263394a593db27e486df1501648a562da3bc4ab5ed3ac6184d"
-    },
-    {
-      "bytes": 43528,
-      "contentType": "image/webp",
-      "key": "bundled/butterfly-vn/img/gbif-pantoporia_nefte-3fa2f99a6fd8.webp",
-      "pack": "butterfly-vn",
-      "path": "img/gbif-pantoporia_nefte-3fa2f99a6fd8.webp",
-      "sha256": "3fa2f99a6fd8b540c092852e68861823a5fc6dfb945c0df7763e3fb1da38c176"
-    },
-    {
-      "bytes": 43532,
-      "contentType": "image/webp",
-      "key": "bundled/butterfly-vn/img/gbif-pantoporia_punctata-e5dd2d979623.webp",
-      "pack": "butterfly-vn",
-      "path": "img/gbif-pantoporia_punctata-e5dd2d979623.webp",
-      "sha256": "e5dd2d979623197f30ad937d7f1940d84480e8746ff7f9c13ac53cf7c3e1bd8b"
     },
     {
       "bytes": 68912,
@@ -28071,6 +27991,14 @@
       "sha256": "b73036959f258809b039e007ee9fb484ae8c216299b121bd439de0a1490be4c5"
     },
     {
+      "bytes": 17950,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/gbif-potanthus_lydia-89a072515c2f.webp",
+      "pack": "butterfly-vn",
+      "path": "img/gbif-potanthus_lydia-89a072515c2f.webp",
+      "sha256": "89a072515c2f1fb6869436fe790cc9d8c44ba60dc9b935c39f870e63cd25478c"
+    },
+    {
       "bytes": 25890,
       "contentType": "image/webp",
       "key": "bundled/butterfly-vn/img/gbif-potanthus_pamela-e9d017ba6369.webp",
@@ -28087,22 +28015,6 @@
       "sha256": "5943376e3d9d03c19e9128dd793d406734ac80cb3c7901fd1d1c9fd19121db54"
     },
     {
-      "bytes": 12100,
-      "contentType": "image/webp",
-      "key": "bundled/butterfly-vn/img/gbif-pyrgus_aladaghensis-12258fa587fd.webp",
-      "pack": "butterfly-vn",
-      "path": "img/gbif-pyrgus_aladaghensis-12258fa587fd.webp",
-      "sha256": "12258fa587fd7bfa6a97e0cea7e8708234b65265e9e801511b034362d1ea27a9"
-    },
-    {
-      "bytes": 12074,
-      "contentType": "image/webp",
-      "key": "bundled/butterfly-vn/img/gbif-pyrgus_bolkariensis-cdb36edc8ffa.webp",
-      "pack": "butterfly-vn",
-      "path": "img/gbif-pyrgus_bolkariensis-cdb36edc8ffa.webp",
-      "sha256": "cdb36edc8ffa5044f5e9f211ff77170068ec63f2512e40589cc0e60d2fa2a885"
-    },
-    {
       "bytes": 22366,
       "contentType": "image/webp",
       "key": "bundled/butterfly-vn/img/gbif-pyroneura_callineura-75cf2fd96919.webp",
@@ -28111,20 +28023,20 @@
       "sha256": "75cf2fd969196657580ce1b3609086bd68608b2a1ef12f4b57a92c84a90e38b0"
     },
     {
-      "bytes": 15552,
+      "bytes": 24712,
       "contentType": "image/webp",
-      "key": "bundled/butterfly-vn/img/gbif-pyroneura_derna-c85911985e5e.webp",
+      "key": "bundled/butterfly-vn/img/gbif-pyroneura_derna-388e768b0b20.webp",
       "pack": "butterfly-vn",
-      "path": "img/gbif-pyroneura_derna-c85911985e5e.webp",
-      "sha256": "c85911985e5e917c7634c160d72367e3d1018ffa95a272c9f739458562f86eaa"
+      "path": "img/gbif-pyroneura_derna-388e768b0b20.webp",
+      "sha256": "388e768b0b205b93fee4d0f0dde22278aa0374d10830e644ea7aa0a2ed45e80d"
     },
     {
-      "bytes": 16220,
+      "bytes": 28406,
       "contentType": "image/webp",
-      "key": "bundled/butterfly-vn/img/gbif-pyroneura_helena-c80ae7033351.webp",
+      "key": "bundled/butterfly-vn/img/gbif-satyrus_loha-faee980da1c4.webp",
       "pack": "butterfly-vn",
-      "path": "img/gbif-pyroneura_helena-c80ae7033351.webp",
-      "sha256": "c80ae7033351d5a1df4b08753e6ab7f355faa78e2ff8b6bb74cb49ee715fa99c"
+      "path": "img/gbif-satyrus_loha-faee980da1c4.webp",
+      "sha256": "faee980da1c4857bde9ce12e7fbbda4c83cbdfe0014749b463fcd77525c41663"
     },
     {
       "bytes": 65476,
@@ -28135,20 +28047,28 @@
       "sha256": "fe75d062cec917964165686bd4e950a1152d33869a71c33f155470c43c536594"
     },
     {
-      "bytes": 34292,
+      "bytes": 22138,
       "contentType": "image/webp",
-      "key": "bundled/butterfly-vn/img/gbif-ypthima_methora-6b27279e0708.webp",
+      "key": "bundled/butterfly-vn/img/gbif-ypthima_methora-5b8e092c7c76.webp",
       "pack": "butterfly-vn",
-      "path": "img/gbif-ypthima_methora-6b27279e0708.webp",
-      "sha256": "6b27279e0708e94c6d3fdd463b51b0685bd21f466b98d04ef8d11ed54f1afee6"
+      "path": "img/gbif-ypthima_methora-5b8e092c7c76.webp",
+      "sha256": "5b8e092c7c768ab40bd858df88a05d30db192af5c31cc7d20721b3ae82d03f14"
     },
     {
-      "bytes": 34608,
+      "bytes": 27066,
       "contentType": "image/webp",
-      "key": "bundled/butterfly-vn/img/gbif-ypthima_sobrina-afcca69fae82.webp",
+      "key": "bundled/butterfly-vn/img/gbif-ypthima_similis-5d217cd53d1b.webp",
       "pack": "butterfly-vn",
-      "path": "img/gbif-ypthima_sobrina-afcca69fae82.webp",
-      "sha256": "afcca69fae82ab38e78e9dfe42a040ff98050e9dc84b0069ef426bfbce781224"
+      "path": "img/gbif-ypthima_similis-5d217cd53d1b.webp",
+      "sha256": "5d217cd53d1bc59561b7f7f48238e0090b43ec1f23b77972981c42650dc30fa2"
+    },
+    {
+      "bytes": 23780,
+      "contentType": "image/webp",
+      "key": "bundled/butterfly-vn/img/gbif-ypthima_sobrina-30fe852c20b3.webp",
+      "pack": "butterfly-vn",
+      "path": "img/gbif-ypthima_sobrina-30fe852c20b3.webp",
+      "sha256": "30fe852c20b343cba9ba10e3ab69b5af0906da7b67b92acb47f8b11077be06f4"
     },
     {
       "bytes": 41194,
@@ -36967,6 +36887,6 @@
     "upload": "npm run upload:media",
     "verify": "python3 scripts/check_pack_media.py --probe-base https://spidex-app.pages.dev --new-since <base-sha>; use --probe-hash for final validation"
   },
-  "totalBytes": 195459154,
+  "totalBytes": 194907288,
   "version": 1
 }

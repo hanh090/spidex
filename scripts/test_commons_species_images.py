@@ -8,6 +8,8 @@ from acquire_commons_species_images import (
     canonical_file_title,
     licence_family,
     select_wikidata,
+    trusted_acquisition_record,
+    trusted_existing_image,
 )
 
 
@@ -48,6 +50,34 @@ class CommonsSpeciesImageTests(unittest.TestCase):
 
     def test_commons_title_normalization(self):
         self.assertEqual(canonical_file_title("File:example_bird.jpg"), "File:Example bird.jpg")
+
+    def test_gbif_synonym_review_rows_keep_synonym_counter_identity(self):
+        row = {
+            "images": [{"thumbUrl": "img/photo.webp"}],
+            "provenance": {"plate": {
+                "placeholder": False,
+                "referenceLicense": "cc-by",
+                "model": "gbif-occurrence-media",
+                "taxonomyReview": {"manualReviewRequired": True},
+            }},
+        }
+        self.assertEqual(trusted_existing_image(row), "gbif_synonym_image")
+
+    def test_existing_image_is_not_trusted_when_acquisition_record_is_withdrawn(self):
+        row = {
+            "sciName": "Alpha example",
+            "images": [{"thumbUrl": "img/photo.webp"}],
+            "provenance": {"plate": {
+                "placeholder": False,
+                "referenceLicense": "cc0",
+                "model": "gbif-occurrence-media",
+                "sourceSha256": "abc",
+            }},
+        }
+        good = {"Alpha example": {"sciName": "Alpha example", "status": "downloaded", "sha256": "abc", "sourceSystem": "gbif"}}
+        bad = {"Alpha example": {"sciName": "Alpha example", "status": "no-rights-cleared-gbif-media", "sourceSystem": "gbif"}}
+        self.assertEqual(trusted_acquisition_record(row, ({}, {}, {}, good, {})), "gbif_image")
+        self.assertIsNone(trusted_acquisition_record(row, ({}, {}, {}, bad, {})))
 
 
 if __name__ == "__main__":

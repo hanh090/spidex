@@ -10,6 +10,7 @@ taxonomy evidence.
 """
 import argparse
 import concurrent.futures
+import hashlib
 import json
 import re
 import subprocess
@@ -35,6 +36,34 @@ MANIFEST = MEDIA_DIR / f"gbif-species-images-{DATE}.jsonl"
 EXACT_MATCH = "exact GBIF species concept; occurrence-level open media licence"
 SYNONYM_MATCH = "synonym-mediated exact GBIF species concept; occurrence-level open media licence"
 OPEN_MIME = {"image/jpeg", "image/jpg", "image/png", "image/webp"}
+NON_ORGANISM_MEDIA_TITLE = re.compile(r"\b(catalog(?:ue)?\s+vol|(?:accessions?|collector'?s)?\s*register\b|specimen\s+label|\btag\d*\b)", re.I)
+NATURALIS_LABEL_SCAN_IDENTIFIER = re.compile(r"https://medialib\.naturalis\.nl/file/id/RMNH\.INS\.\d+_0001/")
+# Manually reviewed GBIF media that show labels, drawers, registers, or specimen fragments rather than a usable organism portrait.
+NON_ORGANISM_MEDIA_IDENTIFIERS = {
+    "https://medialib.naturalis.nl/file/id/RMNH.INS.308426_0001/format/large",
+    "https://medialib.naturalis.nl/file/id/RMNH.INS.378061_0001/format/large",
+    "https://medialib.naturalis.nl/file/id/RMNH.INS.351871_0001/format/large",
+    "https://medialib.naturalis.nl/file/id/RMNH.INS.375464_0001/format/large",
+    "https://medialib.naturalis.nl/file/id/RMNH.INS.356202_0001/format/large",
+    "https://medialib.naturalis.nl/file/id/RMNH.INS.356201_0001/format/large",
+    "https://medialib.naturalis.nl/file/id/RMNH.INS.379181_0001/format/large",
+    "https://medialib.naturalis.nl/file/id/RMNH.INS.304198_1/format/large",
+    "https://medialib.naturalis.nl/file/id/RMNH.INS.382459_0001/format/large",
+    "https://medialib.naturalis.nl/file/id/RMNH.INS.382439_0001/format/large",
+    "https://medialib.naturalis.nl/file/id/ZMA.INS.905895/format/large",
+    "https://medialib.naturalis.nl/file/id/ZMA.INS.906059/format/large",
+    "https://medialib.naturalis.nl/file/id/RMNH.INS.309244_0001/format/large",
+    "https://medialib.naturalis.nl/file/id/RMNH.INS.309189_0001/format/large",
+    "https://medialib.naturalis.nl/file/id/RMNH.INS.382680_0001/format/large",
+    "https://medialib.naturalis.nl/file/id/RMNH.INS.328709_0001/format/large",
+    "https://medialib.naturalis.nl/file/id/RMNH.INS.328601_0001/format/large",
+    "https://data.nhm.ac.uk/media/9b6ca955-acde-46b3-b962-d4a878d5c976",
+    "https://mediaphoto.mnhn.fr/media/1683209629931JFRlZM6NN1b0ISXO",
+    "https://medialib.naturalis.nl/file/id/RMNH.INS.304199_1/format/large",
+    "https://medialib.naturalis.nl/file/id/RMNH.INS.390625_0002/format/large",
+    "https://medialib.naturalis.nl/file/id/ZMA.INS.906043/format/large",
+    "https://medialib.naturalis.nl/file/id/ZMA.INS.906042/format/large",
+}
 
 
 def load_jsonl(path: Path = MANIFEST) -> dict[str, dict]:
@@ -101,6 +130,12 @@ def candidate_from_occurrence(occ: dict, name: str, query_name: str, target_key:
     rejection = "no-open-media-license"
     for index, media in enumerate(occ.get("media") or []):
         if media.get("type") not in {None, "StillImage"}:
+            continue
+        if media.get("identifier") in NON_ORGANISM_MEDIA_IDENTIFIERS or NATURALIS_LABEL_SCAN_IDENTIFIER.match(media.get("identifier") or ""):
+            rejection = "non-organism-rejected"
+            continue
+        if NON_ORGANISM_MEDIA_TITLE.search(media.get("title") or ""):
+            rejection = "non-organism-title-rejected"
             continue
         fmt = (media.get("format") or "").lower()
         if fmt and fmt not in OPEN_MIME:
@@ -247,10 +282,12 @@ def image_dimensions(path: Path) -> tuple[int, int]:
     return int(width), int(height)
 
 
-def download_gbif_media(rec: dict) -> dict:
-    result = inat.download_photo(media_download_url(rec["mediaUrl"]))
-    if result.get("status") != "downloaded":
-        return result
+def gbif_image_cache_url(rec: dict) -> str:
+    digest = hashlib.md5((rec.get("mediaUrl") or "").encode("utf-8")).hexdigest()
+    return f"{API}/image/cache/occurrence/{rec.get('gbifOccurrenceKey')}/media/{digest}"
+
+
+def inspect_downloaded_image(result: dict) -> dict:
     cache = common.CACHE_DIR / result["cacheFile"]
     try:
         width, height = image_dimensions(cache)
@@ -265,12 +302,27 @@ def download_gbif_media(rec: dict) -> dict:
     return result
 
 
+def download_gbif_media(rec: dict) -> dict:
+    result = inat.download_photo(media_download_url(rec["mediaUrl"]))
+    if result.get("status") != "downloaded":
+        cached = inat.download_photo(gbif_image_cache_url(rec))
+        if cached.get("status") != "downloaded":
+            result["cacheAttempt"] = {"url": gbif_image_cache_url(rec), "status": cached.get("status"), "reason": cached.get("reason")}
+            return result
+        result = cached
+        result["downloadedVia"] = "gbif-image-cache"
+        result["downloadUrl"] = gbif_image_cache_url(rec)
+    return inspect_downloaded_image(result)
+
+
 def download(records: dict[str, dict], workers: int = 2) -> dict[str, dict]:
     accepted = [rec for rec in records.values() if rec.get("status") in {"accepted", "download-failed"} and rec.get("mediaUrl")]
     print(f"downloading {len(accepted)} GBIF occurrence media files", flush=True)
     by_name = {rec["sciName"]: rec for rec in accepted}
     with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
         for done, (name, result) in enumerate(pool.map(lambda rec: (rec["sciName"], download_gbif_media(rec)), accepted), 1):
+            by_name[name].pop("reason", None)
+            by_name[name].pop("cacheAttempt", None)
             by_name[name].update(result)
             if done % 10 == 0 or done == len(accepted):
                 write_jsonl(records)

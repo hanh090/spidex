@@ -445,12 +445,14 @@ def update_pack_manifest(pack: str, rows: list[dict], stats: Counter, write: boo
         raise RuntimeError(f"{pack}: cannot measure {len(missing)} legacy media files: {missing[:4]}")
     total = len(rows)
     covered = total - stats["placeholder"]
+    provisional = stats["inat_synonym_image"] + stats["gbif_synonym_image"]
+    verified = covered - provisional
     manifest["version"] = int(manifest["version"]) + 1
     manifest["sizeBytes"] = {"thumb": thumb, "full": full}
     manifest["speciesCount"] = total
     note = (
-        f"Preview checklist: {covered}/{total} species have species-specific images with machine-recorded open licences and source pages. "
-        "Wikimedia Commons images were matched by exact scientific name through Wikidata P225/P18 or exact scientific-name Commons categories; iNaturalist and GBIF occurrence media use exact taxon concepts, with synonym-mediated rows explicitly flagged for taxonomic review. Remaining species use archetypes pending verified rights-cleared images. "
+        f"Preview checklist: {covered}/{total} species have species-specific image candidates with machine-recorded open licences and source pages: {verified} exact-name verified and {provisional} provisional synonym-mediated rows pending expert taxonomic review. "
+        "Wikimedia Commons images were matched by exact scientific name through Wikidata P225/P18 or exact scientific-name Commons categories; iNaturalist and GBIF occurrence media use exact taxon concepts. Remaining species use archetypes pending verified rights-cleared images. "
         "Species accounts have not had expert field-guide review."
     )
     manifest.setdefault("releaseNotes", {})["en"] = note
@@ -559,7 +561,21 @@ def trusted_existing_image(row: dict) -> str | None:
     if non_archetype and not plate.get("placeholder") and reference in {"cc0", "pd", "cc-by", "cc-by-sa"}:
         if plate.get("model") == "inaturalist-photo" and plate.get("taxonomyReview"):
             return "inat_synonym_image"
+        if plate.get("model") == "gbif-occurrence-media" and plate.get("taxonomyReview"):
+            return "gbif_synonym_image"
         return trusted_models.get(plate.get("model"))
+    return None
+
+
+def trusted_acquisition_record(row: dict, record_sets: tuple[dict[str, dict], ...]) -> str | None:
+    key = trusted_existing_image(row)
+    if not key:
+        return None
+    plate = (row.get("provenance") or {}).get("plate") or {}
+    for source_records in record_sets:
+        rec = source_records.get(row["sciName"], {})
+        if rec.get("status") == "downloaded" and rec.get("sha256") == plate.get("sourceSha256") and source_profile(rec)["model"] == plate.get("model"):
+            return key
     return None
 
 
@@ -574,7 +590,7 @@ def apply_to_packs(write: bool = False) -> dict[str, Counter]:
                 source_records.get(row["sciName"], {}).get("status") == "ambiguous-shared-image"
                 for source_records in (records, category_records, inat_records, gbif_records, inat_synonym_records)
             )
-            existing_key = None if ambiguous_new_source else trusted_existing_image(row)
+            existing_key = None if ambiguous_new_source else trusted_acquisition_record(row, (records, category_records, inat_records, gbif_records, inat_synonym_records))
             if existing_key:
                 # Do not overwrite established provenance with a lower-priority new source.
                 counter[existing_key] += 1
@@ -648,8 +664,8 @@ def apply_to_packs(write: bool = False) -> dict[str, Counter]:
                 counter[profile["counter"]] += 1
             else:
                 plate = (row.get("provenance") or {}).get("plate") or {}
-                prior_ref = plate.get("referenceLicense")
-                prior_source = plate.get("referenceSource")
+                prior_ref = plate.get("referenceLicense") or plate.get("priorReferenceLicense")
+                prior_source = plate.get("referenceSource") or plate.get("priorReferenceSource")
                 # Do not present legacy/generated art with unrecorded or restricted
                 # reference rights as a species portrait. The archetype is honest.
                 arch = archetype_for(pack, row)
@@ -661,18 +677,17 @@ def apply_to_packs(write: bool = False) -> dict[str, Counter]:
                     "thumbUrl": arch,
                     "fullUrl": arch,
                 }]
-                row.setdefault("provenance", {}).setdefault("plate", {})
-                row["provenance"]["plate"].update({
+                row["provenance"]["plate"] = {
                     "model": "archetype-fallback",
+                    # The placeholder's own reference licence is no longer the prior photo.
+                    "referenceLicense": None,
+                    "referenceSource": None,
+                    "referencePhotoUrl": None,
                     "placeholder": True,
-                    "withheldReason": prior_ref or failure_reason(commons_rec, inat_rec, category_rec, inat_synonym_rec, gbif_rec),
+                    "withheldReason": failure_reason(commons_rec, inat_rec, category_rec, inat_synonym_rec, gbif_rec),
                     "priorReferenceLicense": prior_ref,
                     "priorReferenceSource": prior_source,
-                })
-                # The placeholder's own reference licence is no longer the prior photo.
-                row["provenance"]["plate"]["referenceLicense"] = None
-                row["provenance"]["plate"]["referenceSource"] = None
-                row["provenance"]["plate"]["referencePhotoUrl"] = None
+                }
                 counter["placeholder"] += 1
         stats[pack] = counter
         if write:

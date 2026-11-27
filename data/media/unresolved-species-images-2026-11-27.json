@@ -4,13 +4,13 @@
   "packs": {
     "bird-th": {
       "species": 1493,
-      "unresolvedRows": 33,
-      "unresolvedUniqueNames": 33
+      "unresolvedRows": 37,
+      "unresolvedUniqueNames": 37
     },
     "bird-vn": {
       "species": 962,
-      "unresolvedRows": 6,
-      "unresolvedUniqueNames": 6
+      "unresolvedRows": 7,
+      "unresolvedUniqueNames": 7
     },
     "butterfly-th": {
       "species": 1119,
@@ -19,34 +19,36 @@
     },
     "butterfly-vn": {
       "species": 1429,
-      "unresolvedRows": 289,
-      "unresolvedUniqueNames": 289
+      "unresolvedRows": 294,
+      "unresolvedUniqueNames": 294
     }
   },
   "reasonCounts": {
-    "ambiguous-shared-image; commons-category:empty-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media": 1,
-    "ambiguous-shared-image; commons-category:no-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:download-failed": 2,
+    "ambiguous-shared-image; commons-category:empty-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media": 2,
+    "ambiguous-shared-image; commons-category:no-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:non-organism-rejected": 2,
     "ambiguous-shared-image; commons-category:no-rights-cleared-category-file; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media": 2,
     "ambiguous-shared-image; commons-category:no-rights-cleared-category-file; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-usable-gbif-taxonomy": 2,
     "ambiguous-shared-image; commons-category:no-rights-cleared-category-file; inat:no-research-grade-results; inat-synonym:rank-changing-synonym-rejected; gbif:rank-changing-synonym-rejected": 1,
-    "cc-by": 3,
+    "no-wikidata-image; commons-category:empty-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:download-failed": 1,
     "no-wikidata-image; commons-category:empty-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media": 2,
     "no-wikidata-image; commons-category:empty-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:no-usable-gbif-taxonomy": 1,
-    "no-wikidata-image; commons-category:empty-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media": 3,
-    "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media": 12,
+    "no-wikidata-image; commons-category:empty-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:ambiguous-shared-image": 1,
+    "no-wikidata-image; commons-category:empty-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media": 5,
+    "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media": 16,
     "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:no-usable-gbif-taxonomy": 4,
     "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-research-grade-results; gbif:no-rights-cleared-gbif-media": 3,
-    "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:download-failed": 8,
-    "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media": 88,
+    "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media": 92,
     "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-usable-gbif-taxonomy": 98,
+    "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:non-organism-rejected": 3,
     "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:rank-changing-synonym-rejected; gbif:rank-changing-synonym-rejected": 10,
     "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:uncertain-different-epithet-synonym-rejected; gbif:uncertain-different-epithet-synonym-rejected": 8,
     "no-wikidata-image; commons-category:no-rights-cleared-category-file; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media": 4,
     "no-wikidata-image; commons-category:no-rights-cleared-category-file; inat:no-research-grade-results; gbif:no-rights-cleared-gbif-media": 1,
-    "no-wikidata-image; commons-category:no-rights-cleared-category-file; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media": 20,
+    "no-wikidata-image; commons-category:no-rights-cleared-category-file; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media": 23,
     "no-wikidata-image; commons-category:no-rights-cleared-category-file; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-usable-gbif-taxonomy": 4,
     "no-wikidata-image; commons-category:no-rights-cleared-category-file; inat:no-research-grade-results; inat-synonym:rank-changing-synonym-rejected; gbif:rank-changing-synonym-rejected": 6,
     "no-wikidata-image; commons-category:no-rights-cleared-category-file; inat:no-research-grade-results; inat-synonym:uncertain-different-epithet-synonym-rejected; gbif:uncertain-different-epithet-synonym-rejected": 1,
+    "no-wikidata-item; commons-category:ambiguous-shared-image; inat:no-exact-open-photo": 2,
     "no-wikidata-item; commons-category:empty-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media": 5,
     "no-wikidata-item; commons-category:empty-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:no-usable-gbif-taxonomy": 1,
     "no-wikidata-item; commons-category:empty-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-usable-gbif-taxonomy": 1,
@@ -56,12 +58,12 @@
     "no-wikidata-item; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-research-grade-results; gbif:no-rights-cleared-gbif-media": 3,
     "no-wikidata-item; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media": 15,
     "no-wikidata-item; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-usable-gbif-taxonomy": 55,
+    "no-wikidata-item; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:non-organism-rejected": 1,
     "no-wikidata-item; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:quality-rejected": 1,
     "no-wikidata-item; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:rank-changing-synonym-rejected; gbif:rank-changing-synonym-rejected": 1,
     "no-wikidata-item; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:uncertain-different-epithet-synonym-rejected; gbif:uncertain-different-epithet-synonym-rejected": 3,
     "no-wikidata-item; commons-category:no-rights-cleared-category-file; inat:no-research-grade-results; inat-synonym:no-research-grade-results; gbif:no-rights-cleared-gbif-media": 1,
-    "no-wikidata-item; commons-category:no-rights-cleared-category-file; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-usable-gbif-taxonomy": 1,
-    "quality-rejected; commons-category:no-rights-cleared-category-file; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:download-failed": 1
+    "no-wikidata-item; commons-category:no-rights-cleared-category-file; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-usable-gbif-taxonomy": 1
   },
   "rows": [
     {
@@ -76,7 +78,7 @@
       "id": "bird-charadrius_peronii",
       "pack": "bird-vn",
       "sciName": "Charadrius peronii",
-      "withheldReason": "cc-by"
+      "withheldReason": "no-wikidata-item; commons-category:ambiguous-shared-image; inat:no-exact-open-photo"
     },
     {
       "family": "Meropidae",
@@ -105,6 +107,13 @@
       "pack": "bird-vn",
       "sciName": "Gypsophila brevicaudatus",
       "withheldReason": "no-wikidata-item; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-usable-gbif-taxonomy"
+    },
+    {
+      "family": "Dicaeidae",
+      "id": "bird-dicaeum_melanozanthum",
+      "pack": "bird-vn",
+      "sciName": "Dicaeum melanozanthum",
+      "withheldReason": "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media"
     },
     {
       "family": "Hesperiidae",
@@ -297,13 +306,6 @@
     },
     {
       "family": "Hesperiidae",
-      "id": "bf-halpe_toxopea",
-      "pack": "butterfly-vn",
-      "sciName": "Halpe toxopea",
-      "withheldReason": "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:download-failed"
-    },
-    {
-      "family": "Hesperiidae",
       "id": "bf-halpe_wantona",
       "pack": "butterfly-vn",
       "sciName": "Halpe wantona",
@@ -395,17 +397,17 @@
     },
     {
       "family": "Hesperiidae",
+      "id": "bf-notocrypta_pria",
+      "pack": "butterfly-vn",
+      "sciName": "Notocrypta pria",
+      "withheldReason": "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:non-organism-rejected"
+    },
+    {
+      "family": "Hesperiidae",
       "id": "bf-ochlodes_buddha",
       "pack": "butterfly-vn",
       "sciName": "Ochlodes buddha",
       "withheldReason": "no-wikidata-item; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-usable-gbif-taxonomy"
-    },
-    {
-      "family": "Hesperiidae",
-      "id": "bf-onryza_siamica",
-      "pack": "butterfly-vn",
-      "sciName": "Onryza siamica",
-      "withheldReason": "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:download-failed"
     },
     {
       "family": "Hesperiidae",
@@ -458,17 +460,17 @@
     },
     {
       "family": "Hesperiidae",
-      "id": "bf-potanthus_lydia",
-      "pack": "butterfly-vn",
-      "sciName": "Potanthus lydia",
-      "withheldReason": "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:download-failed"
-    },
-    {
-      "family": "Hesperiidae",
       "id": "bf-potanthus_sita",
       "pack": "butterfly-vn",
       "sciName": "Potanthus sita",
       "withheldReason": "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media"
+    },
+    {
+      "family": "Hesperiidae",
+      "id": "bf-pyroneura_helena",
+      "pack": "butterfly-vn",
+      "sciName": "Pyroneura helena",
+      "withheldReason": "no-wikidata-image; commons-category:no-rights-cleared-category-file; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media"
     },
     {
       "family": "Hesperiidae",
@@ -1165,13 +1167,6 @@
     },
     {
       "family": "Nymphalidae",
-      "id": "bf-callarge_sagitta",
-      "pack": "butterfly-vn",
-      "sciName": "Callarge sagitta",
-      "withheldReason": "quality-rejected; commons-category:no-rights-cleared-category-file; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:download-failed"
-    },
-    {
-      "family": "Nymphalidae",
       "id": "bf-callerebia_suroia",
       "pack": "butterfly-vn",
       "sciName": "Callerebia suroia",
@@ -1298,6 +1293,13 @@
     },
     {
       "family": "Nymphalidae",
+      "id": "bf-elymnias_nigrescens",
+      "pack": "butterfly-vn",
+      "sciName": "Elymnias nigrescens",
+      "withheldReason": "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media"
+    },
+    {
+      "family": "Nymphalidae",
       "id": "bf-elymnias_saola",
       "pack": "butterfly-vn",
       "sciName": "Elymnias saola",
@@ -1351,6 +1353,13 @@
       "pack": "butterfly-vn",
       "sciName": "Euthalia byakko",
       "withheldReason": "no-wikidata-item; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-usable-gbif-taxonomy"
+    },
+    {
+      "family": "Nymphalidae",
+      "id": "bf-euthalia_cyanipardus",
+      "pack": "butterfly-vn",
+      "sciName": "Euthalia cyanipardus",
+      "withheldReason": "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media"
     },
     {
       "family": "Nymphalidae",
@@ -1620,6 +1629,13 @@
     },
     {
       "family": "Nymphalidae",
+      "id": "bf-neope_dejeani",
+      "pack": "butterfly-vn",
+      "sciName": "Neope dejeani",
+      "withheldReason": "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media"
+    },
+    {
+      "family": "Nymphalidae",
       "id": "bf-neope_muirheadi",
       "pack": "butterfly-vn",
       "sciName": "Neope muirheadi",
@@ -1627,10 +1643,24 @@
     },
     {
       "family": "Nymphalidae",
+      "id": "bf-neope_oberthueri",
+      "pack": "butterfly-vn",
+      "sciName": "Neope oberthueri",
+      "withheldReason": "no-wikidata-image; commons-category:no-rights-cleared-category-file; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media"
+    },
+    {
+      "family": "Nymphalidae",
       "id": "bf-neorina_neosinica",
       "pack": "butterfly-vn",
       "sciName": "Neorina neosinica",
       "withheldReason": "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-usable-gbif-taxonomy"
+    },
+    {
+      "family": "Nymphalidae",
+      "id": "bf-neptis_nandina",
+      "pack": "butterfly-vn",
+      "sciName": "Neptis nandina",
+      "withheldReason": "no-wikidata-image; commons-category:no-rights-cleared-category-file; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media"
     },
     {
       "family": "Nymphalidae",
@@ -1651,6 +1681,20 @@
       "id": "bf-pantoporia_jina",
       "pack": "butterfly-vn",
       "sciName": "Pantoporia jina",
+      "withheldReason": "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media"
+    },
+    {
+      "family": "Nymphalidae",
+      "id": "bf-pantoporia_nefte",
+      "pack": "butterfly-vn",
+      "sciName": "Pantoporia nefte",
+      "withheldReason": "no-wikidata-item; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:non-organism-rejected"
+    },
+    {
+      "family": "Nymphalidae",
+      "id": "bf-pantoporia_punctata",
+      "pack": "butterfly-vn",
+      "sciName": "Pantoporia punctata",
       "withheldReason": "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media"
     },
     {
@@ -1892,6 +1936,20 @@
       "withheldReason": "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-usable-gbif-taxonomy"
     },
     {
+      "family": "Hesperiidae",
+      "id": "bf-pyrgus_aladaghensis",
+      "pack": "butterfly-vn",
+      "sciName": "Pyrgus aladaghensis",
+      "withheldReason": "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:non-organism-rejected"
+    },
+    {
+      "family": "Hesperiidae",
+      "id": "bf-pyrgus_bolkariensis",
+      "pack": "butterfly-vn",
+      "sciName": "Pyrgus bolkariensis",
+      "withheldReason": "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:non-organism-rejected"
+    },
+    {
       "family": "Nymphalidae",
       "id": "bf-satyrium_armena",
       "pack": "butterfly-vn",
@@ -1911,13 +1969,6 @@
       "pack": "butterfly-vn",
       "sciName": "Satyrus iranica",
       "withheldReason": "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:rank-changing-synonym-rejected; gbif:rank-changing-synonym-rejected"
-    },
-    {
-      "family": "Nymphalidae",
-      "id": "bf-satyrus_loha",
-      "pack": "butterfly-vn",
-      "sciName": "Satyrus loha",
-      "withheldReason": "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:download-failed"
     },
     {
       "family": "Nymphalidae",
@@ -2016,13 +2067,6 @@
       "pack": "butterfly-vn",
       "sciName": "Ypthima sarcaposa",
       "withheldReason": "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:uncertain-different-epithet-synonym-rejected; gbif:uncertain-different-epithet-synonym-rejected"
-    },
-    {
-      "family": "Nymphalidae",
-      "id": "bf-ypthima_similis",
-      "pack": "butterfly-vn",
-      "sciName": "Ypthima similis",
-      "withheldReason": "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:download-failed"
     },
     {
       "family": "Nymphalidae",
@@ -2155,14 +2199,14 @@
       "id": "bir-kittacincla-malabarica",
       "pack": "bird-th",
       "sciName": "Kittacincla malabarica",
-      "withheldReason": "ambiguous-shared-image; commons-category:no-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:download-failed"
+      "withheldReason": "ambiguous-shared-image; commons-category:no-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:non-organism-rejected"
     },
     {
       "family": "Charadriidae",
       "id": "bir-charadrius-peronii",
       "pack": "bird-th",
       "sciName": "Charadrius peronii",
-      "withheldReason": "cc-by"
+      "withheldReason": "no-wikidata-item; commons-category:ambiguous-shared-image; inat:no-exact-open-photo"
     },
     {
       "family": "Muscicapidae",
@@ -2170,6 +2214,13 @@
       "pack": "bird-th",
       "sciName": "Rhyacornis fuliginosa",
       "withheldReason": "ambiguous-shared-image; commons-category:empty-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media"
+    },
+    {
+      "family": "Dicaeidae",
+      "id": "bir-dicaeum-melanozanthum",
+      "pack": "bird-th",
+      "sciName": "Dicaeum melanozanthum",
+      "withheldReason": "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media"
     },
     {
       "family": "Pellorneidae",
@@ -2183,7 +2234,21 @@
       "id": "bir-chrysophlegma-humii",
       "pack": "bird-th",
       "sciName": "Chrysophlegma humii",
-      "withheldReason": "ambiguous-shared-image; commons-category:no-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:download-failed"
+      "withheldReason": "ambiguous-shared-image; commons-category:no-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:non-organism-rejected"
+    },
+    {
+      "family": "Timaliidae",
+      "id": "bir-stachyridopsis-ambigua",
+      "pack": "bird-th",
+      "sciName": "Stachyridopsis ambigua",
+      "withheldReason": "no-wikidata-image; commons-category:empty-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media"
+    },
+    {
+      "family": "Leiothrichidae",
+      "id": "bir-garrulax-sannio",
+      "pack": "bird-th",
+      "sciName": "Garrulax sannio",
+      "withheldReason": "ambiguous-shared-image; commons-category:empty-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media"
     },
     {
       "family": "Unknown",
@@ -2254,6 +2319,13 @@
       "pack": "bird-th",
       "sciName": "Oriolus luteolus",
       "withheldReason": "no-wikidata-item; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media"
+    },
+    {
+      "family": "Muscicapidae",
+      "id": "bir-luscinia-sibilans",
+      "pack": "bird-th",
+      "sciName": "Luscinia sibilans",
+      "withheldReason": "no-wikidata-image; commons-category:empty-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:download-failed"
     },
     {
       "family": "Pellorneidae",
@@ -2389,11 +2461,11 @@
       "withheldReason": "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media"
     },
     {
-      "family": "Hesperiidae",
-      "id": "but-onryza-siamica",
+      "family": "Nymphalidae",
+      "id": "but-cirrochroa-fasciata",
       "pack": "butterfly-th",
-      "sciName": "Onryza siamica",
-      "withheldReason": "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:download-failed"
+      "sciName": "Cirrochroa fasciata",
+      "withheldReason": "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-exact-open-photo; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media"
     },
     {
       "family": "Nymphalidae",
@@ -2509,10 +2581,10 @@
     },
     {
       "family": "Nymphalidae",
-      "id": "but-ypthima-similis",
+      "id": "but-tanaecia-japis",
       "pack": "butterfly-th",
-      "sciName": "Ypthima similis",
-      "withheldReason": "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:download-failed"
+      "sciName": "Tanaecia japis",
+      "withheldReason": "no-wikidata-image; commons-category:empty-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media"
     },
     {
       "family": "Nymphalidae",
@@ -2600,6 +2672,13 @@
     },
     {
       "family": "Nymphalidae",
+      "id": "but-euthalia-cyanipardus",
+      "pack": "butterfly-th",
+      "sciName": "Euthalia cyanipardus",
+      "withheldReason": "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media"
+    },
+    {
+      "family": "Nymphalidae",
       "id": "but-apatura-chevana",
       "pack": "butterfly-th",
       "sciName": "Apatura chevana",
@@ -2610,7 +2689,7 @@
       "id": "but-apatura-nakula",
       "pack": "butterfly-th",
       "sciName": "Apatura nakula",
-      "withheldReason": "cc-by"
+      "withheldReason": "no-wikidata-image; commons-category:empty-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:ambiguous-shared-image"
     },
     {
       "family": "Nymphalidae",
@@ -2618,13 +2697,6 @@
       "pack": "butterfly-th",
       "sciName": "Limenitis houlberti",
       "withheldReason": "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:no-rights-cleared-gbif-media"
-    },
-    {
-      "family": "Hesperiidae",
-      "id": "but-pyroneura-niasana",
-      "pack": "butterfly-th",
-      "sciName": "Pyroneura niasana",
-      "withheldReason": "no-wikidata-image; commons-category:no-exact-commons-category; inat:no-research-grade-results; inat-synonym:no-usable-exact-synonym; gbif:download-failed"
     },
     {
       "family": "Unknown",
@@ -2761,7 +2833,7 @@
     }
   ],
   "totals": {
-    "unresolvedRows": 385,
-    "unresolvedUniqueScientificNames": 352
+    "unresolvedRows": 395,
+    "unresolvedUniqueScientificNames": 362
   }
 }

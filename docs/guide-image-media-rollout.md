@@ -13,23 +13,23 @@ Reasons:
 
 ## Definitions used in release reports
 
-- **Candidate coverage**: a species row has a verified exact-name source image in the acquisition manifests.
+- **Candidate coverage**: a species row has a rights-cleared source image in the acquisition manifests. **Strict verified coverage** is the exact-name subset; synonym-mediated rows remain **provisional** while `taxonomyReview.manualReviewRequired` is true.
 - **Staged coverage**: the candidate's compressed derivative exists locally, is referenced by pack data, and is hash-documented in `data/media/pack-media-release.json`.
 - **Delivered/live coverage**: the staged object is actually available from the production `/packs/<pack>/<path>` media route with the documented length/hash. Only live coverage may be claimed as shipping to users.
 
 ## Current staged tranche (2026-11-27)
 
-- Staged candidate coverage: 4,618/5,003 rows (92.3%): `bird-vn` 956/962 (99.4%), `butterfly-vn` 1,140/1,429 (79.8%), `bird-th` 1,460/1,493 (97.8%), `butterfly-th` 1,062/1,119 (94.9%).
-- Staged hosted objects: 4,618 immutable WebP derivatives, 195,459,154 bytes (186.4 MiB), all sha256-documented in `data/media/pack-media-release.json`.
+- Staged candidate coverage: 4,608/5,003 rows (92.1%), split into 4,588 strict exact-name verified rows and 20 provisional synonym-review rows: `bird-vn` 955/962 (99.3%), `butterfly-vn` 1,135/1,429 (79.4%), `bird-th` 1,456/1,493 (97.5%), `butterfly-th` 1,062/1,119 (94.9%).
+- Staged hosted objects: 4,608 immutable WebP derivatives, 194,907,288 bytes (185.9 MiB), all sha256-documented in `data/media/pack-media-release.json`.
 - Delivered/live coverage before the approved upload: 0 of those staged objects are expected to resolve; exact probe output must be recorded with the release report. This is why the pack-data change remains unmergeable until the upload/probe step.
-- Unresolved rows: 385 archetype placeholders / 352 unique scientific names, quantified with machine-readable per-row reasons in `data/media/unresolved-species-images-2026-11-27.json`. Most have no exact open research-grade photo, no exact Commons category/file, no usable exact GBIF taxonomy or no occurrence media with an image-level open licence.
+- Unresolved rows: 395 archetype placeholders / 362 unique scientific names, quantified with machine-readable per-row reasons in `data/media/unresolved-species-images-2026-11-27.json` and grouped for owner action in `data/media/remaining-species-assets-owner-packet-2026-11-27.md`. Most have no exact open research-grade photo, no exact Commons category/file, no usable exact GBIF taxonomy, taxonomically ambiguous evidence, or no occurrence media with an image-level open licence. GBIF register/catalogue/label/card/specimen-fragment media are explicitly rejected as non-organism evidence.
 
 ## Pipeline artifact contract
 
 1. `data/media/commons-species-images-2026-11-27.jsonl` records Wikidata/Commons exact-name identity, source page, author, licence, source hash, retrieval date, and rejection reasons.
 2. `data/media/commons-category-species-images-2026-11-27.jsonl` records exact scientific-name Commons category evidence. Multi-taxon plates/files, conflicting Latin file titles, sonograms, maps, unclear attribution, NC/ND, tiny and blurred media are rejected.
 3. `data/media/inat-species-images-2026-11-27.jsonl` records exact-name research-grade iNaturalist evidence. `data/media/inat-synonym-species-images-2026-11-27.jsonl` records only same-rank orthographic or same-epithet synonym mappings, with GBIF dataset evidence and mandatory manual-review flags.
-4. `data/media/gbif-species-images-2026-11-27.jsonl` records exact GBIF species-concept occurrence media; the media object itself must carry an open licence plus creator/rights-holder metadata, and occurrences are filtered against the exact target species key/rank.
+4. `data/media/gbif-species-images-2026-11-27.jsonl` records exact GBIF species-concept occurrence media; the media object itself must carry an open licence plus creator/rights-holder metadata, occurrences are filtered against the exact target species key/rank, and reviewed non-organism media (catalogue/register pages, labels, drawers, specimen fragments) are rejected. The GBIF image-cache URL is only a download transport; licence/creator evidence remains the publisher media metadata.
 5. `scripts/acquire_commons_species_images.py --apply --write` uses ImageMagick (`magick`) to create compressed immutable 640px WebP derivatives under ignored `public/packs/*/img/` paths and rewrites only rows whose evidence passes.
 6. `python3 scripts/check_species_images.py --verify-local-media` fails on missing/incorrect rights evidence, missing local derivative files, or derivative hash mismatches.
 7. `python3 scripts/check_pack_media.py --write-manifest` hashes every untracked referenced media file and rewrites `data/media/pack-media-release.json`. That manifest is committed and is the durable staging artifact.

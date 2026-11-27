@@ -51,7 +51,13 @@ def audit(verify_local_media: bool = False) -> tuple[dict, list[str]]:
             non_archetype = [im for im in images if "archetype" not in im.get("thumbUrl", "") and "placeholder" not in im.get("thumbUrl", "")]
             if plate.get("placeholder") or not non_archetype:
                 stats["placeholder_or_archetype"] += 1
-                reasons[str(plate.get("withheldReason") or plate.get("model") or "unrecorded")] += 1
+                withheld = str(plate.get("withheldReason") or plate.get("model") or "unrecorded")
+                reasons[withheld] += 1
+                if plate.get("placeholder"):
+                    if plate.get("imageSha256") or plate.get("sourceSha256") or plate.get("referenceAuthor"):
+                        errors.append(f"{pack}/{name}: placeholder carries stale accepted-image provenance")
+                    if withheld.lower() in OPEN_REFERENCE_LICENSES:
+                        errors.append(f"{pack}/{name}: placeholder withheld reason is a licence, not an acquisition failure")
                 continue
             stats["species_specific_candidate"] += 1
             model = plate.get("model")
@@ -71,7 +77,6 @@ def audit(verify_local_media: bool = False) -> tuple[dict, list[str]]:
                     elif plate.get("imageSha256") and hashlib.sha256(media_path.read_bytes()).hexdigest() != plate.get("imageSha256"):
                         errors.append(f"{pack}/{name}: verified image file hash does not match provenance")
             if model in SOURCE_MODEL_MATCHES:
-                stats["verified_source_image"] += 1
                 stats[f"model:{model}"] += 1
                 commons_by_species[(pack, name)] = plate.get("imageSha256")
                 expected = SOURCE_MODEL_MATCHES[model]
@@ -87,6 +92,10 @@ def audit(verify_local_media: bool = False) -> tuple[dict, list[str]]:
                     if review.get("originalName") != name or not review.get("queryName") or not review.get("acceptedUsageKey") or review.get("manualReviewRequired") is not True:
                         errors.append(f"{pack}/{name}: synonym-mediated image lacks complete source-taxonomy review evidence")
                     stats["synonym_review_candidate"] += 1
+                else:
+                    if plate.get("taxonomyReview"):
+                        errors.append(f"{pack}/{name}: exact-name image carries unexpected synonym-review provenance")
+                    stats["verified_source_image"] += 1
                 if not plate.get("referencePhotoUrl") or not plate.get("referenceAuthor"):
                     errors.append(f"{pack}/{name}: source image lacks source page or author")
                 if not plate.get("imageSha256"):
@@ -110,10 +119,13 @@ def audit(verify_local_media: bool = False) -> tuple[dict, list[str]]:
             "species": len(rows),
             "speciesSpecificCandidates": stats["species_specific_candidate"],
             "verifiedSourceImages": stats["verified_source_image"],
+            "provisionalSourceImages": stats["synonym_review_candidate"],
             "legacyOpenReference": stats["legacy_open_reference"],
             "synonymReviewCandidates": stats["synonym_review_candidate"],
             "placeholdersOrArchetypes": stats["placeholder_or_archetype"],
             "coveragePercent": round(100 * stats["species_specific_candidate"] / len(rows), 1),
+            "verifiedCoveragePercent": round(100 * stats["verified_source_image"] / len(rows), 1),
+            "provisionalCoveragePercent": round(100 * stats["synonym_review_candidate"] / len(rows), 1),
             "referenceLicenses": dict(licenses),
             "sourceModels": {key.removeprefix("model:"): value for key, value in sorted(stats.items()) if key.startswith("model:")},
             "placeholderReasons": dict(reasons.most_common(12)),
@@ -134,21 +146,34 @@ def main() -> int:
     print(rendered)
     total_species = sum(p["species"] for p in report.values())
     total_covered = sum(p["speciesSpecificCandidates"] for p in report.values())
+    total_verified = sum(p["verifiedSourceImages"] for p in report.values())
+    total_provisional = sum(p["provisionalSourceImages"] for p in report.values())
     if "--report" in sys.argv:
         out = Path(sys.argv[sys.argv.index("--report") + 1])
         report_doc = {
             "generated": "2026-11-27",
             "definitions": {
-                "candidate": "pack row displays a non-archetype image whose exact-source rights evidence passes this gate",
+                "candidate": "pack row displays a non-archetype image whose exact-source rights evidence passes this gate; includes provisional rows",
+                "verified": "candidate whose species identity evidence is an exact scientific name/taxon concept with no manual taxonomic-review flag",
+                "provisional": "candidate admitted only through same-rank synonym evidence; manualReviewRequired remains true and it is not expert-verified",
                 "staged": "candidate derivative is hash-documented in data/media/pack-media-release.json; see media gate",
                 "live": "staged object is available on the production /packs media route; not asserted by this local report",
             },
             "packs": report,
-            "totals": {"species": total_species, "candidateRows": total_covered, "candidatePercent": round(100 * total_covered / total_species, 1), "gateErrorCount": len(errors)},
+            "totals": {
+                "species": total_species,
+                "candidateRows": total_covered,
+                "verifiedRows": total_verified,
+                "provisionalRows": total_provisional,
+                "candidatePercent": round(100 * total_covered / total_species, 1),
+                "verifiedPercent": round(100 * total_verified / total_species, 1),
+                "provisionalPercent": round(100 * total_provisional / total_species, 1),
+                "gateErrorCount": len(errors),
+            },
             "gateErrors": errors,
         }
         out.write_text(json.dumps(report_doc, indent=2, sort_keys=True) + "\n")
-    print(f"total candidate coverage: {total_covered}/{total_species} ({100 * total_covered / total_species:.1f}%)")
+    print(f"total candidate coverage: {total_covered}/{total_species} ({100 * total_covered / total_species:.1f}%); strict verified {total_verified}, provisional synonym-review {total_provisional}")
     if errors:
         print(f"image rights/provenance gate errors: {len(errors)}", file=sys.stderr)
         for issue in errors[:30]:
