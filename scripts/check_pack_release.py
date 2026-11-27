@@ -10,6 +10,8 @@ import re
 import sys
 from pathlib import Path
 
+from check_species_images import audit as audit_species_images
+
 ROOT = Path(__file__).resolve().parent.parent
 PACKS = ROOT / "public/packs"
 TEMPLATE_TEXT = (
@@ -136,6 +138,8 @@ def main() -> int:
         errors.extend(f"{pack_id}: {issue}" for issue in issues_for_pack(pack_id, manifest, species))
         errors.extend(f"{pack_id}: {issue}" for issue in preview_content_issues(pack_id, manifest, species))
     errors.extend(f"{pack_id}: indexed pack has no manifest" for pack_id in published if pack_id not in found)
+    _image_report, image_errors = audit_species_images()
+    errors.extend(f"species-images: {issue}" for issue in image_errors)
     if errors:
         for error in errors[:30]:
             print(f"release gate: {error}", file=sys.stderr)

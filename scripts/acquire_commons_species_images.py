@@ -319,7 +319,7 @@ def extension_for(ctype: str, url: str) -> str | None:
     return {"jpeg": "jpg", "jpg": "jpg", "png": "png", "webp": "webp"}.get(suffix)
 
 
-def download_media(records: dict[str, dict], workers: int = 4) -> dict[str, dict]:
+def download_media(records: dict[str, dict], workers: int = 4, pause: float = 1.0) -> dict[str, dict]:
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
     wanted = {}
     for rec in records.values():
@@ -330,7 +330,7 @@ def download_media(records: dict[str, dict], workers: int = 4) -> dict[str, dict
     def one(url: str) -> tuple[str, dict]:
         try:
             if workers <= 1:
-                time.sleep(1.0)
+                time.sleep(pause)
             blob, ctype = http_bytes(url)
             ext = extension_for(ctype, url)
             if not ext:
@@ -444,31 +444,42 @@ def update_pack_manifest(pack: str, rows: list[dict], stats: Counter, write: boo
     if missing:
         raise RuntimeError(f"{pack}: cannot measure {len(missing)} legacy media files: {missing[:4]}")
     total = len(rows)
-    covered = stats["commons_image"] + stats["preexisting_open"]
+    covered = stats["commons_image"] + stats["inat_image"] + stats["preexisting_open"]
     manifest["version"] = int(manifest["version"]) + 1
     manifest["sizeBytes"] = {"thumb": thumb, "full": full}
     manifest["speciesCount"] = total
     note = (
         f"Preview checklist: {covered}/{total} species have species-specific images with machine-recorded open licences and source pages. "
-        "Wikimedia Commons images were matched by exact scientific name through Wikidata P225 and curated P18 links; remaining species use archetypes pending verified rights-cleared images. "
+        "Wikimedia Commons images were matched by exact scientific name through Wikidata P225/P18; iNaturalist images use exact-name research-grade observations. Remaining species use archetypes pending verified rights-cleared images. "
         "Species accounts have not had expert field-guide review."
     )
     manifest.setdefault("releaseNotes", {})["en"] = note
     source = "Wikimedia Commons images matched through exact Wikidata scientific names (per-file CC0/PD/CC BY/CC BY-SA; data/media/commons-species-images-2026-11-27.jsonl)"
     if source not in manifest.setdefault("sources", []):
         manifest["sources"].append(source)
+    inat_source = "iNaturalist exact-name research-grade observation photos (per-photo CC0/CC BY/CC BY-SA; data/media/inat-species-images-2026-11-27.jsonl)"
+    if inat_source not in manifest["sources"]:
+        manifest["sources"].append(inat_source)
     if write:
         path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
 
 
 def apply_to_packs(write: bool = False) -> dict[str, Counter]:
     records = read_manifest()
+    inat_path = MEDIA_DIR / f"inat-species-images-{DATE}.jsonl"
+    inat_records = {}
+    if inat_path.exists():
+        inat_records = {json.loads(line)["sciName"]: json.loads(line) for line in inat_path.read_text().splitlines() if line.strip()}
     species = load_pack_species()
     stats: dict[str, Counter] = {}
     for pack, rows in species.items():
         counter: Counter = Counter()
         for row in rows:
-            rec = records.get(row["sciName"], {})
+            commons_rec = records.get(row["sciName"], {})
+            inat_rec = inat_records.get(row["sciName"], {})
+            rec = commons_rec if commons_rec.get("status") == "downloaded" else inat_rec
+            if rec.get("status") != "downloaded":
+                rec = commons_rec
             if rec.get("status") == "downloaded" and rec.get("sha256"):
                 derivative = derivative_for(rec["cacheFile"])
                 if derivative:
@@ -480,14 +491,16 @@ def apply_to_packs(write: bool = False) -> dict[str, Counter]:
                     ext = rec["extension"]
                     media_hash = rec["sha256"]
                     source_path = CACHE_DIR / rec["cacheFile"]
-                filename = f"img/wmc-{slugify(row['sciName'])}-{media_hash[:12]}.{ext}"
+                source_system = rec.get("sourceSystem", "commons")
+                prefix = "inat" if source_system == "inaturalist" else "wmc"
+                filename = f"img/{prefix}-{slugify(row['sciName'])}-{media_hash[:12]}.{ext}"
                 dest = ROOT / "public/packs" / pack / filename
                 if write:
                     dest.parent.mkdir(parents=True, exist_ok=True)
                     if not dest.exists():
                         shutil.copyfile(source_path, dest)
                 image = {
-                    "id": f"{row['id']}-wmc",
+                    "id": f"{row['id']}-{prefix}",
                     "aspect": aspect_for(pack),
                     "credit": rec["credit"],
                     "license": rec["license"],
@@ -501,13 +514,14 @@ def apply_to_packs(write: bool = False) -> dict[str, Counter]:
                 row["images"] = [image]
                 plate = row.setdefault("provenance", {}).setdefault("plate", {})
                 plate.clear()
+                is_inat = source_system == "inaturalist"
                 plate.update({
-                    "model": "wikimedia-commons-image",
+                    "model": "inaturalist-photo" if is_inat else "wikimedia-commons-image",
                     "placeholder": False,
-                    "match": "exact scientific name via Wikidata P225; curated P18 image",
-                    "identitySource": "Wikidata",
-                    "identityUrl": rec.get("wikidataItem"),
-                    "referenceSource": "Wikimedia Commons",
+                    "match": "exact scientific name; research-grade iNaturalist observation" if is_inat else "exact scientific name via Wikidata P225; curated P18 image",
+                    "identitySource": "iNaturalist" if is_inat else "Wikidata",
+                    "identityUrl": rec.get("filePageUrl") if is_inat else rec.get("wikidataItem"),
+                    "referenceSource": "iNaturalist" if is_inat else "Wikimedia Commons",
                     "referencePhotoUrl": rec.get("filePageUrl"),
                     "referenceAuthor": rec.get("creator"),
                     "referenceLicense": rec.get("licenseFamily"),
@@ -521,7 +535,7 @@ def apply_to_packs(write: bool = False) -> dict[str, Counter]:
                     "height": rec.get("height"),
                     "retrieved": DATE,
                 })
-                counter["commons_image"] += 1
+                counter["inat_image" if is_inat else "commons_image"] += 1
             else:
                 plate = (row.get("provenance") or {}).get("plate") or {}
                 ref = (plate.get("referenceLicense") or "").lower()
@@ -546,7 +560,7 @@ def apply_to_packs(write: bool = False) -> dict[str, Counter]:
                 row["provenance"]["plate"].update({
                     "model": "archetype-fallback",
                     "placeholder": True,
-                    "withheldReason": prior_ref or rec.get("status", "no-rights-cleared-image"),
+                    "withheldReason": prior_ref or (rec.get("status", "no-rights-cleared-image") + (("; inat:" + inat_rec.get("status")) if inat_rec.get("status") else "")),
                     "priorReferenceLicense": prior_ref,
                     "priorReferenceSource": prior_source,
                 })
@@ -578,6 +592,7 @@ def main() -> int:
     parser.add_argument("--run", action="store_true", help="metadata + download + apply")
     parser.add_argument("--force-metadata", action="store_true")
     parser.add_argument("--workers", type=int, default=4)
+    parser.add_argument("--pause", type=float, default=1.0, help="seconds between serial media downloads when --workers=1")
     parser.add_argument("--write", action="store_true")
     args = parser.parse_args()
     if args.run:
@@ -599,7 +614,7 @@ def main() -> int:
         summarize(records)
     if args.download:
         records = read_manifest()
-        records = download_media(records, workers=args.workers)
+        records = download_media(records, workers=args.workers, pause=args.pause)
         write_manifest(records)
         summarize(records)
     if args.apply:

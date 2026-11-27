@@ -113,6 +113,7 @@ const REL_URL = /^(?!\/)(?!.*\.\.)[A-Za-z0-9._/-]+$/
 export const isSafeImageUrl = (u: unknown): u is string =>
   typeof u === 'string' && u.length > 0 && u.length <= 2048 && REL_URL.test(u)
 const isAbsoluteUrl = (u: unknown) => typeof u === 'string' && /^[a-z][a-z0-9+.-]*:|^\/\//i.test(u)
+const isHttpUrl = (u: unknown): u is string => typeof u === 'string' && /^https?:\/\//i.test(u) && u.length <= 2048
 const urlProblem = (field: string, v: unknown) =>
   isAbsoluteUrl(v)
     ? `${field} must be a relative pack path such as img/<file>, not an absolute URL (the app cannot load it)`
@@ -120,6 +121,7 @@ const urlProblem = (field: string, v: unknown) =>
 
 export interface CleanImage {
   id: string; aspect: string; credit: string; license: string; thumbUrl: string; fullUrl?: string
+  sourceUrl?: string; licenseUrl?: string
 }
 
 export function validateImages(
@@ -147,11 +149,15 @@ export function validateImages(
     if ([id, credit, license].some((s) => s.length > MAX_TEXT)) errors.push(`${at}: text too long`)
     if (license && isNdLicense(license)) errors.push(`${at}: NoDerivatives licences are not allowed`)
     if (!isSafeImageUrl(raw?.thumbUrl)) errors.push(`${at}: ${urlProblem('thumbUrl', raw?.thumbUrl)}`)
+    if (raw?.sourceUrl != null && raw.sourceUrl !== '' && !isHttpUrl(raw.sourceUrl)) errors.push(`${at}: sourceUrl must be an http(s) URL`)
+    if (raw?.licenseUrl != null && raw.licenseUrl !== '' && !isHttpUrl(raw.licenseUrl)) errors.push(`${at}: licenseUrl must be an http(s) URL`)
     const hasFull = raw?.fullUrl != null && raw.fullUrl !== ''
     if (hasFull && !isSafeImageUrl(raw.fullUrl)) errors.push(`${at}: ${urlProblem('fullUrl', raw.fullUrl)}`)
     images.push({
       id, aspect, credit, license, thumbUrl: raw?.thumbUrl,
       ...(hasFull ? { fullUrl: raw.fullUrl } : {}),
+      ...(isHttpUrl(raw?.sourceUrl) ? { sourceUrl: raw.sourceUrl } : {}),
+      ...(isHttpUrl(raw?.licenseUrl) ? { licenseUrl: raw.licenseUrl } : {}),
     })
   })
 

@@ -10,14 +10,31 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
       - run: npm ci
       - run: python3 scripts/check_pack_release.py
+      - run: python3 scripts/check_pack_media.py
       - run: python3 -m unittest discover -s scripts -p 'test_check_pack_release.py'
       - run: python3 -m unittest discover -s scripts -p 'test_apply_preview_content.py'
+      - run: python3 -m unittest discover -s scripts -p 'test_pack_media.py'
+      - run: python3 -m unittest discover -s scripts -p 'test_commons_species_images.py'
+      - run: python3 -m unittest discover -s scripts -p 'test_inat_species_images.py'
+      - name: Verify newly referenced hosted media is live
+        env:
+          MEDIA_BASE_REF: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          BASE_REF="$MEDIA_BASE_REF"
+          if [ -z "$BASE_REF" ] || [ "$BASE_REF" = "0000000000000000000000000000000000000000" ]; then
+            git fetch origin master
+            BASE_REF="$(git rev-parse FETCH_HEAD)"
+          fi
+          git fetch origin "$BASE_REF"
+          python3 scripts/check_pack_media.py --probe-base https://spidex-app.pages.dev --new-since FETCH_HEAD
       - run: npm run typecheck
       - run: npm test
       - run: npm run build

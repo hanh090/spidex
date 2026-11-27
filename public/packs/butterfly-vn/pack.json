@@ -6,23 +6,24 @@
   },
   "taxonGroup": "lepidoptera",
   "region": "Vietnam",
-  "version": 5,
+  "version": 7,
   "license": "Mixed; see item-level licences and provenance",
   "releaseStatus": "preview",
   "releaseNotes": {
-    "en": "Preview checklist: 732/1429 species have species-specific images with machine-recorded open licences and source pages. Wikimedia Commons images were matched by exact scientific name through Wikidata P225 and curated P18 links; remaining species use archetypes pending verified rights-cleared images. Species accounts have not had expert field-guide review."
+    "en": "Preview checklist: 1037/1429 species have species-specific images with machine-recorded open licences and source pages. Wikimedia Commons images were matched by exact scientific name through Wikidata P225/P18; iNaturalist images use exact-name research-grade observations. Remaining species use archetypes pending verified rights-cleared images. Species accounts have not had expert field-guide review."
   },
   "sources": [
     "Spidex compilation from cached Indochina butterfly list and iNaturalist/GBIF observations",
     "Source lineage and species-level field accounts require expert review",
     "LepTraits 1.0 species trait data (Shirey et al. 2022; CC0)",
     "HOSTS Lepidopteran hostplants archive (Natural History Museum 2023; CC0)",
-    "Wikimedia Commons images matched through exact Wikidata scientific names (per-file CC0/PD/CC BY/CC BY-SA; data/media/commons-species-images-2026-11-27.jsonl)"
+    "Wikimedia Commons images matched through exact Wikidata scientific names (per-file CC0/PD/CC BY/CC BY-SA; data/media/commons-species-images-2026-11-27.jsonl)",
+    "iNaturalist exact-name research-grade observation photos (per-photo CC0/CC BY/CC BY-SA; data/media/inat-species-images-2026-11-27.jsonl)"
   ],
   "speciesCount": 1429,
   "sizeBytes": {
-    "thumb": 33701366,
-    "full": 33701366
+    "thumb": 43937676,
+    "full": 43937676
   },
   "idRemap": [],
   "traitSchema": {
