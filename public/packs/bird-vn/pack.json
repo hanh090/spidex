@@ -6,19 +6,22 @@
   },
   "taxonGroup": "aves",
   "region": "Vietnam",
-  "version": 6,
+  "version": 7,
   "license": "CC-BY-SA-4.0",
   "releaseStatus": "preview",
-  "releaseNotes": {"en": "Checklist and plates are available, but species accounts have not had expert field-guide review. Bird recordings stream and require a connection."},
+  "releaseNotes": {
+    "en": "Preview checklist: 737/962 species have species-specific images with machine-recorded open licences and source pages. Wikimedia Commons images were matched by exact scientific name through Wikidata P225 and curated P18 links; remaining species use archetypes pending verified rights-cleared images. Species accounts have not had expert field-guide review."
+  },
   "sources": [
     "IOC World Bird List v14.1 & Craik & Minh (2018)",
     "Vietnam Red Data Book & IEBR Checklist",
-    "Spidex Natural History Museum Plate Collection"
+    "Spidex Natural History Museum Plate Collection",
+    "Wikimedia Commons images matched through exact Wikidata scientific names (per-file CC0/PD/CC BY/CC BY-SA; data/media/commons-species-images-2026-11-27.jsonl)"
   ],
   "speciesCount": 962,
   "sizeBytes": {
-    "thumb": 203373148,
-    "full": 203373148
+    "thumb": 32356911,
+    "full": 32356911
   },
   "idRemap": [],
   "traitSchema": {

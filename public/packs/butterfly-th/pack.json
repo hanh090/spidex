@@ -6,23 +6,24 @@
   },
   "taxonGroup": "lepidoptera",
   "region": "Thailand",
-  "version": 5,
+  "version": 6,
   "license": "Mixed; see item-level licences and provenance",
   "releaseStatus": "preview",
   "releaseNotes": {
-    "en": "Preview checklist: LepTraits and the NHM HOSTS archive supply exact-match wingspan, habitat-affinity, phenology or host-plant facts for part of the list. Visual identification traits remain unverified and regional phenology coverage is sparse; absent fields mean no verified species-level source. Some plates are archetypes while rights review continues."
+    "en": "Preview checklist: 673/1119 species have species-specific images with machine-recorded open licences and source pages. Wikimedia Commons images were matched by exact scientific name through Wikidata P225 and curated P18 links; remaining species use archetypes pending verified rights-cleared images. Species accounts have not had expert field-guide review."
   },
   "sources": [
     "GBIF occurrence species facets and Backbone taxonomy (api.gbif.org)",
     "iNaturalist Thailand research-grade observation species counts (api.inaturalist.org)",
     "Spidex merged candidate checklist; geographic occurrence and field accounts not expert-vetted",
     "LepTraits 1.0 species trait data (Shirey et al. 2022; CC0)",
-    "HOSTS Lepidopteran hostplants archive (Natural History Museum 2023; CC0)"
+    "HOSTS Lepidopteran hostplants archive (Natural History Museum 2023; CC0)",
+    "Wikimedia Commons images matched through exact Wikidata scientific names (per-file CC0/PD/CC BY/CC BY-SA; data/media/commons-species-images-2026-11-27.jsonl)"
   ],
   "speciesCount": 1119,
   "sizeBytes": {
-    "thumb": 8952000,
-    "full": 50355000
+    "thumb": 31040245,
+    "full": 31040245
   },
   "idRemap": [],
   "traitSchema": {

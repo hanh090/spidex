@@ -1,0 +1,117 @@
+#!/usr/bin/env python3
+"""Coverage and rights gate for published pack species images.
+
+This is not a biological identification review. It enforces the machine-checkable
+contract that a non-placeholder image is species-specific, exactly sourced,
+attributed, licensed for redistribution/derivatives, and not a reused generic
+archetype. It exits nonzero when any displayed non-archetype image has missing
+or unacceptable rights evidence; coverage is printed either way.
+"""
+import json
+import sys
+from collections import Counter, defaultdict
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+PACKS = ("bird-vn", "butterfly-vn", "bird-th", "butterfly-th")
+OPEN_REFERENCE_LICENSES = {"cc0", "pd", "cc-by", "cc-by-sa"}
+COMMONS_MODEL = "wikimedia-commons-image"
+
+
+def rows_for(pack: str) -> list[dict]:
+    return [json.loads(line) for line in (ROOT / "public/packs" / pack / "species.ndjson").read_text().splitlines() if line.strip()]
+
+
+def audit() -> tuple[dict, list[str]]:
+    report = {}
+    errors: list[str] = []
+    commons_by_species = {}
+    image_species = defaultdict(set)
+    for pack in PACKS:
+        rows = rows_for(pack)
+        stats = Counter()
+        licenses = Counter()
+        reasons = Counter()
+        for row in rows:
+            name = row.get("sciName", row.get("id", "unknown"))
+            plate = (row.get("provenance") or {}).get("plate") or {}
+            images = row.get("images") or []
+            non_archetype = [im for im in images if "archetype" not in im.get("thumbUrl", "") and "placeholder" not in im.get("thumbUrl", "")]
+            if plate.get("placeholder") or not non_archetype:
+                stats["placeholder_or_archetype"] += 1
+                reasons[str(plate.get("withheldReason") or plate.get("model") or "unrecorded")] += 1
+                continue
+            stats["species_specific_candidate"] += 1
+            ref = (plate.get("referenceLicense") or "").lower()
+            licenses[ref or "unrecorded"] += 1
+            if ref not in OPEN_REFERENCE_LICENSES:
+                errors.append(f"{pack}/{name}: displayed species image has unacceptable or unrecorded reference licence {ref or 'unrecorded'}")
+            for im in non_archetype:
+                if "-NC" in im.get("license", "").upper() or "-ND" in im.get("license", "").upper():
+                    errors.append(f"{pack}/{name}: displayed image licence is NC/ND")
+                if not im.get("credit") or not im.get("license"):
+                    errors.append(f"{pack}/{name}: displayed image lacks credit/licence")
+            model = plate.get("model")
+            if model == COMMONS_MODEL:
+                stats["commons_verified"] += 1
+                commons_by_species[(pack, name)] = plate.get("imageSha256")
+                if plate.get("match") != "exact scientific name via Wikidata P225; curated P18 image":
+                    errors.append(f"{pack}/{name}: Commons image lacks exact-name identity evidence")
+                if not plate.get("referencePhotoUrl") or not plate.get("referenceAuthor"):
+                    errors.append(f"{pack}/{name}: Commons image lacks source page or author")
+                if not plate.get("imageSha256"):
+                    errors.append(f"{pack}/{name}: Commons image lacks sha256")
+                if ref in {"cc-by", "cc-by-sa"} and not plate.get("referenceLicenseUrl"):
+                    errors.append(f"{pack}/{name}: Commons image lacks licence URL")
+                for im in non_archetype:
+                    if not im.get("sourceUrl"):
+                        errors.append(f"{pack}/{name}: image object lacks sourceUrl")
+                    if ref in {"cc-by", "cc-by-sa"} and not im.get("licenseUrl"):
+                        errors.append(f"{pack}/{name}: image object lacks licenseUrl")
+                    if plate.get("imageSha256"):
+                        image_species[plate["imageSha256"]].add(name)
+            elif ref in OPEN_REFERENCE_LICENSES:
+                stats["legacy_open_reference"] += 1
+                if not plate.get("referencePhotoUrl"):
+                    errors.append(f"{pack}/{name}: legacy open image lacks reference source URL")
+            else:
+                stats["rights_rejected"] += 1
+        report[pack] = {
+            "species": len(rows),
+            "speciesSpecificCandidates": stats["species_specific_candidate"],
+            "commonsVerified": stats["commons_verified"],
+            "legacyOpenReference": stats["legacy_open_reference"],
+            "placeholdersOrArchetypes": stats["placeholder_or_archetype"],
+            "coveragePercent": round(100 * stats["species_specific_candidate"] / len(rows), 1),
+            "referenceLicenses": dict(licenses),
+            "placeholderReasons": dict(reasons.most_common(12)),
+        }
+    shared = {digest: sorted(names) for digest, names in image_species.items() if len(names) > 1}
+    # Overlapping Thailand/Vietnam packs legitimately use the same species image for
+    # the same scientific name. Different scientific names sharing one portrait are
+    # ambiguous identity evidence and are rejected.
+    for names in shared.values():
+        if len(set(names)) > 1:
+            errors.append("one Commons image assigned to multiple scientific names: " + ", ".join(sorted(set(names))[:6]))
+    return report, sorted(set(errors))
+
+
+def main() -> int:
+    report, errors = audit()
+    print(json.dumps(report, indent=2, sort_keys=True))
+    total_species = sum(p["species"] for p in report.values())
+    total_covered = sum(p["speciesSpecificCandidates"] for p in report.values())
+    print(f"total candidate coverage: {total_covered}/{total_species} ({100 * total_covered / total_species:.1f}%)")
+    if errors:
+        print(f"image rights/provenance gate errors: {len(errors)}", file=sys.stderr)
+        for issue in errors[:30]:
+            print(issue, file=sys.stderr)
+        if len(errors) > 30:
+            print(f"... {len(errors) - 30} more", file=sys.stderr)
+        return 1
+    print("image rights/provenance gate passed")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -56,3 +56,9 @@ A viable plate programme requires (1) a source image whose actual licence permit
 - A regional lepidopterist/editor must review visual wing-pattern traits, validate hostplants for local relevance, and interpret sparse/incomplete LepTraits record extraction for Vietnam and Thailand seasonality.
 - A rights holder or explicitly licensed replacement image is required for each restricted/untraceable plate. Expert review is still needed even when the licence is valid.
 - The adjacent `bird-vn` pack still contains legacy generated-looking accounts and is outside this three-pack migration; it needs the same audit before release claims are trusted.
+
+## Species-image acquisition (2026-11-27)
+
+Wikimedia Commons is now an adopted image source only under a strict pipeline: exact pack scientific name to Wikidata P225, curated P18 image, machine-readable Commons author, file page, licence variant and licence URL, and only CC0/public domain/CC BY/CC BY-SA. NC, ND, all-rights-reserved, GPL/GFDL/FAL, unclear “copyrighted free use”, missing author metadata, tiny/map images, and one image shared across multiple scientific names are rejected. Downloaded media are compressed to immutable 640px WebP derivatives; source hashes and derivative hashes are recorded in `data/media/commons-species-images-2026-11-27.jsonl` and pack provenance.
+
+Applied coverage after this tranche: `bird-vn` 737/962 (76.6%), `butterfly-vn` 732/1,429 (51.2%), `bird-th` 1,052/1,493 (70.5%), `butterfly-th` 673/1,119 (60.1%); total 3,194/5,003 (63.8%). All remaining rows are explicit archetype placeholders. The main unresolved blocker is source coverage plus Wikimedia rate limiting: 577 initially accepted downloads received HTTP 429 when fetched too quickly; the pipeline now retries singly with a pause, but this tranche stopped before those retries completed. iNaturalist exact-taxon photos are the next complementary tranche after a slower Commons resume.

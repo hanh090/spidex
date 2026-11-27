@@ -6,22 +6,23 @@
   },
   "taxonGroup": "aves",
   "region": "Thailand",
-  "version": 8,
+  "version": 9,
   "license": "Mixed; see item-level licences and provenance",
   "releaseStatus": "preview",
   "releaseNotes": {
-    "en": "Preview checklist: AVONET supplies exact-match species habitat categories and measurements for part of the list. Visual identification traits, calls and seasonality remain unverified; absent fields mean no verified species-level source. Some plates are archetypes while rights review continues."
+    "en": "Preview checklist: 1052/1493 species have species-specific images with machine-recorded open licences and source pages. Wikimedia Commons images were matched by exact scientific name through Wikidata P225 and curated P18 links; remaining species use archetypes pending verified rights-cleared images. Species accounts have not had expert field-guide review."
   },
   "sources": [
     "GBIF occurrence species facets and Backbone taxonomy (api.gbif.org)",
     "iNaturalist Thailand research-grade observation species counts (api.inaturalist.org)",
     "Spidex merged candidate checklist; geographic occurrence and field accounts not expert-vetted",
-    "AVONET species averages and ecological categories (Tobias et al. 2022; CC BY 4.0)"
+    "AVONET species averages and ecological categories (Tobias et al. 2022; CC BY 4.0)",
+    "Wikimedia Commons images matched through exact Wikidata scientific names (per-file CC0/PD/CC BY/CC BY-SA; data/media/commons-species-images-2026-11-27.jsonl)"
   ],
   "speciesCount": 1493,
   "sizeBytes": {
-    "thumb": 11944000,
-    "full": 67185000
+    "thumb": 45811977,
+    "full": 45811977
   },
   "idRemap": [],
   "traitSchema": {
