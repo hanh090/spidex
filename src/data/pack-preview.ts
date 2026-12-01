@@ -26,6 +26,8 @@ export interface PackPreview {
   commonName?: string
   /** Provenance of the plate — a photograph credit, or a drawing statement. */
   credit: string
+  /** Rights for this sampled image, separate from the checklist licence. */
+  license: string
   /** True when this is a shared fallback drawing rather than a real plate. */
   archetype: boolean
 }
@@ -66,7 +68,7 @@ function parse(text: string, baseUrl: string, dropFirstLine: boolean): PackPrevi
       const rec = JSON.parse(line) as {
         sciName?: string
         commonNames?: { en?: string }
-        images?: { thumbUrl?: string; credit?: string }[]
+        images?: { thumbUrl?: string; credit?: string; license?: string }[]
       }
       const img = rec.images?.[0]
       if (!img?.thumbUrl) continue
@@ -75,6 +77,7 @@ function parse(text: string, baseUrl: string, dropFirstLine: boolean): PackPrevi
         sciName: rec.sciName ?? '',
         commonName: rec.commonNames?.en,
         credit: img.credit ?? '',
+        license: img.license ?? '',
         archetype: /archetype/i.test(img.thumbUrl),
       })
     } catch {

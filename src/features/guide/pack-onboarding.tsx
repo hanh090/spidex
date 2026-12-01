@@ -194,9 +194,9 @@ function Hero({ plates, totalSpecies, packCount }: {
           background: 'var(--panel)',
         }}
       >
-        {plates.map((p) => (
+        {plates.map((p, i) => (
           <img
-            key={p.url}
+            key={`${p.sciName}-${i}`}
             src={p.url}
             alt=""
             loading="eager"
