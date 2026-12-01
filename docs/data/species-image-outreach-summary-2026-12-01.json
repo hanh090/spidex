@@ -1,0 +1,65 @@
+{
+  "cornellBirdPotential": {
+    "nonHybridRows": 37,
+    "nonHybridUniqueNames": 35
+  },
+  "date": "2026-12-01",
+  "directObservers": {
+    "dilophobia": {
+      "rows": 19,
+      "species": 13
+    },
+    "fourObserverUnion": {
+      "rows": 47,
+      "rowsByPack": {
+        "butterfly-th": 21,
+        "butterfly-vn": 26
+      },
+      "species": 34
+    },
+    "lesday": {
+      "rows": 24,
+      "species": 16
+    },
+    "lesdayPlusSlLiewUnion": {
+      "rows": 38,
+      "species": 27
+    },
+    "sl_liew": {
+      "rows": 20,
+      "species": 15
+    },
+    "the_mahadev": {
+      "rows": 17,
+      "species": 13
+    }
+  },
+  "imageAdditionsCommitted": 0,
+  "mcz": {
+    "rows": 18,
+    "uniqueNames": 17
+  },
+  "naturalis": {
+    "exactHitNames": 16,
+    "reason": "visual spot-checks found labels/trays/poor preparations; bird skins editorially uncertain",
+    "safeAdditions": 0
+  },
+  "outreachSent": 0,
+  "placeholderRows": 395,
+  "provisionalSynonymRows": 20,
+  "thaiButterflies": {
+    "rows": 27,
+    "uniqueNames": 21
+  },
+  "uniqueNames": 362,
+  "yutaka": {
+    "accountRows": 193,
+    "accountUniqueNames": 167,
+    "photoRows": 122,
+    "photoRowsByPack": {
+      "butterfly-th": 26,
+      "butterfly-vn": 96
+    },
+    "photoUniqueNames": 104
+  }
+}

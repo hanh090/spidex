@@ -1,0 +1,2400 @@
+{
+  "method": "family index account links matched by exact binomial/trinomial to unresolved butterfly pack names; one best account page fetched per target; no images downloaded",
+  "results": [
+    {
+      "accountUpdated": "2025.03.31",
+      "accountUrl": "https://yutaka.it-n.jp/ama/50133001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/mor.html",
+      "listedName": "Aemona gialaica",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 4,
+      "sciName": "Aemona gialaica",
+      "title": "Aemona gialaica"
+    },
+    {
+      "accountUpdated": "2025.03.31",
+      "accountUrl": "https://yutaka.it-n.jp/ama/50140001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/mor.html",
+      "listedName": "Aemona implicata",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Aemona implicata",
+      "title": "Aemona implicata"
+    },
+    {
+      "accountUpdated": "2025.03.31",
+      "accountUrl": "https://yutaka.it-n.jp/ama/50150001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/mor.html",
+      "listedName": "Aemona kontumei",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 4,
+      "sciName": "Aemona kontumei",
+      "title": "Aemona kontumei"
+    },
+    {
+      "accountUpdated": "2025.03.31",
+      "accountUrl": "https://yutaka.it-n.jp/ama/50170001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/mor.html",
+      "listedName": "Aemona simulatrix",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 8,
+      "sciName": "Aemona simulatrix",
+      "title": "Aemona simulatrix"
+    },
+    {
+      "accountUpdated": "2023.07.31",
+      "accountUrl": "https://yutaka.it-n.jp/hes/91113001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Aeromachus cognatus",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Aeromachus cognatus",
+      "title": "Aeromachus cognatus"
+    },
+    {
+      "accountUpdated": "2026.02.28",
+      "accountUrl": "https://yutaka.it-n.jp/lyc2/80410001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/mil.html",
+      "listedName": "Allotinus corbeti",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Allotinus corbeti",
+      "title": "Allotinus corbeti"
+    },
+    {
+      "accountUpdated": "2025.02.28",
+      "accountUrl": "https://yutaka.it-n.jp/lyc2/80440001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/mil.html",
+      "listedName": "Allotinus davidis",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "A.Giudici"
+      ],
+      "photoImageCount": 1,
+      "sciName": "Allotinus davidis",
+      "title": "Allotinus davidis"
+    },
+    {
+      "accountUpdated": "2023.09.30",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4f/82130001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Arhopala evansi",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 8,
+      "sciName": "Arhopala evansi",
+      "title": "Arhopala evansi"
+    },
+    {
+      "accountUpdated": "2024.06.30",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4f/82270001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Arhopala paralea",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "A.Giudici",
+        "S.Sophonviwatkul"
+      ],
+      "photoImageCount": 14,
+      "sciName": "Arhopala paralea",
+      "title": "Arhopala paralea"
+    },
+    {
+      "accountUpdated": "2019.01.31",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4f/82170010.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Arhopala sublustris ridleyi",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Yano"
+      ],
+      "photoImageCount": 12,
+      "sciName": "Arhopala sublustris",
+      "title": "Arhopala sublustris ridleyi"
+    },
+    {
+      "accountUpdated": "2023.06.30",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4f/81710010.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Arhopala varro selama",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 3,
+      "sciName": "Arhopala varro",
+      "title": "Arhopala varro selama"
+    },
+    {
+      "accountUpdated": "2024.06.30",
+      "accountUrl": "https://yutaka.it-n.jp/lim1/720640010.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lim.html",
+      "listedName": "Athyma assa gynea",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "A.Giudici",
+        "S.Atdhabhan"
+      ],
+      "photoImageCount": 0,
+      "sciName": "Athyma assa",
+      "title": "Athyma assa gynea"
+    },
+    {
+      "accountUpdated": "2026.06.30",
+      "accountUrl": "https://yutaka.it-n.jp/pap/10170001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/pap.html",
+      "listedName": "Byasa laos",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "A.M.Cotton",
+        "K.Phongpiyamit"
+      ],
+      "photoImageCount": 11,
+      "sciName": "Byasa laos",
+      "title": "Byasa laos"
+    },
+    {
+      "accountUpdated": "2024.10.31",
+      "accountUrl": "https://yutaka.it-n.jp/cali/6b030001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/cal.html",
+      "listedName": "Calinaga funeralis funeralis",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Calinaga funeralis",
+      "title": "Calinaga funeralis funeralis"
+    },
+    {
+      "accountUpdated": "2025.01.31",
+      "accountUrl": "https://yutaka.it-n.jp/hes/93310001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Caltoris tenuis",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 11,
+      "sciName": "Caltoris tenuis",
+      "title": "Caltoris tenuis"
+    },
+    {
+      "accountUpdated": "2024.06.30",
+      "accountUrl": "https://yutaka.it-n.jp/hes/90353001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Capila lineata lineata",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Capila lineata",
+      "title": "Capila lineata lineata"
+    },
+    {
+      "accountUpdated": "2023.05.31",
+      "accountUrl": "https://yutaka.it-n.jp/hes/90425201.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Celaenorrhinus incestus",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Celaenorrhinus incestus",
+      "title": "Celaenorrhinus incestus"
+    },
+    {
+      "accountUpdated": "2023.05.31",
+      "accountUrl": "https://yutaka.it-n.jp/hes/90425101.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Celaenorrhinus inexpectus",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Celaenorrhinus inexpectus",
+      "title": "Celaenorrhinus inexspectus"
+    },
+    {
+      "accountUpdated": "2023.05.31",
+      "accountUrl": "https://yutaka.it-n.jp/hes/90426101.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Celaenorrhinus kuznetsovi",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Celaenorrhinus kuznetsovi",
+      "title": "Celaenorrhinus kuznetsovi"
+    },
+    {
+      "accountUpdated": "2023.05.31",
+      "accountUrl": "https://yutaka.it-n.jp/hes/90426001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Celaenorrhinus oscula",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Celaenorrhinus oscula",
+      "title": "Celaenorrhinus oscula"
+    },
+    {
+      "accountUpdated": "2023.05.31",
+      "accountUrl": "https://yutaka.it-n.jp/hes/90425501.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Celaenorrhinus phuongi",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Celaenorrhinus phuongi",
+      "title": "Celaenorrhinus phuongi"
+    },
+    {
+      "accountUpdated": "2023.06.30",
+      "accountUrl": "https://yutaka.it-n.jp/hes/90461001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Celaenorrhinus victor",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 4,
+      "sciName": "Celaenorrhinus victor",
+      "title": "Celaenorrhinus victor"
+    },
+    {
+      "accountUpdated": "2026.05.31",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4/80863010.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Celastrina hersilia sudjaii",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "H.Onodera"
+      ],
+      "photoImageCount": 12,
+      "sciName": "Celastrina hersilia",
+      "title": "Celastrina hersilia sudjaii"
+    },
+    {
+      "accountUpdated": "2026.06.30",
+      "accountUrl": "https://yutaka.it-n.jp/apa/750100001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/apa.html",
+      "listedName": "Chitoria cooperi",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "H.Onodera",
+        "K.Phongpiyamit",
+        "K.Saito"
+      ],
+      "photoImageCount": 0,
+      "sciName": "Chitoria cooperi",
+      "title": "Chitoria cooperi"
+    },
+    {
+      "accountUpdated": "2026.06.30",
+      "accountUrl": "https://yutaka.it-n.jp/apa/750080001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/apa.html",
+      "listedName": "Chitoria naga",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "H.Onodera",
+        "K.Phongpiyamit",
+        "K.Saito"
+      ],
+      "photoImageCount": 0,
+      "sciName": "Chitoria naga",
+      "title": "Chitoria naga"
+    },
+    {
+      "accountUpdated": "2023.04.30",
+      "accountUrl": "https://yutaka.it-n.jp/hes/90300010.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Choaspes stigmatus stigmatus",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "A.Giudici",
+        "K.Saito"
+      ],
+      "photoImageCount": 7,
+      "sciName": "Choaspes stigmatus",
+      "title": "Choaspes stigmatus stigmatus"
+    },
+    {
+      "accountUpdated": "2022.03.31",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4e/z073010.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Chrysozephyrus disparatus inthanonius",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 2,
+      "sciName": "Chrysozephyrus disparatus",
+      "title": "Chrysozephyrus disparatus inthanonius"
+    },
+    {
+      "accountUpdated": "2022.02.28",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4e/z043001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Chrysozephyrus dumoides",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 4,
+      "sciName": "Chrysozephyrus dumoides",
+      "title": "Chrysozephyrus dumoides"
+    },
+    {
+      "accountUpdated": "2022.02.28",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4e/z057001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Chrysozephyrus haradai",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Chrysozephyrus haradai",
+      "title": "Chrysozephyrus haradai"
+    },
+    {
+      "accountUpdated": "2022.02.28",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4e/z047020.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Chrysozephyrus intermedius tamamitsui",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 2,
+      "sciName": "Chrysozephyrus intermedius",
+      "title": "Chrysozephyrus intermedia tamamitsui"
+    },
+    {
+      "accountUpdated": "2022.02.28",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4e/z055010.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Chrysozephyrus inthanonensis miyashitai",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 2,
+      "sciName": "Chrysozephyrus inthanonensis",
+      "title": "Chrysozephyrus inthanonensis miyashitai"
+    },
+    {
+      "accountUpdated": "2022.03.31",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4e/z065020.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Chrysozephyrus nigroapicalis katsurai",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Chrysozephyrus nigroapicalis",
+      "title": "Chrysozephyrus nigroapicalis katsurai"
+    },
+    {
+      "accountUpdated": "2022.03.31",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4e/z071010.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Chrysozephyrus tienmushanus",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 4,
+      "sciName": "Chrysozephyrus tienmushanus",
+      "title": "Chrysozephyrus tienmushanus subsp. incertae sedis"
+    },
+    {
+      "accountUpdated": "2022.03.31",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4e/z061020.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Chrysozephyrus vittatus akikoae",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 2,
+      "sciName": "Chrysozephyrus vittatus",
+      "title": "Chrysozephyrus vittata akikoae"
+    },
+    {
+      "accountUpdated": "2024.05.31",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4e/z045001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Chrysozephyrus wakaharai",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 6,
+      "sciName": "Chrysozephyrus wakaharai",
+      "title": "Chrysozephyrus wakaharai"
+    },
+    {
+      "accountUpdated": "2024.08.31",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4c/8c021001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/mil.html",
+      "listedName": "Cigaritis gigas",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 8,
+      "sciName": "Cigaritis gigas",
+      "title": "Cigaritis gigas"
+    },
+    {
+      "accountUpdated": "2026.05.31",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4c/8c005001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/mil.html",
+      "listedName": "Cigaritis learmondi",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 8,
+      "sciName": "Cigaritis learmondi",
+      "title": "Cigaritis learmondi"
+    },
+    {
+      "accountUpdated": "2024.08.31",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4c/8c025001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/mil.html",
+      "listedName": "Cigaritis leechi leechi",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 6,
+      "sciName": "Cigaritis leechi",
+      "title": "Cigaritis leechi leechi"
+    },
+    {
+      "accountUpdated": "2024.08.31",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4c/8c015001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/mil.html",
+      "listedName": "Cigaritis masaeae",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "A.Giudici"
+      ],
+      "photoImageCount": 12,
+      "sciName": "Cigaritis masaeae",
+      "title": "Cigaritis masaeae"
+    },
+    {
+      "accountUpdated": "2024.08.31",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4c/8c023001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/mil.html",
+      "listedName": "Cigaritis miyamotoi",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 10,
+      "sciName": "Cigaritis miyamotoi",
+      "title": "Cigaritis miyamotoi"
+    },
+    {
+      "accountUpdated": "2024.08.31",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4c/8c029010.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/mil.html",
+      "listedName": "Cigaritis vixinga davidsoni",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "M.Hayashi",
+        "M.Hayashi & T.Aoyama",
+        "S.Sophonviwatkul"
+      ],
+      "photoImageCount": 16,
+      "sciName": "Cigaritis vixinga",
+      "title": "Cigaritis vixinga davidsoni"
+    },
+    {
+      "accountUpdated": "2021.11.30",
+      "accountUrl": "https://yutaka.it-n.jp/hel/710210001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hel.html",
+      "listedName": "Cirrochroa kishii",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 0,
+      "sciName": "Cirrochroa kishii",
+      "title": "Cirrochroa kishii"
+    },
+    {
+      "accountUpdated": "2023.06.30",
+      "accountUrl": "https://yutaka.it-n.jp/hes/90703001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Coladenia koiwayai",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 2,
+      "sciName": "Coladenia koiwayai",
+      "title": "Coladenia koiwayai"
+    },
+    {
+      "accountUpdated": "2022.01.31",
+      "accountUrl": "https://yutaka.it-n.jp/hes/90661001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Coladenia tanya",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 12,
+      "sciName": "Coladenia tanya",
+      "title": "Coladenia tanya"
+    },
+    {
+      "accountUpdated": "2024.08.31",
+      "accountUrl": "https://yutaka.it-n.jp/lyc3/84040001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/cur.html",
+      "listedName": "Curetis tonkina",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 6,
+      "sciName": "Curetis tonkina",
+      "title": "Curetis tonkina"
+    },
+    {
+      "accountUpdated": "2026.09.30",
+      "accountUrl": "https://yutaka.it-n.jp/lim2/721070010.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lim.html",
+      "listedName": "Cynitia cocytina puseda",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "A.Giudici"
+      ],
+      "photoImageCount": 0,
+      "sciName": "Cynitia cocytina",
+      "title": "Cynitia cocytina puseda"
+    },
+    {
+      "accountUpdated": "2024.05.31",
+      "accountUrl": "https://yutaka.it-n.jp/lim2/721030001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lim.html",
+      "listedName": "Cynitia cocytus cocytus",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Yano",
+        "S.Sophonviwatkul",
+        "T.Aoyama",
+        "T.Aoyama and K.Yano"
+      ],
+      "photoImageCount": 0,
+      "sciName": "Cynitia cocytus",
+      "title": "Cynitia cocytus cocytus"
+    },
+    {
+      "accountUpdated": "2023.08.31",
+      "accountUrl": "https://yutaka.it-n.jp/lim2/721000030.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lim.html",
+      "listedName": "Cynitia lepidea flaminia",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 0,
+      "sciName": "Cynitia lepidea",
+      "title": "Cynitia lepidea flaminia"
+    },
+    {
+      "accountUpdated": "2021.06.30",
+      "accountUrl": "https://yutaka.it-n.jp/lim2/721060001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lim.html",
+      "listedName": "Cynitia shigehoi",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 0,
+      "sciName": "Cynitia shigehoi",
+      "title": "Cynitia shigehoi"
+    },
+    {
+      "accountUpdated": "2026.10.31",
+      "accountUrl": "https://yutaka.it-n.jp/lim2/721040001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lim.html",
+      "listedName": "Cynitia stellata",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 0,
+      "sciName": "Cynitia stellata",
+      "title": "Cynitia stellata"
+    },
+    {
+      "accountUpdated": "2023.01.31",
+      "accountUrl": "https://yutaka.it-n.jp/lim2/720970001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lim.html",
+      "listedName": "Cynitia whiteheadi whiteheadi",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Cynitia whiteheadi",
+      "title": "Cynitia whiteheadi whiteheadi"
+    },
+    {
+      "accountUpdated": "2022.08.31",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4h/8h011010.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Dacalana burmana satawani",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 9,
+      "sciName": "Dacalana burmana",
+      "title": "Dacalana burmana satawani"
+    },
+    {
+      "accountUpdated": "2022.08.31",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4h/8h005001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Dacalana inorthodoxa",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 6,
+      "sciName": "Dacalana inorthodoxa",
+      "title": "Dacalana inorthodoxa"
+    },
+    {
+      "accountUpdated": "2023.06.30",
+      "accountUrl": "https://yutaka.it-n.jp/hes/90603001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Darpa inopinata",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Darpa inopinata",
+      "title": "Darpa inopinata"
+    },
+    {
+      "accountUpdated": "2023.03.31",
+      "accountUrl": "https://yutaka.it-n.jp/pie/20150010.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/pie.html",
+      "listedName": "Delias vietnamensis pequini",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Delias vietnamensis",
+      "title": "Delias vietnamensis vietnamensis pequini"
+    },
+    {
+      "accountUpdated": "2021.07.31",
+      "accountUrl": "https://yutaka.it-n.jp/lyc1/80173001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/por.html",
+      "listedName": "Deramas cham",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 4,
+      "sciName": "Deramas cham",
+      "title": "Deramas cham"
+    },
+    {
+      "accountUpdated": "2023.06.30",
+      "accountUrl": "https://yutaka.it-n.jp/ama/50520001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/mor.html",
+      "listedName": "Discophora aestheta",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 2,
+      "sciName": "Discophora aestheta",
+      "title": "Discophora aestheta"
+    },
+    {
+      "accountUpdated": "2026.03.31",
+      "accountUrl": "https://yutaka.it-n.jp/rio/8a100001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/rio.html",
+      "listedName": "Dodona katerina",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 16,
+      "sciName": "Dodona katerina",
+      "title": "Dodona katerina"
+    },
+    {
+      "accountUpdated": "2026.10.31",
+      "accountUrl": "https://yutaka.it-n.jp/rio/8a060001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/rio.html",
+      "listedName": "Dodona speciosa",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 6,
+      "sciName": "Dodona speciosa",
+      "title": "Dodona speciosa"
+    },
+    {
+      "accountUpdated": "2022.07.31",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4g/83140001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Drupadia johorensis",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "S.Atdhabhan"
+      ],
+      "photoImageCount": 8,
+      "sciName": "Drupadia johorensis",
+      "title": "Drupadia johorensis"
+    },
+    {
+      "accountUpdated": "2025.02.28",
+      "accountUrl": "https://yutaka.it-n.jp/sat/40061001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/sat.html",
+      "listedName": "Elymnias miyagawai",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 4,
+      "sciName": "Elymnias miyagawai",
+      "title": "Elymnias miyagawai"
+    },
+    {
+      "accountUpdated": "2025.02.28",
+      "accountUrl": "https://yutaka.it-n.jp/sat/40125001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/sat.html",
+      "listedName": "Elymnias saola",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "S.Sophonviwatkul"
+      ],
+      "photoImageCount": 7,
+      "sciName": "Elymnias saola",
+      "title": "Elymnias saola"
+    },
+    {
+      "accountUpdated": "2021.12.31",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4e/z015010.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Euaspa forsteri ueharai",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 2,
+      "sciName": "Euaspa forsteri",
+      "title": "Euaspa forsteri ueharai"
+    },
+    {
+      "accountUpdated": "2021.12.31",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4e/z019001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Euaspa hishikawai hishikawai",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 4,
+      "sciName": "Euaspa hishikawai",
+      "title": "Euaspa hishikawai hishikawai"
+    },
+    {
+      "accountUpdated": "2021.12.31",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4e/z021001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Euaspa koizumii",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 2,
+      "sciName": "Euaspa koizumii",
+      "title": "Euaspa koizumii"
+    },
+    {
+      "accountUpdated": "2026.09.30",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4e/z023001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Euaspa nishimurai",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 4,
+      "sciName": "Euaspa nishimurai",
+      "title": "Euaspa nishimurai"
+    },
+    {
+      "accountUpdated": "2025.12.31",
+      "accountUrl": "https://yutaka.it-n.jp/apa/750210001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/apa.html",
+      "listedName": "Eulaceura manipuriensis",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 0,
+      "sciName": "Eulaceura manipuriensis",
+      "title": "Eulaceura manipuriensis"
+    },
+    {
+      "accountUpdated": "2024.09.30",
+      "accountUrl": "https://yutaka.it-n.jp/pie/21340010.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/pie.html",
+      "listedName": "Eurema novapallida phukiwoana",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 24,
+      "sciName": "Eurema novapallida",
+      "title": "Eurema novapallida phukiwoana"
+    },
+    {
+      "accountUpdated": "2023.04.30",
+      "accountUrl": "https://yutaka.it-n.jp/lim2/721800001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lim.html",
+      "listedName": "Euthalia byakko",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 0,
+      "sciName": "Euthalia byakko",
+      "title": "Euthalia byakko"
+    },
+    {
+      "accountUpdated": "2024.10.31",
+      "accountUrl": "https://yutaka.it-n.jp/lim2/721700010.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lim.html",
+      "listedName": "Euthalia confucius sadona",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 0,
+      "sciName": "Euthalia confucius",
+      "title": "Euthalia confucius sadona"
+    },
+    {
+      "accountUpdated": "2026.10.31",
+      "accountUrl": "https://yutaka.it-n.jp/lim2/721820001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lim.html",
+      "listedName": "Euthalia hoa",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 0,
+      "sciName": "Euthalia hoa",
+      "title": "Euthalia hoa"
+    },
+    {
+      "accountUpdated": "2021.12.31",
+      "accountUrl": "https://yutaka.it-n.jp/lim2/721590010.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lim.html",
+      "listedName": "Euthalia narayana dongvanensis",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 0,
+      "sciName": "Euthalia narayana",
+      "title": "Euthalia narayana dongvanensis"
+    },
+    {
+      "accountUpdated": "2021.11.30",
+      "accountUrl": "https://yutaka.it-n.jp/lim2/721430010.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lim.html",
+      "listedName": "Euthalia omeia xamneuana",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 0,
+      "sciName": "Euthalia omeia",
+      "title": "Euthalia omeia xamneuana"
+    },
+    {
+      "accountUpdated": "2021.08.31",
+      "accountUrl": "https://yutaka.it-n.jp/lim2/721220010.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lim.html",
+      "listedName": "Euthalia saitaphernes tamamitsui",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 0,
+      "sciName": "Euthalia saitaphernes",
+      "title": "Euthalia saitaphernes tamamitsui"
+    },
+    {
+      "accountUpdated": "2022.01.31",
+      "accountUrl": "https://yutaka.it-n.jp/lim2/721920001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lim.html",
+      "listedName": "Euthalia shinkaii",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 0,
+      "sciName": "Euthalia shinkaii",
+      "title": "Euthalia shinkaii"
+    },
+    {
+      "accountUpdated": "2026.10.31",
+      "accountUrl": "https://yutaka.it-n.jp/lim2/721940001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lim.html",
+      "listedName": "Euthalia strephonida",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 0,
+      "sciName": "Euthalia strephonida",
+      "title": "Euthalia strephonida"
+    },
+    {
+      "accountUpdated": "2021.12.31",
+      "accountUrl": "https://yutaka.it-n.jp/lim2/721650001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lim.html",
+      "listedName": "Euthalia suprema",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Euthalia suprema",
+      "title": "Euthalia suprema"
+    },
+    {
+      "accountUpdated": "2023.06.30",
+      "accountUrl": "https://yutaka.it-n.jp/hes/90815010.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Gerosis tristis gaudialis",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Gerosis tristis",
+      "title": "Gerosis tristis gaudialis"
+    },
+    {
+      "accountUpdated": "2023.07.31",
+      "accountUrl": "https://yutaka.it-n.jp/hes/91370001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Halpe aurifera",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Halpe aurifera",
+      "title": "Halpe aurifera"
+    },
+    {
+      "accountUpdated": "2025.12.31",
+      "accountUrl": "https://yutaka.it-n.jp/hes/91360001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Halpe flava",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "H.Onodera"
+      ],
+      "photoImageCount": 16,
+      "sciName": "Halpe flava",
+      "title": "Halpe flava"
+    },
+    {
+      "accountUpdated": "2026.09.30",
+      "accountUrl": "https://yutaka.it-n.jp/hes/91281001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Halpe frontieri",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Halpe frontieri",
+      "title": "Halpe frontieri"
+    },
+    {
+      "accountUpdated": "2025.01.31",
+      "accountUrl": "https://yutaka.it-n.jp/hes/91340001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Halpe handa",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 24,
+      "sciName": "Halpe handa",
+      "title": "Halpe handa"
+    },
+    {
+      "accountUpdated": "2025.01.31",
+      "accountUrl": "https://yutaka.it-n.jp/hes/91390001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Halpe kusala",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "H.Onodera"
+      ],
+      "photoImageCount": 2,
+      "sciName": "Halpe kusala",
+      "title": "Halpe kusala"
+    },
+    {
+      "accountUpdated": "2026.11.30",
+      "accountUrl": "https://yutaka.it-n.jp/hes/91345001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Halpe nephele",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "H.Onodera"
+      ],
+      "photoImageCount": 2,
+      "sciName": "Halpe nephele",
+      "title": "Halpe nephele"
+    },
+    {
+      "accountUpdated": "2025.12.31",
+      "accountUrl": "https://yutaka.it-n.jp/hes/91410001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Halpe wantona",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "H.Onodera"
+      ],
+      "photoImageCount": 20,
+      "sciName": "Halpe wantona",
+      "title": "Halpe wantona"
+    },
+    {
+      "accountUpdated": "2026.03.31",
+      "accountUrl": "https://yutaka.it-n.jp/hes/90160010.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Hasora proxissima siamica",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "H.Onodera",
+        "K.Saito",
+        "T.Aoyama"
+      ],
+      "photoImageCount": 12,
+      "sciName": "Hasora proxissima",
+      "title": "Hasora proxissima siamica"
+    },
+    {
+      "accountUpdated": "2024.03.31",
+      "accountUrl": "https://yutaka.it-n.jp/hes/90200001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Hasora zoma",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Hasora zoma",
+      "title": "Hasora zoma"
+    },
+    {
+      "accountUpdated": "2022.01.31",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4e/z033001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Hayashikeia ueharai",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Hayashikeia ueharai",
+      "title": "Hayashikeia ueharai"
+    },
+    {
+      "accountUpdated": "2025.12.31",
+      "accountUrl": "https://yutaka.it-n.jp/apa/750195001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/apa.html",
+      "listedName": "Helcyra miyamotoi",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Helcyra miyamotoi",
+      "title": "Helcyra miyamotoi"
+    },
+    {
+      "accountUpdated": "2024.06.30",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4g/83173020.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Horaga chalcedonyx malaya",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "L.Day"
+      ],
+      "photoImageCount": 5,
+      "sciName": "Horaga chalcedonyx",
+      "title": "Horaga chalcedonyx malaya"
+    },
+    {
+      "accountUpdated": "2022.07.31",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4g/83185001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Horaga takanamii",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 4,
+      "sciName": "Horaga takanamii",
+      "title": "Horaga takanamii"
+    },
+    {
+      "accountUpdated": "2022.01.31",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4e/z027001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Howarthia hishikawai",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Howarthia hishikawai",
+      "title": "Howarthia hishikawai"
+    },
+    {
+      "accountUpdated": "2022.01.31",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4e/z029001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Howarthia kimurai",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 2,
+      "sciName": "Howarthia kimurai",
+      "title": "Howarthia kimurai"
+    },
+    {
+      "accountUpdated": "2025.07.31",
+      "accountUrl": "https://yutaka.it-n.jp/hes/91490001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Idmon distanti",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 8,
+      "sciName": "Idmon distanti",
+      "title": "Idmon distanti"
+    },
+    {
+      "accountUpdated": "2022.04.30",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4e/z085001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Inomataozephyrus assamicus",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 2,
+      "sciName": "Inomataozephyrus assamicus",
+      "title": "Inomataozephyrus assamicus"
+    },
+    {
+      "accountUpdated": "2023.08.31",
+      "accountUrl": "https://yutaka.it-n.jp/hes/91990001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Isma bononia bononia",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 10,
+      "sciName": "Isma bononia",
+      "title": "Isma bononia bononia"
+    },
+    {
+      "accountUpdated": "2017.12.31",
+      "accountUrl": "https://yutaka.it-n.jp/hes/91980001.html",
+      "error": "HTTP Error 404: Not Found",
+      "fetchStatus": "error",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Isma bononoides",
+      "sciName": "Isma bononoides"
+    },
+    {
+      "accountUpdated": "2023.08.31",
+      "accountUrl": "https://yutaka.it-n.jp/hes/91960001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Isma damocles",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "S.Atdhabhan"
+      ],
+      "photoImageCount": 9,
+      "sciName": "Isma damocles",
+      "title": "Isma damocles"
+    },
+    {
+      "accountUpdated": "2023.08.31",
+      "accountUrl": "https://yutaka.it-n.jp/hes/91970010.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Isma guttulifera kuala",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 8,
+      "sciName": "Isma guttulifera",
+      "title": "Isma guttulifera kuala"
+    },
+    {
+      "accountUpdated": "2023.08.31",
+      "accountUrl": "https://yutaka.it-n.jp/hes/91920010.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Isma umbrosa minuscla",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "H.Onodera",
+        "K.Saito"
+      ],
+      "photoImageCount": 12,
+      "sciName": "Isma umbrosa",
+      "title": "Isma umbrosa minuscla"
+    },
+    {
+      "accountUpdated": "2024.06.30",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4/81175010.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Jamides ferrari evansi",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "A.Giudici",
+        "S.Atdhabhan"
+      ],
+      "photoImageCount": 10,
+      "sciName": "Jamides ferrari",
+      "title": "Jamides ferrari evansi"
+    },
+    {
+      "accountUpdated": "2026.01.31",
+      "accountUrl": "https://yutaka.it-n.jp/nym/760360001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/nym.html",
+      "listedName": "Kallima knyvettii",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "A.Giudici",
+        "H.Onodera"
+      ],
+      "photoImageCount": 0,
+      "sciName": "Kallima knyvettii",
+      "title": "Kallima knyvettii"
+    },
+    {
+      "accountUpdated": "2022.04.30",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4e/z089001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Kawazoeozephyrus jiroi",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 8,
+      "sciName": "Kawazoeozephyrus jiroi",
+      "title": "Kawazoeozephyrus jiroi"
+    },
+    {
+      "accountUpdated": "2022.04.30",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4e/z087020.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Kawazoeozephyrus mushaellus",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Kawazoeozephyrus mushaellus",
+      "title": "Kawazoeozephyrus mushaellus subsp. incertae sedis"
+    },
+    {
+      "accountUpdated": "2025.02.28",
+      "accountUrl": "https://yutaka.it-n.jp/sat/40397001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/sat.html",
+      "listedName": "Lethe camilla",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Lethe camilla",
+      "title": "Lethe camilla"
+    },
+    {
+      "accountUpdated": "2022.03.31",
+      "accountUrl": "https://yutaka.it-n.jp/sat/40383001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/sat.html",
+      "listedName": "Lethe huongii",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Lethe huongii",
+      "title": "Lethe huongii"
+    },
+    {
+      "accountUpdated": "2023.07.31",
+      "accountUrl": "https://yutaka.it-n.jp/sat/40320001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/sat.html",
+      "listedName": "Lethe kondoi",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "H.Onodera"
+      ],
+      "photoImageCount": 4,
+      "sciName": "Lethe kondoi",
+      "title": "Lethe kondoi"
+    },
+    {
+      "accountUpdated": "2022.03.31",
+      "accountUrl": "https://yutaka.it-n.jp/sat/40365001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/sat.html",
+      "listedName": "Lethe konkakini",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Lethe konkakini",
+      "title": "Lethe konkakini"
+    },
+    {
+      "accountUpdated": "2025.02.28",
+      "accountUrl": "https://yutaka.it-n.jp/sat/40390001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/sat.html",
+      "listedName": "Lethe philemon",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Lethe philemon",
+      "title": "Lethe philemon"
+    },
+    {
+      "accountUpdated": "2025.03.31",
+      "accountUrl": "https://yutaka.it-n.jp/sat/40393001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/sat.html",
+      "listedName": "Lethe philesanoides",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Lethe philesanoides",
+      "title": "Lethe philesanoides"
+    },
+    {
+      "accountUpdated": "2025.02.28",
+      "accountUrl": "https://yutaka.it-n.jp/sat/40410001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/sat.html",
+      "listedName": "Lethe umedai umedai",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Lethe umedai",
+      "title": "Lethe umedai umedai"
+    },
+    {
+      "accountUpdated": "2023.06.30",
+      "accountUrl": "https://yutaka.it-n.jp/lim1/720730001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lim.html",
+      "listedName": "Limenitis sulpitia sulpitia",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 0,
+      "sciName": "Limenitis sulpitia sulpitia",
+      "title": "Limenitis sulpitia sulpitia"
+    },
+    {
+      "accountUpdated": "2024.08.31",
+      "accountUrl": "https://yutaka.it-n.jp/lyc2/80240010.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/mil.html",
+      "listedName": "Miletus nymphis fictus",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 4,
+      "sciName": "Miletus nymphis fictus",
+      "title": "Miletus nymphis fictus"
+    },
+    {
+      "accountUpdated": "2022.07.31",
+      "accountUrl": "https://yutaka.it-n.jp/sat/40850010.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/sat.html",
+      "listedName": "Mycalesis annamitica mausonia",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Mycalesis annamitica",
+      "title": "Mycalesis annamitica mausonia"
+    },
+    {
+      "accountUpdated": "2025.03.31",
+      "accountUrl": "https://yutaka.it-n.jp/sat/40713001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/sat.html",
+      "listedName": "Mycalesis distanti",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 21,
+      "sciName": "Mycalesis distanti",
+      "title": "Mycalesis distanti"
+    },
+    {
+      "accountUpdated": "2026.01.31",
+      "accountUrl": "https://yutaka.it-n.jp/sat/40830001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/sat.html",
+      "listedName": "Mycalesis inayoshii",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "H.Onodera"
+      ],
+      "photoImageCount": 10,
+      "sciName": "Mycalesis inayoshii",
+      "title": "Mycalesis inayoshii"
+    },
+    {
+      "accountUpdated": "2025.03.31",
+      "accountUrl": "https://yutaka.it-n.jp/sat/40735001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/sat.html",
+      "listedName": "Mycalesis inopia",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Mycalesis inopia",
+      "title": "Mycalesis inopia"
+    },
+    {
+      "accountUpdated": "2025.03.31",
+      "accountUrl": "https://yutaka.it-n.jp/sat/40780010.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/sat.html",
+      "listedName": "Mycalesis siamica",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "H.Onodera"
+      ],
+      "photoImageCount": 2,
+      "sciName": "Mycalesis siamica",
+      "title": "Mycalesis siamica"
+    },
+    {
+      "accountUpdated": "2022.06.30",
+      "accountUrl": "https://yutaka.it-n.jp/sat/40680001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/sat.html",
+      "listedName": "Mycalesis thailandica",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "RIEB"
+      ],
+      "photoImageCount": 8,
+      "sciName": "Mycalesis thailandica",
+      "title": "Mycalesis thailandica"
+    },
+    {
+      "accountUpdated": "2021.05.31",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4/81235001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Nacaduba russelli",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 2,
+      "sciName": "Nacaduba russelli",
+      "title": "Nacaduba russelli"
+    },
+    {
+      "accountUpdated": "2022.04.30",
+      "accountUrl": "https://yutaka.it-n.jp/sat/40445001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/sat.html",
+      "listedName": "Neope oberthueri",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Neope oberthueri",
+      "title": "Neope oberthueri subsp. incertae sedis"
+    },
+    {
+      "accountUpdated": "2026.03.31",
+      "accountUrl": "https://yutaka.it-n.jp/sat/40500001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/sat.html",
+      "listedName": "Neorina neosinica",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 4,
+      "sciName": "Neorina neosinica",
+      "title": "Neorina neosinica"
+    },
+    {
+      "accountUpdated": "2022.05.31",
+      "accountUrl": "https://yutaka.it-n.jp/lim1/720130001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lim.html",
+      "listedName": "Neptis sedata",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Neptis sedata",
+      "title": "Neptis sedata"
+    },
+    {
+      "accountUpdated": "2024.04.30",
+      "accountUrl": "https://yutaka.it-n.jp/lim1/720770001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lim.html",
+      "listedName": "Parasarpa houlberti",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 0,
+      "sciName": "Parasarpa houlberti",
+      "title": "Parasarpa houlberti"
+    },
+    {
+      "accountUpdated": "2025.04.30",
+      "accountUrl": "https://yutaka.it-n.jp/pie/20950001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/pie.html",
+      "listedName": "Pareronia paravatar",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Phongpiyamit"
+      ],
+      "photoImageCount": 10,
+      "sciName": "Pareronia paravatar",
+      "title": "Pareronia paravatar"
+    },
+    {
+      "accountUpdated": "2025.01.31",
+      "accountUrl": "https://yutaka.it-n.jp/hes/91190001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Pedesta serena",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Pedesta serena",
+      "title": "Pedesta serena"
+    },
+    {
+      "accountUpdated": "2023.06.30",
+      "accountUrl": "https://yutaka.it-n.jp/hes/90751001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Pintara capiloides",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 4,
+      "sciName": "Pintara capiloides",
+      "title": "Pintara capiloides"
+    },
+    {
+      "accountUpdated": "2018.07.31",
+      "accountUrl": "https://yutaka.it-n.jp/hes/93160001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Polytremis minuta",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Polytremis minuta",
+      "title": "Polytremis minuta"
+    },
+    {
+      "accountUpdated": "2026.04.30",
+      "accountUrl": "https://yutaka.it-n.jp/lyc1/80080001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/por.html",
+      "listedName": "Poritia karennia",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "A.Giudici"
+      ],
+      "photoImageCount": 9,
+      "sciName": "Poritia karennia",
+      "title": "Poritia karennia"
+    },
+    {
+      "accountUpdated": "2024.12.31",
+      "accountUrl": "https://yutaka.it-n.jp/lyc1/80070030.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/por.html",
+      "listedName": "Poritia manilia",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.saito"
+      ],
+      "photoImageCount": 2,
+      "sciName": "Poritia manilia",
+      "title": "Poritia manilia ssp."
+    },
+    {
+      "accountUpdated": "2025.01.31",
+      "accountUrl": "https://yutaka.it-n.jp/hes/92760001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Potanthus sita",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 4,
+      "sciName": "Potanthus sita",
+      "title": "Potanthus sita"
+    },
+    {
+      "accountUpdated": "2021.12.31",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4e/z025001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Proteuaspa akikoae",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 4,
+      "sciName": "Proteuaspa akikoae",
+      "title": "Proteuaspa akikoae"
+    },
+    {
+      "accountUpdated": "2024.06.30",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4h/8h082001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Purlisa gigantea gigantea",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "A.Giudici",
+        "E.Ikari",
+        "K.Saito"
+      ],
+      "photoImageCount": 6,
+      "sciName": "Purlisa gigantea",
+      "title": "Purlisa gigantea gigantea"
+    },
+    {
+      "accountUpdated": "2023.09.30",
+      "accountUrl": "https://yutaka.it-n.jp/hes/92000001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Pyroneura helena",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "A.Giudici"
+      ],
+      "photoImageCount": 13,
+      "sciName": "Pyroneura helena",
+      "title": "Pyroneura helena"
+    },
+    {
+      "accountUpdated": "2023.09.30",
+      "accountUrl": "https://yutaka.it-n.jp/hes/92010001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Pyroneura natuna",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito",
+        "S.Atdhabhan"
+      ],
+      "photoImageCount": 5,
+      "sciName": "Pyroneura natuna",
+      "title": "Pyroneura natuna"
+    },
+    {
+      "accountUpdated": "2025.01.31",
+      "accountUrl": "https://yutaka.it-n.jp/hes/91860001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Quedara albifascia",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 4,
+      "sciName": "Quedara albifascia",
+      "title": "Quedara albifascia"
+    },
+    {
+      "accountUpdated": "2025.01.31",
+      "accountUrl": "https://yutaka.it-n.jp/hes/92160001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Salanoemia fuscicornis",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 9,
+      "sciName": "Salanoemia fuscicornis",
+      "title": "Salanoemia fuscicornis"
+    },
+    {
+      "accountUpdated": "2024.06.30",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4d/8d021001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Satyrium mackwoodi",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "photo by R.Charoenpon"
+      ],
+      "photoImageCount": 5,
+      "sciName": "Satyrium mackwoodi",
+      "title": "Satyrium mackwoodi"
+    },
+    {
+      "accountUpdated": "2025.11.30",
+      "accountUrl": "https://yutaka.it-n.jp/hes/91691001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Scobura coniata",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 2,
+      "sciName": "Scobura coniata",
+      "title": "Scobura coniata"
+    },
+    {
+      "accountUpdated": "2025.12.31",
+      "accountUrl": "https://yutaka.it-n.jp/hes/91150001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Sebastonyma suthepiana",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "H.Onodera"
+      ],
+      "photoImageCount": 6,
+      "sciName": "Sebastonyma suthepiana",
+      "title": "Sebastonyma suthepiana"
+    },
+    {
+      "accountUpdated": "2021.09.30",
+      "accountUrl": "https://yutaka.it-n.jp/lyc2/80560001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/mil.html",
+      "listedName": "Spalgis baiongus",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Spalgis baiongus",
+      "title": "Spalgis baiongus"
+    },
+    {
+      "accountUpdated": "2026.05.31",
+      "accountUrl": "https://yutaka.it-n.jp/rio/8a140001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/rio.html",
+      "listedName": "Spitosa sobrina",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "A.Giudici",
+        "H.Onodera",
+        "P.Sukkit"
+      ],
+      "photoImageCount": 10,
+      "sciName": "Spitosa sobrina",
+      "title": "Spitosa sobrina"
+    },
+    {
+      "accountUpdated": "2021.12.31",
+      "accountUrl": "https://yutaka.it-n.jp/ama/50260010.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/mor.html",
+      "listedName": "Stichophthalma uemurai gialaii",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Stichophthalma uemurai",
+      "title": "Stichophthalma uemurai gialaii"
+    },
+    {
+      "accountUpdated": "2023.10.31",
+      "accountUrl": "https://yutaka.it-n.jp/hes/91703001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Suada albolineata",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 4,
+      "sciName": "Suada albolineata",
+      "title": "Suada albolineata"
+    },
+    {
+      "accountUpdated": "2023.06.30",
+      "accountUrl": "https://yutaka.it-n.jp/hes/90841001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Tagiades hybridus",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 2,
+      "sciName": "Tagiades hybridus",
+      "title": "Tagiades hybridus"
+    },
+    {
+      "accountUpdated": "2026.06.30",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4/80520010.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Tarucus waterstradti dharta",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "D.Sargeant"
+      ],
+      "photoImageCount": 20,
+      "sciName": "Tarucus waterstradti dharta",
+      "title": "Tarucus waterstradti dharta"
+    },
+    {
+      "accountUpdated": "2022.01.31",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4e/z037010.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Teratozephyrus nuwai",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 4,
+      "sciName": "Teratozephyrus nuwai",
+      "title": "Teratozephyrus nuwai subsp. incertae sedis"
+    },
+    {
+      "accountUpdated": "2023.08.31",
+      "accountUrl": "https://yutaka.it-n.jp/hes/91221010.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Thoressa monastyrskyi annamita",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 6,
+      "sciName": "Thoressa monastyrskyi",
+      "title": "Thoressa monastyrskyi annamita"
+    },
+    {
+      "accountUpdated": "2025.01.31",
+      "accountUrl": "https://yutaka.it-n.jp/hes/92450001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Unkana flava",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 4,
+      "sciName": "Unkana flava",
+      "title": "Unkana flava"
+    },
+    {
+      "accountUpdated": "2026.10.31",
+      "accountUrl": "https://yutaka.it-n.jp/lyc4g/83020001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/lyc.html",
+      "listedName": "Yasoda androconifera",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Yano",
+        "M.Hayashi",
+        "T.Aoyama"
+      ],
+      "photoImageCount": 16,
+      "sciName": "Yasoda androconifera",
+      "title": "Yasoda androconifera"
+    },
+    {
+      "accountUpdated": "2025.05.31",
+      "accountUrl": "https://yutaka.it-n.jp/sat/41141501.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/sat.html",
+      "listedName": "Ypthima akbar",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "A.Giudici",
+        "H.Onodera"
+      ],
+      "photoImageCount": 12,
+      "sciName": "Ypthima akbar",
+      "title": "Ypthima akbar"
+    },
+    {
+      "accountUpdated": "2025.07.31",
+      "accountUrl": "https://yutaka.it-n.jp/sat/41163001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/sat.html",
+      "listedName": "Ypthima daclaca",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 2,
+      "sciName": "Ypthima daclaca",
+      "title": "Ypthima daclaca"
+    },
+    {
+      "accountUpdated": "2025.03.31",
+      "accountUrl": "https://yutaka.it-n.jp/sat/41080001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/sat.html",
+      "listedName": "Ypthima evansi evansi",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 10,
+      "sciName": "Ypthima evansi",
+      "title": "Ypthima evansi evansi"
+    },
+    {
+      "accountUpdated": "2022.10.31",
+      "accountUrl": "https://yutaka.it-n.jp/sat/41141001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/sat.html",
+      "listedName": "Ypthima frontierii",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "TME"
+      ],
+      "photoImageCount": 4,
+      "sciName": "Ypthima frontierii",
+      "title": "Ypthima frontierii"
+    },
+    {
+      "accountUpdated": "2025.03.31",
+      "accountUrl": "https://yutaka.it-n.jp/sat/41151001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/sat.html",
+      "listedName": "Ypthima imitans",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 2,
+      "sciName": "Ypthima imitans",
+      "title": "Ypthima imitans"
+    },
+    {
+      "accountUpdated": "2026.03.31",
+      "accountUrl": "https://yutaka.it-n.jp/sat/41063001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/sat.html",
+      "listedName": "Ypthima persimilis",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "H.Onodera"
+      ],
+      "photoImageCount": 14,
+      "sciName": "Ypthima persimilis",
+      "title": "Ypthima persimilis"
+    },
+    {
+      "accountUpdated": "2025.03.31",
+      "accountUrl": "https://yutaka.it-n.jp/sat/41071001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/sat.html",
+      "listedName": "Ypthima pseudosavara",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "TME"
+      ],
+      "photoImageCount": 2,
+      "sciName": "Ypthima pseudosavara",
+      "title": "Ypthima pseudosavara"
+    },
+    {
+      "accountUpdated": "2026.03.31",
+      "accountUrl": "https://yutaka.it-n.jp/sat/41143001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/sat.html",
+      "listedName": "Ypthima sarcaposa",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "TME"
+      ],
+      "photoImageCount": 4,
+      "sciName": "Ypthima sarcaposa",
+      "title": "Ypthima sarcaposa"
+    },
+    {
+      "accountUpdated": "2024.05.31",
+      "accountUrl": "https://yutaka.it-n.jp/sat/41010001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/sat.html",
+      "listedName": "Ypthima singorensis singorensis",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 8,
+      "sciName": "Ypthima singorensis",
+      "title": "Ypthima singorensis singorensis"
+    },
+    {
+      "accountUpdated": "2022.10.31",
+      "accountUrl": "https://yutaka.it-n.jp/sat/41137001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/sat.html",
+      "listedName": "Ypthima thao",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Ypthima thao",
+      "title": "Ypthima thao"
+    },
+    {
+      "accountUpdated": "2022.09.30",
+      "accountUrl": "https://yutaka.it-n.jp/sat/41030001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/sat.html",
+      "listedName": "Ypthima yunosukei",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "RIEB",
+        "THNHM"
+      ],
+      "photoImageCount": 22,
+      "sciName": "Ypthima yunosukei",
+      "title": "Ypthima yunosukei"
+    },
+    {
+      "accountUpdated": "2023.09.30",
+      "accountUrl": "https://yutaka.it-n.jp/hes/92270001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Zela elioti",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 4,
+      "sciName": "Zela elioti",
+      "title": "Zela elioti"
+    },
+    {
+      "accountUpdated": "2023.09.30",
+      "accountUrl": "https://yutaka.it-n.jp/hes/92230001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Zela excellens",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 4,
+      "sciName": "Zela excellens",
+      "title": "Zela excellens"
+    },
+    {
+      "accountUpdated": "2025.01.31",
+      "accountUrl": "https://yutaka.it-n.jp/hes/92280001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Zela smaragdinus",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Zela smaragdinus",
+      "title": "Zela smaragdinus"
+    },
+    {
+      "accountUpdated": "2023.09.30",
+      "accountUrl": "https://yutaka.it-n.jp/hes/92260001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Zela zero",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [],
+      "photoImageCount": 0,
+      "sciName": "Zela zero",
+      "title": "Zela zero"
+    },
+    {
+      "accountUpdated": "2021.12.31",
+      "accountUrl": "https://yutaka.it-n.jp/ama/50400001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/mor.html",
+      "listedName": "Zeuxidia sapphirus",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "K.Saito"
+      ],
+      "photoImageCount": 2,
+      "sciName": "Zeuxidia sapphirus",
+      "title": "Zeuxidia sapphirus"
+    },
+    {
+      "accountUpdated": "2024.06.30",
+      "accountUrl": "https://yutaka.it-n.jp/hes/91780001.html",
+      "fetchStatus": "ok",
+      "indexPage": "https://yutaka.it-n.jp/hes.html",
+      "listedName": "Zographetus ogygioides",
+      "mentionsThailand": true,
+      "mentionsVietnam": true,
+      "photoCreditsOnPage": [
+        "S.Atdhabhan",
+        "S.Sophonviwatkul"
+      ],
+      "photoImageCount": 9,
+      "sciName": "Zographetus ogygioides",
+      "title": "Zographetus ogygioides"
+    }
+  ],
+  "retrieved": "2026-12-01",
+  "source": "Yutaka Inayoshi, A Check List of Butterflies in Indo-China"
+}
