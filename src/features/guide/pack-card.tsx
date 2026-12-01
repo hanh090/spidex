@@ -16,8 +16,8 @@
  *   - Overlapping avatars read as "a collection of things"; three tiles in a
  *     row read as three things. A pack is the former.
  *
- * The previous strip gave three plates equal billing across a full-width row,
- * which made the card ~330px tall — two packs per screen. This is ~195px.
+ * The card keeps the browsing decision brief. Full limitations, provenance,
+ * rights and download controls live inside the details disclosure.
  */
 import { useState, type ReactNode } from 'react'
 import { useTranslation } from 'react-i18next'
@@ -67,6 +67,7 @@ export function PackCard({
    * one was printed over every pack, including packs whose plates are real.
    */
   const placeholderPlates = usable.length > 0 && usable.every((p) => p.archetype)
+  const isPreview = manifest.releaseStatus !== 'complete'
 
   return (
     <article
@@ -87,7 +88,7 @@ export function PackCard({
     >
       {ground && <BlurredGround src={ground} onError={() => markBroken(ground)} />}
 
-      <div style={{ padding: 'var(--space-4)', display: 'flex', flexDirection: 'column', gap: 'var(--space-3)' }}>
+      <div className="pack-card-body">
         <div style={{ display: 'flex', alignItems: 'center', gap: 'var(--space-3)' }}>
           {uniqueArtwork.length > 0 && <AvatarStack preview={uniqueArtwork} onError={markBroken} />}
           <div style={{ minWidth: 0, flex: 1 }}>
@@ -112,12 +113,10 @@ export function PackCard({
           )}
         </div>
 
-        {manifest.releaseStatus !== 'complete' && (
-          <p className="t-meta" style={{ margin: 0, color: 'var(--ink-muted)', textWrap: 'pretty' }}>
-            <strong>{t(manifest.releaseStatus === 'fixture' ? 'packs.fixtureLabel' : 'packs.previewLabel')}</strong>
-            {' · '}{manifest.releaseNotes ? resolve(manifest.releaseNotes) : t('packs.previewDefaultNote')}
-          </p>
-        )}
+        <div className="pack-readiness t-meta">
+          <span>{t(manifest.releaseStatus === 'fixture' ? 'packs.fixtureLabel' : isPreview ? 'packs.previewLabel' : 'packs.reviewedLabel')}</span>
+          {isPreview && <span className="pack-readiness-warning">{t('packs.notFieldReady')}</span>}
+        </div>
 
         {progress && (
           <div>
@@ -146,10 +145,7 @@ export function PackCard({
           </div>
         )}
 
-        {/* The three figures a download decision actually turns on. */}
-        {/* No rules above and below. The card edge already encloses this
-            group; a second and third line inside it divides a card that is
-            only four elements tall into four boxed compartments. */}
+        {/* Two manifest figures make the browsing decision scannable. */}
         <dl style={{ display: 'flex', gap: 'var(--space-6)', margin: 0 }}>
           {/* Two figures, not three. The pack licence is catalogue metadata, not
               something a download decision turns on — the attribution that
@@ -158,42 +154,53 @@ export function PackCard({
           <Figure value={formatBytes(manifest.sizeBytes.thumb)} label={t('packs.figureSize')} />
         </dl>
 
-        {placeholderPlates && (
-          <p className="t-meta" style={{ color: 'var(--ink-muted)', margin: 0, textWrap: 'pretty' }}>
-            {t('packs.placeholderPlates')}
-          </p>
-        )}
-
         <details className="pack-details">
-          <summary>{t('packs.previewDetails')}</summary>
+          <summary aria-label={t('packs.viewDetailsNamed', { name })}>{t('packs.viewDetails')}</summary>
           <div className="pack-details-content">
+            {isPreview && (
+              <section className="pack-detail-section pack-limitations">
+                <DetailHeading className="t-meta">{t('packs.limitations')}</DetailHeading>
+                <p className="t-body">{t(manifest.releaseStatus === 'fixture' ? 'packs.fixtureWarning' : 'packs.previewWarning')}</p>
+                <p className="t-body">{manifest.releaseNotes ? resolve(manifest.releaseNotes) : t('packs.previewDefaultNote')}</p>
+                {placeholderPlates && <p className="t-meta">{t('packs.placeholderPlates')}</p>}
+              </section>
+            )}
             {preview.length > 0 && (
-              <div>
+              <section className="pack-detail-section">
                 <DetailHeading className="t-meta">{t('packs.sampleSpecies')}</DetailHeading>
                 <ul className="pack-samples">
                   {preview.map((species) => (
-                    <li key={species.url}>
-                      <span>{species.commonName || species.sciName}</span>
-                      {species.commonName && species.commonName !== species.sciName && <i>{species.sciName}</i>}
+                    <li key={species.sciName}>
+                      {!broken.has(species.url) && <img src={species.url} alt="" loading="lazy" onError={() => markBroken(species.url)} />}
+                      <div>
+                        <strong>{species.commonName || species.sciName}</strong>
+                        {species.commonName && species.commonName !== species.sciName && <i>{species.sciName}</i>}
+                        {(species.credit || species.license) && (
+                          <span className="pack-image-credit">{[species.credit, species.license].filter(Boolean).join(' · ')}</span>
+                        )}
+                      </div>
                     </li>
                   ))}
                 </ul>
                 <p className="t-meta pack-note">{t('packs.sampleNote')}</p>
-              </div>
+              </section>
             )}
+            <section className="pack-detail-section">
+              <DetailHeading className="t-meta">{t('packs.imageRights')}</DetailHeading>
+              <p className="t-body">{t('packs.checklistLicense', { license: manifest.license })}</p>
+              <p className="t-meta pack-note">{t('packs.imageRightsNote')}</p>
+            </section>
             {manifest.sources.length > 0 && (
-              <div>
+              <section className="pack-detail-section">
                 <DetailHeading className="t-meta">{t('packs.listedSources')}</DetailHeading>
                 <ul className="pack-sources">{manifest.sources.map((source) => <li key={source}>{source}</li>)}</ul>
-              </div>
+              </section>
             )}
+            {manifest.sources.length === 0 && <p className="t-meta pack-note">{t('packs.noSources')}</p>}
             <p className="t-meta pack-note">{t('packs.coverageNote')}</p>
+            <div className="pack-actions">{actions}</div>
           </div>
         </details>
-
-        <div style={{ display: 'flex', gap: 'var(--space-2)', flexWrap: 'wrap', alignItems: 'center' }}>
-          {actions}
-        </div>
       </div>
     </article>
   )
