@@ -178,6 +178,18 @@ describe('saving images', () => {
     expect(((await res.json()) as any).error).toMatch(msg)
   })
 
+  it('preserves http(s) source and licence links and rejects unsafe ones', async () => {
+    const good = { ...img('a-1', 'CC BY-SA 4.0'), sourceUrl: 'https://commons.wikimedia.org/wiki/File:X.jpg', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/' }
+    const res = await put([good], { PACKS: fakeR2() })
+    expect(res.status).toBe(200)
+    expect(((await res.json()) as any).images[0]).toMatchObject({ sourceUrl: good.sourceUrl, licenseUrl: good.licenseUrl })
+    for (const field of ['sourceUrl', 'licenseUrl']) {
+      const bad = await put([{ ...good, [field]: 'javascript:alert(1)' }], { PACKS: fakeR2() })
+      expect(bad.status).toBe(400)
+      expect(((await bad.json()) as any).error).toMatch(new RegExp(`${field} must be an http`))
+    }
+  })
+
   it.each([
     ['https url', 'https://cdn.test/a.jpg'],
     ['http url', 'http://cdn.test/a.jpg'],

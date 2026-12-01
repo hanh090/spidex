@@ -130,16 +130,22 @@ Manual deploy: `npm run build && npm run deploy` (public) and
 **Pack media is not in git.** Photos, plates and the Singapore pack (~1.1 GB)
 live in the `spidex-packs` R2 bucket under `bundled/<packId>/…` and are served
 by `functions/packs/[[path]].ts`; only git-tracked public files are copied into
-the output, so every deploy is the same size. After adding or changing media
-locally, upload it (resumable, skips files already sent):
+the output, so every deploy is the same size. After adding or changing media locally, hash it into the committed staging
+manifest and dry-run the uploader. Production upload is a release action, not a
+content-edit shortcut; the full atomic procedure is in
+[docs/guide-image-media-rollout.md](docs/guide-image-media-rollout.md):
 
 ```bash
-CLOUDFLARE_ACCOUNT_ID=<account> npm run upload:media
+python3 scripts/check_pack_media.py --write-manifest
+node scripts/upload-pack-media.mjs --dry-run
+CLOUDFLARE_ACCOUNT_ID=<account> npm run upload:media   # only after release approval
 ```
 
 Media is immutable: rename a file when its content changes, because clients
-only fetch URLs they do not already hold. The uploader refuses to overwrite an
-existing object with different bytes unless you pass `-- --force`.
+only fetch URLs they do not already hold. The uploader uploads only objects
+documented in `data/media/pack-media-release.json`, verifies their local
+sha256 before any network write, and refuses to overwrite an existing object
+with different bytes unless you pass `-- --force`.
 
 One-time setup:
 

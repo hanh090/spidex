@@ -97,7 +97,13 @@ export function SpeciesDetail() {
       {caption && (
         <div className="column" style={{ flex: 'none', padding: 'var(--space-1) var(--gutter-sm)' }}>
           <div className="t-meta" style={{ color: 'var(--ink-muted)', textAlign: 'center', overflowWrap: 'anywhere' }}>
-            {caption}
+            {image.sourceUrl
+              ? <a href={image.sourceUrl} target="_blank" rel="noreferrer" style={{ color: 'inherit' }}>{image.credit}</a>
+              : image.credit}
+            {' · '}
+            {image.licenseUrl
+              ? <a href={image.licenseUrl} target="_blank" rel="noreferrer" style={{ color: 'inherit' }}>{image.license}</a>
+              : image.license}
           </div>
         </div>
       )}

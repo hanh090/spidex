@@ -6,19 +6,26 @@
   },
   "taxonGroup": "aves",
   "region": "Vietnam",
-  "version": 6,
+  "version": 9,
   "license": "CC-BY-SA-4.0",
   "releaseStatus": "preview",
-  "releaseNotes": {"en": "Checklist and plates are available, but species accounts have not had expert field-guide review. Bird recordings stream and require a connection."},
+  "releaseNotes": {
+    "en": "Preview checklist: 955/962 species have species-specific image candidates with machine-recorded open licences and source pages: 938 exact-name verified and 17 provisional synonym-mediated rows pending expert taxonomic review. Wikimedia Commons images were matched by exact scientific name through Wikidata P225/P18 or exact scientific-name Commons categories; iNaturalist and GBIF occurrence media use exact taxon concepts. Remaining species use archetypes pending verified rights-cleared images. Species accounts have not had expert field-guide review."
+  },
   "sources": [
     "IOC World Bird List v14.1 & Craik & Minh (2018)",
     "Vietnam Red Data Book & IEBR Checklist",
-    "Spidex Natural History Museum Plate Collection"
+    "Spidex Natural History Museum Plate Collection",
+    "Wikimedia Commons images matched through exact Wikidata scientific names (per-file CC0/PD/CC BY/CC BY-SA; data/media/commons-species-images-2026-11-27.jsonl)",
+    "iNaturalist exact-name research-grade observation photos (per-photo CC0/CC BY/CC BY-SA; data/media/inat-species-images-2026-11-27.jsonl)",
+    "Wikimedia Commons direct exact scientific-name category images (per-file CC0/PD/CC BY/CC BY-SA; data/media/commons-category-species-images-2026-11-27.jsonl)",
+    "iNaturalist research-grade observation photos through GBIF-recorded exact synonym mappings, manually review-flagged (per-photo CC0/CC BY/CC BY-SA; data/media/inat-synonym-species-images-2026-11-27.jsonl)",
+    "GBIF occurrence media with image-level CC0/PD/CC BY/CC BY-SA metadata and exact GBIF species-concept validation (data/media/gbif-species-images-2026-11-27.jsonl)"
   ],
   "speciesCount": 962,
   "sizeBytes": {
-    "thumb": 203373148,
-    "full": 203373148
+    "thumb": 40795400,
+    "full": 40795400
   },
   "idRemap": [],
   "traitSchema": {

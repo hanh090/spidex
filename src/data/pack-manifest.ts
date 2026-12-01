@@ -101,6 +101,9 @@ export const zPackManifest = z.object({
 })
 export type PackManifest = z.infer<typeof zPackManifest>
 
+// Pack data is author-supplied: a link must never be javascript: or data:.
+const zHttpUrl = z.string().regex(/^https?:\/\//i, 'must be an http(s) URL')
+
 export const zSpeciesImage = z.object({
   id: z.string().min(1),
   aspect: z.string().min(1),
@@ -110,6 +113,10 @@ export const zSpeciesImage = z.object({
   license: z.string().min(1),
   thumbUrl: z.string().min(1),
   fullUrl: z.string().min(1).optional(),
+  /** Origin file/observation page for this exact image. */
+  sourceUrl: zHttpUrl.optional(),
+  /** Canonical licence URL — CC compliance wants the licence linked, not just named. */
+  licenseUrl: zHttpUrl.optional(),
 })
 export type SpeciesImage = z.infer<typeof zSpeciesImage>
 
@@ -121,9 +128,6 @@ export type SpeciesImage = z.infer<typeof zSpeciesImage>
  * pack size by an order of magnitude, and the licence check that matters is
  * the one run when the voice pack is compiled, not at playback).
  */
-// Pack data is author-supplied: a link must never be javascript: or data:.
-const zHttpUrl = z.string().regex(/^https?:\/\//i, 'must be an http(s) URL')
-
 export const zSpeciesSound = z.object({
   id: z.string().min(1),
   url: z.string().min(1),
